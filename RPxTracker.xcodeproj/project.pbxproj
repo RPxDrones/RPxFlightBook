@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		7C0280FB1B16FC9C00F2AC75 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C0280FA1B16FC9C00F2AC75 /* main.m */; };
 		7C0281181B16FC9C00F2AC75 /* RPxTrackerTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C0281171B16FC9C00F2AC75 /* RPxTrackerTests.m */; };
+		7C0281271B184B4100F2AC75 /* FlightLogModel.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 7C0281251B184B4100F2AC75 /* FlightLogModel.xcdatamodeld */; };
 		A0942154B3BACC6BBD354776 /* BatteryRegistryViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A094201E18E8D1C288EBB071 /* BatteryRegistryViewController.m */; };
 		A094267207F9289B528A6EA3 /* StopwatchViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A0942CDE698A1C190ED07CB3 /* StopwatchViewModel.m */; };
 		A0942722AC4132688775F309 /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = A09425D7D22508B9AD7B770C /* LaunchScreen.xib */; };
@@ -41,6 +42,7 @@
 		7C0281111B16FC9C00F2AC75 /* RPxTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RPxTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C0281161B16FC9C00F2AC75 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		7C0281171B16FC9C00F2AC75 /* RPxTrackerTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RPxTrackerTests.m; sourceTree = "<group>"; };
+		7C0281261B184B4100F2AC75 /* FlightLogModel.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = FlightLogModel.xcdatamodel; sourceTree = "<group>"; };
 		86196789C9D51596D86E987F /* Pods.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = Pods.debug.xcconfig; path = "Pods/Target Support Files/Pods/Pods.debug.xcconfig"; sourceTree = "<group>"; };
 		A094201E18E8D1C288EBB071 /* BatteryRegistryViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = BatteryRegistryViewController.m; sourceTree = "<group>"; };
 		A0942069A03F77925041DC04 /* Stopwatch.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Stopwatch.m; sourceTree = "<group>"; };
@@ -186,6 +188,7 @@
 			children = (
 				A0942069A03F77925041DC04 /* Stopwatch.m */,
 				A09427E0F3B4E6968A6544BC /* Stopwatch.h */,
+				7C0281251B184B4100F2AC75 /* FlightLogModel.xcdatamodeld */,
 			);
 			path = Model;
 			sourceTree = "<group>";
@@ -357,6 +360,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7C0281271B184B4100F2AC75 /* FlightLogModel.xcdatamodeld in Sources */,
 				7C0280FB1B16FC9C00F2AC75 /* main.m in Sources */,
 				A0942ACCD92B14D647B54A3B /* AppDelegate.m in Sources */,
 				A0942FE7194BA9DFEBB88DBA /* FlightStopwatchViewController.m in Sources */,
@@ -575,6 +579,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		7C0281251B184B4100F2AC75 /* FlightLogModel.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				7C0281261B184B4100F2AC75 /* FlightLogModel.xcdatamodel */,
+			);
+			currentVersion = 7C0281261B184B4100F2AC75 /* FlightLogModel.xcdatamodel */;
+			path = FlightLogModel.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 7C0280ED1B16FC9C00F2AC75 /* Project object */;
 }
