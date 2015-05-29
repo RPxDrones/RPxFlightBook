@@ -8,14 +8,15 @@
 
 /* Begin PBXBuildFile section */
 		7C0280FB1B16FC9C00F2AC75 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C0280FA1B16FC9C00F2AC75 /* main.m */; };
-		7C0280FE1B16FC9C00F2AC75 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C0280FD1B16FC9C00F2AC75 /* AppDelegate.m */; };
-		7C0281011B16FC9C00F2AC75 /* BatteryRegistryViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C0281001B16FC9C00F2AC75 /* BatteryRegistryViewController.m */; };
-		7C0281041B16FC9C00F2AC75 /* FlightStopwatchViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C0281031B16FC9C00F2AC75 /* FlightStopwatchViewController.m */; };
-		7C0281071B16FC9C00F2AC75 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7C0281051B16FC9C00F2AC75 /* Main.storyboard */; };
-		7C0281091B16FC9C00F2AC75 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C0281081B16FC9C00F2AC75 /* Images.xcassets */; };
-		7C02810C1B16FC9C00F2AC75 /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7C02810A1B16FC9C00F2AC75 /* LaunchScreen.xib */; };
 		7C0281181B16FC9C00F2AC75 /* RPxTrackerTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C0281171B16FC9C00F2AC75 /* RPxTrackerTests.m */; };
-		A0942FBD6119B40F990CCF8A /* StopwatchViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A0942057874F0EE74F6ADDF1 /* StopwatchViewModel.m */; };
+		A0942154B3BACC6BBD354776 /* BatteryRegistryViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A094201E18E8D1C288EBB071 /* BatteryRegistryViewController.m */; };
+		A094267207F9289B528A6EA3 /* StopwatchViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A0942CDE698A1C190ED07CB3 /* StopwatchViewModel.m */; };
+		A0942722AC4132688775F309 /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = A09425D7D22508B9AD7B770C /* LaunchScreen.xib */; };
+		A09427F528E6583CA7F5776F /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A094285F2FF48D43A39E244C /* Images.xcassets */; };
+		A0942A9D1738B04CEED13BAD /* Stopwatch.m in Sources */ = {isa = PBXBuildFile; fileRef = A0942069A03F77925041DC04 /* Stopwatch.m */; };
+		A0942ACCD92B14D647B54A3B /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = A0942F4C7F8331A9A414F4E1 /* AppDelegate.m */; };
+		A0942FB76B91EC84322D6647 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A0942A4971C0A3B53900C0DC /* Main.storyboard */; };
+		A0942FE7194BA9DFEBB88DBA /* FlightStopwatchViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A09426B2EBD6C431C9177737 /* FlightStopwatchViewController.m */; };
 		B8011663B960829699ABA5C6 /* libPods-RPxTrackerTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = A8C0B7A195C52095766E439D /* libPods-RPxTrackerTests.a */; };
 		C951056EA6A5D35A5EE35885 /* libPods.a in Frameworks */ = {isa = PBXBuildFile; fileRef = EC7CAD6F303910AD54A8BB09 /* libPods.a */; };
 /* End PBXBuildFile section */
@@ -37,21 +38,23 @@
 		7C0280F51B16FC9C00F2AC75 /* RPxTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RPxTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C0280F91B16FC9C00F2AC75 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		7C0280FA1B16FC9C00F2AC75 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
-		7C0280FC1B16FC9C00F2AC75 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
-		7C0280FD1B16FC9C00F2AC75 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
-		7C0280FF1B16FC9C00F2AC75 /* BatteryRegistryViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BatteryRegistryViewController.h; sourceTree = "<group>"; };
-		7C0281001B16FC9C00F2AC75 /* BatteryRegistryViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BatteryRegistryViewController.m; sourceTree = "<group>"; };
-		7C0281021B16FC9C00F2AC75 /* FlightStopwatchViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FlightStopwatchViewController.h; sourceTree = "<group>"; };
-		7C0281031B16FC9C00F2AC75 /* FlightStopwatchViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = FlightStopwatchViewController.m; sourceTree = "<group>"; };
-		7C0281061B16FC9C00F2AC75 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		7C0281081B16FC9C00F2AC75 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
-		7C02810B1B16FC9C00F2AC75 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/LaunchScreen.xib; sourceTree = "<group>"; };
 		7C0281111B16FC9C00F2AC75 /* RPxTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RPxTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C0281161B16FC9C00F2AC75 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		7C0281171B16FC9C00F2AC75 /* RPxTrackerTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RPxTrackerTests.m; sourceTree = "<group>"; };
 		86196789C9D51596D86E987F /* Pods.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = Pods.debug.xcconfig; path = "Pods/Target Support Files/Pods/Pods.debug.xcconfig"; sourceTree = "<group>"; };
-		A0942057874F0EE74F6ADDF1 /* StopwatchViewModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = StopwatchViewModel.m; sourceTree = "<group>"; };
-		A0942FCED5086A44E4863063 /* StopwatchViewModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = StopwatchViewModel.h; sourceTree = "<group>"; };
+		A094201E18E8D1C288EBB071 /* BatteryRegistryViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = BatteryRegistryViewController.m; sourceTree = "<group>"; };
+		A0942069A03F77925041DC04 /* Stopwatch.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Stopwatch.m; sourceTree = "<group>"; };
+		A09420F210B928FFBBF588F6 /* BatteryRegistryViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BatteryRegistryViewController.h; sourceTree = "<group>"; };
+		A09421D8AEE197F76B0B718E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = RPxTracker/Base.lproj/LaunchScreen.xib; sourceTree = SOURCE_ROOT; };
+		A094225AE5E046B895F83888 /* FlightStopwatchViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FlightStopwatchViewController.h; sourceTree = "<group>"; };
+		A0942626786C0FBCED800821 /* StopwatchViewModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = StopwatchViewModel.h; sourceTree = "<group>"; };
+		A09426B2EBD6C431C9177737 /* FlightStopwatchViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FlightStopwatchViewController.m; sourceTree = "<group>"; };
+		A09427E0F3B4E6968A6544BC /* Stopwatch.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Stopwatch.h; sourceTree = "<group>"; };
+		A094285F2FF48D43A39E244C /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		A0942C9AFF033CA9A84AF14B /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		A0942CDE698A1C190ED07CB3 /* StopwatchViewModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = StopwatchViewModel.m; sourceTree = "<group>"; };
+		A0942E31C4A551CA2C0B5946 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = RPxTracker/Base.lproj/Main.storyboard; sourceTree = SOURCE_ROOT; };
+		A0942F4C7F8331A9A414F4E1 /* AppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
 		A8C0B7A195C52095766E439D /* libPods-RPxTrackerTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-RPxTrackerTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		EC7CAD6F303910AD54A8BB09 /* libPods.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libPods.a; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -108,18 +111,10 @@
 		7C0280F71B16FC9C00F2AC75 /* RPxTracker */ = {
 			isa = PBXGroup;
 			children = (
-				7C0280FC1B16FC9C00F2AC75 /* AppDelegate.h */,
-				7C0280FD1B16FC9C00F2AC75 /* AppDelegate.m */,
-				7C0280FF1B16FC9C00F2AC75 /* BatteryRegistryViewController.h */,
-				7C0281001B16FC9C00F2AC75 /* BatteryRegistryViewController.m */,
-				7C0281021B16FC9C00F2AC75 /* FlightStopwatchViewController.h */,
-				7C0281031B16FC9C00F2AC75 /* FlightStopwatchViewController.m */,
-				7C0281051B16FC9C00F2AC75 /* Main.storyboard */,
-				7C0281081B16FC9C00F2AC75 /* Images.xcassets */,
-				7C02810A1B16FC9C00F2AC75 /* LaunchScreen.xib */,
 				7C0280F81B16FC9C00F2AC75 /* Supporting Files */,
-				A0942057874F0EE74F6ADDF1 /* StopwatchViewModel.m */,
-				A0942FCED5086A44E4863063 /* StopwatchViewModel.h */,
+				A0942BEDE795EAD1ED401EE0 /* Model */,
+				A0942193EE1F05635F79306D /* ViewModel */,
+				A0942B3E6D87BFA87244837C /* View */,
 			);
 			path = RPxTracker;
 			sourceTree = "<group>";
@@ -129,6 +124,8 @@
 			children = (
 				7C0280F91B16FC9C00F2AC75 /* Info.plist */,
 				7C0280FA1B16FC9C00F2AC75 /* main.m */,
+				A0942C9AFF033CA9A84AF14B /* AppDelegate.h */,
+				A0942F4C7F8331A9A414F4E1 /* AppDelegate.m */,
 			);
 			name = "Supporting Files";
 			sourceTree = "<group>";
@@ -159,6 +156,38 @@
 				415893368EC3ED04DFDDFD9A /* Pods-RPxTrackerTests.release.xcconfig */,
 			);
 			name = Pods;
+			sourceTree = "<group>";
+		};
+		A0942193EE1F05635F79306D /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				A0942626786C0FBCED800821 /* StopwatchViewModel.h */,
+				A0942CDE698A1C190ED07CB3 /* StopwatchViewModel.m */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		A0942B3E6D87BFA87244837C /* View */ = {
+			isa = PBXGroup;
+			children = (
+				A09426B2EBD6C431C9177737 /* FlightStopwatchViewController.m */,
+				A094201E18E8D1C288EBB071 /* BatteryRegistryViewController.m */,
+				A094225AE5E046B895F83888 /* FlightStopwatchViewController.h */,
+				A09420F210B928FFBBF588F6 /* BatteryRegistryViewController.h */,
+				A09425D7D22508B9AD7B770C /* LaunchScreen.xib */,
+				A0942A4971C0A3B53900C0DC /* Main.storyboard */,
+				A094285F2FF48D43A39E244C /* Images.xcassets */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		A0942BEDE795EAD1ED401EE0 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				A0942069A03F77925041DC04 /* Stopwatch.m */,
+				A09427E0F3B4E6968A6544BC /* Stopwatch.h */,
+			);
+			path = Model;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -245,9 +274,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7C0281071B16FC9C00F2AC75 /* Main.storyboard in Resources */,
-				7C02810C1B16FC9C00F2AC75 /* LaunchScreen.xib in Resources */,
-				7C0281091B16FC9C00F2AC75 /* Images.xcassets in Resources */,
+				A0942722AC4132688775F309 /* LaunchScreen.xib in Resources */,
+				A0942FB76B91EC84322D6647 /* Main.storyboard in Resources */,
+				A09427F528E6583CA7F5776F /* Images.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -328,11 +357,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7C0281041B16FC9C00F2AC75 /* FlightStopwatchViewController.m in Sources */,
-				7C0280FE1B16FC9C00F2AC75 /* AppDelegate.m in Sources */,
-				7C0281011B16FC9C00F2AC75 /* BatteryRegistryViewController.m in Sources */,
 				7C0280FB1B16FC9C00F2AC75 /* main.m in Sources */,
-				A0942FBD6119B40F990CCF8A /* StopwatchViewModel.m in Sources */,
+				A0942ACCD92B14D647B54A3B /* AppDelegate.m in Sources */,
+				A0942FE7194BA9DFEBB88DBA /* FlightStopwatchViewController.m in Sources */,
+				A0942154B3BACC6BBD354776 /* BatteryRegistryViewController.m in Sources */,
+				A094267207F9289B528A6EA3 /* StopwatchViewModel.m in Sources */,
+				A0942A9D1738B04CEED13BAD /* Stopwatch.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -355,20 +385,20 @@
 /* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
-		7C0281051B16FC9C00F2AC75 /* Main.storyboard */ = {
+		A09425D7D22508B9AD7B770C /* LaunchScreen.xib */ = {
 			isa = PBXVariantGroup;
 			children = (
-				7C0281061B16FC9C00F2AC75 /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
-		7C02810A1B16FC9C00F2AC75 /* LaunchScreen.xib */ = {
-			isa = PBXVariantGroup;
-			children = (
-				7C02810B1B16FC9C00F2AC75 /* Base */,
+				A09421D8AEE197F76B0B718E /* Base */,
 			);
 			name = LaunchScreen.xib;
+			sourceTree = "<group>";
+		};
+		A0942A4971C0A3B53900C0DC /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A0942E31C4A551CA2C0B5946 /* Base */,
+			);
+			name = Main.storyboard;
 			sourceTree = "<group>";
 		};
 /* End PBXVariantGroup section */
