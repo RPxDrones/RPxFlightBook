@@ -10,7 +10,6 @@
 @property(strong, nonatomic) NSString* currentTime;
 @property(strong, nonatomic) NSString* startPauseTitle;
 @property(strong, nonatomic) NSString* flightLog;
-@property(readonly, nonatomic) BOOL timerIsRunning;
 @property(readonly, nonatomic) BOOL hasDataToSave;
 
 - (void)startOrPause;

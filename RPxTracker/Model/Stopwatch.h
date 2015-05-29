@@ -7,4 +7,12 @@
 
 @interface Stopwatch : NSObject
 
+@property(readonly, nonatomic) NSDate* startTime;
+@property(readonly, nonatomic) NSTimeInterval timeElapsed;
+@property(readonly, nonatomic) BOOL running;
+
+- (void)start;
+- (void)pause;
+- (void)reset;
+
 @end

@@ -4,17 +4,13 @@
 //
 
 #import "StopwatchViewModel.h"
-#import <BlocksKit/BlocksKit.h>
+#import "Stopwatch.h"
 #import <ReactiveCocoa/ReactiveCocoa.h>
 #import <Foundation/Foundation.h>
 
 @interface StopwatchViewModel ()
 
-@property(strong, nonatomic) NSTimer* timer;
-@property(assign, nonatomic) NSTimeInterval timeInterval;
-@property(strong, nonatomic) NSDate* startTime;
-@property(strong, nonatomic) NSDate* lastUpdate;
-@property(assign, nonatomic) BOOL timerIsRunning;
+@property(strong, nonatomic) Stopwatch* stopwatch;
 @property(assign, nonatomic) BOOL hasDataToSave;
 
 @end
@@ -24,29 +20,26 @@
 - (instancetype)init {
   self = [super init];
   if (self) {
-    [self updateCurrentTime];
-    [self updateStartPauseText];
+
+    _stopwatch = [Stopwatch new];
+
+    @weakify(self);
+    RAC(self, startPauseTitle) = [RACObserve(_stopwatch, running) map:^(NSNumber* isRunning) {
+        return isRunning.boolValue ? @"Pause" : @"Start";
+    }];
+
+    RAC(self, currentTime) = [RACObserve(_stopwatch, timeElapsed) map:^(NSNumber* timeElapsed) {
+        @strongify(self);
+        return [self formatTimerTime:timeElapsed];
+    }];
   }
 
   return self;
 }
 
-- (void)setTimeInterval:(NSTimeInterval)timeInterval {
-  _timeInterval = timeInterval;
-  [self updateCurrentTime];
-}
-
-- (void)setTimer:(NSTimer*)timer {
-  _timer = timer;
-  [self updateStartPauseText];
-}
-
-- (void)updateStartPauseText {
-  self.startPauseTitle = self.timer ? @"Pause" : @"Start";
-}
 
 - (void)startOrPause {
-  if (self.timerIsRunning) {
+  if (self.stopwatch.running) {
     [self pause];
   }
   else {
@@ -55,49 +48,27 @@
 }
 
 - (void)start {
-  @weakify(self);
-  self.startTime = [NSDate date];
-  self.lastUpdate = self.startTime;
-  self.timerIsRunning = YES;
+
+  [self.stopwatch start];
   self.hasDataToSave = YES;
-  self.timer = [NSTimer bk_scheduledTimerWithTimeInterval:0.061
-                                                    block:^(NSTimer* timer) {
-                                                        @strongify(self);
-                                                        [self updateTimer];
-                                                    }
-                                                  repeats:YES];
 
 }
 
-- (void)updateTimer {
-  NSDate* currentDate = [NSDate date];
-  self.timeInterval += [currentDate timeIntervalSinceDate:self.lastUpdate];
-  self.lastUpdate = currentDate;
-}
-
-- (void)updateCurrentTime {
-  NSDate* timerDate = [NSDate dateWithTimeIntervalSince1970:self.timeInterval];
+- (NSString*)formatTimerTime:(NSNumber *)time {
+  NSDate* timerDate = [NSDate dateWithTimeIntervalSince1970:time.floatValue];
   NSDateFormatter* dateFormatter = [NSDateFormatter new];
   dateFormatter.dateFormat = @"HH:mm:ss.SSS";
   dateFormatter.timeZone = [NSTimeZone timeZoneForSecondsFromGMT:0];
-  self.currentTime = [dateFormatter stringFromDate:timerDate];
+  return [dateFormatter stringFromDate:timerDate];
 }
 
 - (void)pause {
-  [self.timer invalidate];
-  self.timer = nil;
-  self.lastUpdate = nil;
-  self.timerIsRunning = NO;
+  [self.stopwatch pause];
 }
 
 - (void)reset {
-  self.timeInterval = 0;
-  if (self.timerIsRunning)
-  {
-    self.startTime = [NSDate new];
-  }
-  else {
-    self.startTime = nil;
+  [self.stopwatch reset];
+  if (!self.stopwatch.running) {
     self.hasDataToSave = NO;
   }
 }
@@ -106,7 +77,7 @@
   NSDateFormatter* dateFormatter = [NSDateFormatter new];
   dateFormatter.dateFormat = @"MMM dd, YYYY HH:mm";
 
-  NSString* logEntry = [NSString stringWithFormat:@"%@: %@", [dateFormatter stringFromDate:self.startTime], self.currentTime];
+  NSString* logEntry = [NSString stringWithFormat:@"%@: %@", [dateFormatter stringFromDate:self.stopwatch.startTime], self.currentTime];
   if (self.flightLog) {
     self.flightLog = [self.flightLog stringByAppendingFormat:@"\n%@", logEntry];
   }
