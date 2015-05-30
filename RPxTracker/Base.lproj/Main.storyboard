@@ -90,13 +90,16 @@
                                 </constraints>
                             </view>
                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="pab-Vw-pqP">
-                                <rect key="frame" x="0.0" y="110" width="600" height="50"/>
+                                <rect key="frame" x="0.0" y="110" width="600" height="120"/>
                                 <subviews>
-                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="exn-CU-1yw">
-                                        <rect key="frame" x="8" y="8" width="292" height="34"/>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="exn-CU-1yw" userLabel="Start view">
+                                        <rect key="frame" x="8" y="8" width="292" height="48"/>
                                         <subviews>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5U3-vs-Z7w" customClass="HTPressableButton">
-                                                <rect key="frame" x="95" y="-2" width="101" height="38"/>
+                                                <rect key="frame" x="95" y="4" width="101" height="40"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="40" id="rea-3q-uKq"/>
+                                                </constraints>
                                                 <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
                                                 <state key="normal" title="Start/Pause">
                                                     <color key="titleColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
@@ -113,11 +116,32 @@
                                             <constraint firstAttribute="centerY" secondItem="5U3-vs-Z7w" secondAttribute="centerY" id="e6y-zX-STf"/>
                                         </constraints>
                                     </view>
-                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="c6u-tU-ZaX">
-                                        <rect key="frame" x="300" y="8" width="292" height="34"/>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Pmc-Ws-2HX" userLabel="Save view">
+                                        <rect key="frame" x="16" y="72" width="568" height="48"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="IhB-wn-c4U" customClass="HTPressableButton">
+                                                <rect key="frame" x="211" y="5" width="145" height="38"/>
+                                                <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
+                                                <state key="normal" title="Save to Flight Log">
+                                                    <color key="titleColor" red="1" green="0.99997437" blue="0.99999129769999995" alpha="1" colorSpace="calibratedRGB"/>
+                                                    <color key="titleShadowColor" white="0.5" alpha="1" colorSpace="calibratedWhite"/>
+                                                </state>
+                                                <connections>
+                                                    <action selector="storeTimeTapped" destination="8rJ-Kc-sve" eventType="touchUpInside" id="Phh-BN-npj"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                        <constraints>
+                                            <constraint firstAttribute="centerY" secondItem="IhB-wn-c4U" secondAttribute="centerY" id="0Hy-Mq-O8p"/>
+                                            <constraint firstAttribute="centerX" secondItem="IhB-wn-c4U" secondAttribute="centerX" id="F9k-3t-zbO"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="c6u-tU-ZaX" userLabel="Reset view">
+                                        <rect key="frame" x="300" y="8" width="292" height="48"/>
                                         <subviews>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="0Re-Dm-EsE" customClass="HTPressableButton">
-                                                <rect key="frame" x="95" y="-2" width="101" height="38"/>
+                                                <rect key="frame" x="95" y="4" width="101" height="40"/>
                                                 <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
                                                 <state key="normal" title="Reset">
                                                     <color key="titleColor" red="1" green="0.99997437" blue="0.99999129769999995" alpha="1" colorSpace="calibratedRGB"/>
@@ -138,40 +162,33 @@
                                 <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
                                 <constraints>
                                     <constraint firstAttribute="bottomMargin" secondItem="c6u-tU-ZaX" secondAttribute="bottom" id="0u7-Sw-sVP"/>
+                                    <constraint firstItem="Pmc-Ws-2HX" firstAttribute="top" secondItem="c6u-tU-ZaX" secondAttribute="bottom" id="2Yf-Im-ao7"/>
                                     <constraint firstAttribute="trailingMargin" secondItem="c6u-tU-ZaX" secondAttribute="trailing" id="7Xm-xN-jih"/>
-                                    <constraint firstAttribute="height" constant="50" id="Che-fF-hD4"/>
+                                    <constraint firstItem="Pmc-Ws-2HX" firstAttribute="leading" secondItem="pab-Vw-pqP" secondAttribute="leading" constant="16" id="Ao4-sQ-hF8"/>
+                                    <constraint firstAttribute="height" constant="120" id="Che-fF-hD4"/>
+                                    <constraint firstAttribute="trailing" secondItem="Pmc-Ws-2HX" secondAttribute="trailing" constant="16" id="HAU-aV-qOc"/>
+                                    <constraint firstItem="Pmc-Ws-2HX" firstAttribute="top" secondItem="exn-CU-1yw" secondAttribute="bottom" constant="16" id="HgS-wE-6Ko"/>
                                     <constraint firstItem="c6u-tU-ZaX" firstAttribute="top" secondItem="pab-Vw-pqP" secondAttribute="topMargin" id="bua-eg-XER"/>
                                     <constraint firstAttribute="bottomMargin" secondItem="exn-CU-1yw" secondAttribute="bottom" id="gCB-Eu-qor"/>
                                     <constraint firstItem="exn-CU-1yw" firstAttribute="leading" secondItem="pab-Vw-pqP" secondAttribute="leadingMargin" id="gSS-o0-gx0"/>
                                     <constraint firstItem="c6u-tU-ZaX" firstAttribute="leading" secondItem="exn-CU-1yw" secondAttribute="trailing" id="if6-dx-cNz"/>
+                                    <constraint firstAttribute="bottom" secondItem="Pmc-Ws-2HX" secondAttribute="bottom" id="ldc-Je-dOH"/>
                                     <constraint firstItem="c6u-tU-ZaX" firstAttribute="width" secondItem="exn-CU-1yw" secondAttribute="width" id="pGb-4y-6iV"/>
                                     <constraint firstItem="5U3-vs-Z7w" firstAttribute="width" secondItem="0Re-Dm-EsE" secondAttribute="width" id="pKu-XM-ZvM"/>
                                     <constraint firstItem="exn-CU-1yw" firstAttribute="top" secondItem="pab-Vw-pqP" secondAttribute="topMargin" id="v7V-2T-HcQ"/>
+                                    <constraint firstItem="c6u-tU-ZaX" firstAttribute="height" secondItem="Pmc-Ws-2HX" secondAttribute="height" id="xmN-BQ-xlO"/>
+                                    <constraint firstItem="exn-CU-1yw" firstAttribute="height" secondItem="Pmc-Ws-2HX" secondAttribute="height" id="zxA-Fl-2dW"/>
                                 </constraints>
-                            </view>
-                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Pmc-Ws-2HX">
-                                <rect key="frame" x="16" y="176" width="568" height="50"/>
-                                <subviews>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="IhB-wn-c4U" customClass="HTPressableButton">
-                                        <rect key="frame" x="211" y="6" width="145" height="38"/>
-                                        <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
-                                        <state key="normal" title="Save to Flight Log">
-                                            <color key="titleColor" red="1" green="0.99997437" blue="0.99999129769999995" alpha="1" colorSpace="calibratedRGB"/>
-                                            <color key="titleShadowColor" white="0.5" alpha="1" colorSpace="calibratedWhite"/>
-                                        </state>
-                                        <connections>
-                                            <action selector="storeTimeTapped" destination="8rJ-Kc-sve" eventType="touchUpInside" id="Phh-BN-npj"/>
-                                        </connections>
-                                    </button>
-                                </subviews>
-                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
-                                <constraints>
-                                    <constraint firstAttribute="centerY" secondItem="IhB-wn-c4U" secondAttribute="centerY" id="0Hy-Mq-O8p"/>
-                                    <constraint firstAttribute="centerX" secondItem="IhB-wn-c4U" secondAttribute="centerX" id="F9k-3t-zbO"/>
-                                </constraints>
+                                <variation key="default">
+                                    <mask key="constraints">
+                                        <exclude reference="gCB-Eu-qor"/>
+                                        <exclude reference="2Yf-Im-ao7"/>
+                                        <exclude reference="0u7-Sw-sVP"/>
+                                    </mask>
+                                </variation>
                             </view>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="o5J-YZ-fuK">
-                                <rect key="frame" x="16" y="234" width="568" height="19.5"/>
+                                <rect key="frame" x="16" y="246" width="568" height="19.5"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="16"/>
                                 <color key="textColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
                                 <nil key="highlightedColor"/>
@@ -181,19 +198,13 @@
                         <constraints>
                             <constraint firstAttribute="trailingMargin" secondItem="I3C-mJ-5mJ" secondAttribute="trailing" id="0DR-0l-bQg"/>
                             <constraint firstItem="I3C-mJ-5mJ" firstAttribute="top" secondItem="L7p-HK-0SC" secondAttribute="bottom" id="4AM-RA-UEh"/>
-                            <constraint firstAttribute="trailingMargin" secondItem="Pmc-Ws-2HX" secondAttribute="trailing" id="AQQ-d6-Xo3"/>
-                            <constraint firstItem="Pmc-Ws-2HX" firstAttribute="top" secondItem="pab-Vw-pqP" secondAttribute="bottom" constant="16" id="BnO-fR-kSi"/>
-                            <constraint firstItem="Pmc-Ws-2HX" firstAttribute="leading" secondItem="QS5-Rx-YEW" secondAttribute="leadingMargin" id="CzZ-UM-5fK"/>
                             <constraint firstItem="5U3-vs-Z7w" firstAttribute="height" secondItem="0Re-Dm-EsE" secondAttribute="height" id="HhX-Uu-alo"/>
                             <constraint firstItem="pab-Vw-pqP" firstAttribute="top" secondItem="L7p-HK-0SC" secondAttribute="bottom" id="IHN-oD-2TE"/>
-                            <constraint firstItem="Djb-ko-YwX" firstAttribute="top" relation="greaterThanOrEqual" secondItem="Pmc-Ws-2HX" secondAttribute="bottom" id="Ifr-5s-HDj"/>
                             <constraint firstItem="o5J-YZ-fuK" firstAttribute="leading" secondItem="QS5-Rx-YEW" secondAttribute="leadingMargin" id="Tn5-l7-buE"/>
-                            <constraint firstItem="o5J-YZ-fuK" firstAttribute="top" secondItem="Pmc-Ws-2HX" secondAttribute="bottom" constant="8" id="aC1-ta-jPl"/>
                             <constraint firstAttribute="trailingMargin" secondItem="o5J-YZ-fuK" secondAttribute="trailing" id="bkK-jv-Hoh"/>
-                            <constraint firstItem="Pmc-Ws-2HX" firstAttribute="height" secondItem="pab-Vw-pqP" secondAttribute="height" id="drU-Ee-jwQ"/>
                             <constraint firstItem="pab-Vw-pqP" firstAttribute="top" secondItem="I3C-mJ-5mJ" secondAttribute="bottom" id="gEt-1N-9MS"/>
                             <constraint firstItem="pab-Vw-pqP" firstAttribute="leading" secondItem="QS5-Rx-YEW" secondAttribute="leading" id="jFX-gO-4x7"/>
-                            <constraint firstItem="5U3-vs-Z7w" firstAttribute="height" secondItem="IhB-wn-c4U" secondAttribute="height" id="lDM-cw-Jhf"/>
+                            <constraint firstItem="o5J-YZ-fuK" firstAttribute="top" secondItem="pab-Vw-pqP" secondAttribute="bottom" constant="16" id="vEE-ou-Gfq"/>
                             <constraint firstAttribute="trailing" secondItem="pab-Vw-pqP" secondAttribute="trailing" id="vQV-ua-iEr"/>
                             <constraint firstItem="I3C-mJ-5mJ" firstAttribute="leading" secondItem="QS5-Rx-YEW" secondAttribute="leadingMargin" id="x0P-1U-aek"/>
                             <constraint firstItem="Djb-ko-YwX" firstAttribute="top" relation="greaterThanOrEqual" secondItem="o5J-YZ-fuK" secondAttribute="bottom" id="zpd-gR-Da8"/>
@@ -201,7 +212,6 @@
                         <variation key="default">
                             <mask key="constraints">
                                 <exclude reference="IHN-oD-2TE"/>
-                                <exclude reference="Ifr-5s-HDj"/>
                             </mask>
                         </variation>
                     </view>
