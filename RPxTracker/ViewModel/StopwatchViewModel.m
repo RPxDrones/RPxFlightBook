@@ -57,7 +57,7 @@
 - (NSString*)formatTimerTime:(NSNumber *)time {
   NSDate* timerDate = [NSDate dateWithTimeIntervalSince1970:time.floatValue];
   NSDateFormatter* dateFormatter = [NSDateFormatter new];
-  dateFormatter.dateFormat = @"HH:mm:ss.SSS";
+  dateFormatter.dateFormat = @"HH:mm:ss.SS";
   dateFormatter.timeZone = [NSTimeZone timeZoneForSecondsFromGMT:0];
   return [dateFormatter stringFromDate:timerDate];
 }
