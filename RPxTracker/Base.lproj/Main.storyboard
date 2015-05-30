@@ -93,10 +93,10 @@
                                 <rect key="frame" x="0.0" y="110" width="600" height="120"/>
                                 <subviews>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="exn-CU-1yw" userLabel="Start view">
-                                        <rect key="frame" x="8" y="8" width="292" height="48"/>
+                                        <rect key="frame" x="0.0" y="0.0" width="300" height="52"/>
                                         <subviews>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5U3-vs-Z7w" customClass="HTPressableButton">
-                                                <rect key="frame" x="95" y="4" width="101" height="40"/>
+                                                <rect key="frame" x="99" y="6" width="101" height="40"/>
                                                 <constraints>
                                                     <constraint firstAttribute="height" constant="40" id="rea-3q-uKq"/>
                                                 </constraints>
@@ -117,10 +117,10 @@
                                         </constraints>
                                     </view>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Pmc-Ws-2HX" userLabel="Save view">
-                                        <rect key="frame" x="16" y="72" width="568" height="48"/>
+                                        <rect key="frame" x="16" y="68" width="568" height="52"/>
                                         <subviews>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="IhB-wn-c4U" customClass="HTPressableButton">
-                                                <rect key="frame" x="211" y="5" width="145" height="38"/>
+                                                <rect key="frame" x="211" y="6" width="145" height="40"/>
                                                 <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
                                                 <state key="normal" title="Save to Flight Log">
                                                     <color key="titleColor" red="1" green="0.99997437" blue="0.99999129769999995" alpha="1" colorSpace="calibratedRGB"/>
@@ -138,10 +138,10 @@
                                         </constraints>
                                     </view>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="c6u-tU-ZaX" userLabel="Reset view">
-                                        <rect key="frame" x="300" y="8" width="292" height="48"/>
+                                        <rect key="frame" x="300" y="0.0" width="300" height="52"/>
                                         <subviews>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="0Re-Dm-EsE" customClass="HTPressableButton">
-                                                <rect key="frame" x="95" y="4" width="101" height="40"/>
+                                                <rect key="frame" x="99" y="6" width="101" height="40"/>
                                                 <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
                                                 <state key="normal" title="Reset">
                                                     <color key="titleColor" red="1" green="0.99997437" blue="0.99999129769999995" alpha="1" colorSpace="calibratedRGB"/>
@@ -162,28 +162,60 @@
                                 <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
                                 <constraints>
                                     <constraint firstAttribute="bottomMargin" secondItem="c6u-tU-ZaX" secondAttribute="bottom" id="0u7-Sw-sVP"/>
+                                    <constraint firstItem="Pmc-Ws-2HX" firstAttribute="top" secondItem="pab-Vw-pqP" secondAttribute="top" constant="42" id="18a-6t-VFS">
+                                        <variation key="heightClass=compact" constant="0.0"/>
+                                    </constraint>
                                     <constraint firstItem="Pmc-Ws-2HX" firstAttribute="top" secondItem="c6u-tU-ZaX" secondAttribute="bottom" id="2Yf-Im-ao7"/>
-                                    <constraint firstAttribute="trailingMargin" secondItem="c6u-tU-ZaX" secondAttribute="trailing" id="7Xm-xN-jih"/>
+                                    <constraint firstItem="c6u-tU-ZaX" firstAttribute="leading" secondItem="Pmc-Ws-2HX" secondAttribute="trailing" id="450-Bo-oxf"/>
+                                    <constraint firstItem="Pmc-Ws-2HX" firstAttribute="leading" secondItem="exn-CU-1yw" secondAttribute="trailing" constant="-67" id="6zE-EQ-naO">
+                                        <variation key="heightClass=compact" constant="0.0"/>
+                                    </constraint>
+                                    <constraint firstAttribute="trailing" secondItem="c6u-tU-ZaX" secondAttribute="trailing" id="7Xm-xN-jih"/>
                                     <constraint firstItem="Pmc-Ws-2HX" firstAttribute="leading" secondItem="pab-Vw-pqP" secondAttribute="leading" constant="16" id="Ao4-sQ-hF8"/>
-                                    <constraint firstAttribute="height" constant="120" id="Che-fF-hD4"/>
+                                    <constraint firstAttribute="height" constant="120" id="Che-fF-hD4">
+                                        <variation key="heightClass=compact" constant="60"/>
+                                    </constraint>
+                                    <constraint firstItem="exn-CU-1yw" firstAttribute="width" secondItem="Pmc-Ws-2HX" secondAttribute="width" id="G7I-WX-9pC"/>
                                     <constraint firstAttribute="trailing" secondItem="Pmc-Ws-2HX" secondAttribute="trailing" constant="16" id="HAU-aV-qOc"/>
                                     <constraint firstItem="Pmc-Ws-2HX" firstAttribute="top" secondItem="exn-CU-1yw" secondAttribute="bottom" constant="16" id="HgS-wE-6Ko"/>
-                                    <constraint firstItem="c6u-tU-ZaX" firstAttribute="top" secondItem="pab-Vw-pqP" secondAttribute="topMargin" id="bua-eg-XER"/>
+                                    <constraint firstAttribute="bottom" secondItem="c6u-tU-ZaX" secondAttribute="bottom" constant="34" id="NZP-O5-waM">
+                                        <variation key="heightClass=compact" constant="0.0"/>
+                                    </constraint>
+                                    <constraint firstItem="5U3-vs-Z7w" firstAttribute="height" secondItem="IhB-wn-c4U" secondAttribute="height" id="Ydu-uJ-OUS"/>
+                                    <constraint firstItem="c6u-tU-ZaX" firstAttribute="top" secondItem="pab-Vw-pqP" secondAttribute="top" id="bua-eg-XER"/>
                                     <constraint firstAttribute="bottomMargin" secondItem="exn-CU-1yw" secondAttribute="bottom" id="gCB-Eu-qor"/>
-                                    <constraint firstItem="exn-CU-1yw" firstAttribute="leading" secondItem="pab-Vw-pqP" secondAttribute="leadingMargin" id="gSS-o0-gx0"/>
+                                    <constraint firstItem="exn-CU-1yw" firstAttribute="leading" secondItem="pab-Vw-pqP" secondAttribute="leading" id="gSS-o0-gx0"/>
                                     <constraint firstItem="c6u-tU-ZaX" firstAttribute="leading" secondItem="exn-CU-1yw" secondAttribute="trailing" id="if6-dx-cNz"/>
                                     <constraint firstAttribute="bottom" secondItem="Pmc-Ws-2HX" secondAttribute="bottom" id="ldc-Je-dOH"/>
                                     <constraint firstItem="c6u-tU-ZaX" firstAttribute="width" secondItem="exn-CU-1yw" secondAttribute="width" id="pGb-4y-6iV"/>
                                     <constraint firstItem="5U3-vs-Z7w" firstAttribute="width" secondItem="0Re-Dm-EsE" secondAttribute="width" id="pKu-XM-ZvM"/>
-                                    <constraint firstItem="exn-CU-1yw" firstAttribute="top" secondItem="pab-Vw-pqP" secondAttribute="topMargin" id="v7V-2T-HcQ"/>
+                                    <constraint firstItem="exn-CU-1yw" firstAttribute="top" secondItem="pab-Vw-pqP" secondAttribute="top" id="v7V-2T-HcQ"/>
                                     <constraint firstItem="c6u-tU-ZaX" firstAttribute="height" secondItem="Pmc-Ws-2HX" secondAttribute="height" id="xmN-BQ-xlO"/>
                                     <constraint firstItem="exn-CU-1yw" firstAttribute="height" secondItem="Pmc-Ws-2HX" secondAttribute="height" id="zxA-Fl-2dW"/>
                                 </constraints>
                                 <variation key="default">
                                     <mask key="constraints">
+                                        <exclude reference="G7I-WX-9pC"/>
                                         <exclude reference="gCB-Eu-qor"/>
+                                        <exclude reference="18a-6t-VFS"/>
                                         <exclude reference="2Yf-Im-ao7"/>
+                                        <exclude reference="6zE-EQ-naO"/>
                                         <exclude reference="0u7-Sw-sVP"/>
+                                        <exclude reference="450-Bo-oxf"/>
+                                        <exclude reference="NZP-O5-waM"/>
+                                    </mask>
+                                </variation>
+                                <variation key="heightClass=compact">
+                                    <mask key="constraints">
+                                        <include reference="G7I-WX-9pC"/>
+                                        <include reference="18a-6t-VFS"/>
+                                        <include reference="6zE-EQ-naO"/>
+                                        <exclude reference="Ao4-sQ-hF8"/>
+                                        <exclude reference="HAU-aV-qOc"/>
+                                        <exclude reference="HgS-wE-6Ko"/>
+                                        <include reference="450-Bo-oxf"/>
+                                        <include reference="NZP-O5-waM"/>
+                                        <exclude reference="if6-dx-cNz"/>
                                     </mask>
                                 </variation>
                             </view>
