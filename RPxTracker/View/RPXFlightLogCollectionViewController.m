@@ -9,6 +9,7 @@
 #import "RPxFlightLogCollectionViewCell.h"
 #import "RPxFlightLogEntryViewModel.h"
 #import "RPxFlightLogViewModel.h"
+#import <ReactiveCocoa/ReactiveCocoa.h>
 
 static const float kFlighLogCellHeight = 60.f;
 
@@ -25,7 +26,8 @@ static const float kFlighLogCellHeight = 60.f;
 
   self.isVertical = CGRectGetWidth(self.view.frame) < CGRectGetHeight(self.view.frame);
   self.viewModel = [RPxFlightLogViewModel new];
-  self.indexPathController.items = self.viewModel.logEntries;
+
+  RAC(self.indexPathController, items) = RACObserve(self.viewModel, logEntries);
 }
 
 - (void)collectionView:(UICollectionView*)collectionView

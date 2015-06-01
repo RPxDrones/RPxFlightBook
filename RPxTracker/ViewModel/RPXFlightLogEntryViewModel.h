@@ -6,6 +6,7 @@
 #import <Foundation/Foundation.h>
 
 @class UIImage;
+@class RPxFlightLogRecord;
 
 @interface RPxFlightLogEntryViewModel : NSObject
 
@@ -14,4 +15,5 @@
 @property(strong, nonatomic) NSString* startDateTime;
 @property(strong, nonatomic) NSString* durationTime;
 
+- (instancetype)initWithRecord:(RPxFlightLogRecord*)record;
 @end

@@ -7,6 +7,6 @@
 
 @interface RPxFlightLogViewModel : NSObject
 
-@property(strong, nonatomic) NSArray* logEntries;
+@property(readonly, nonatomic) NSArray* logEntries;
 
 @end
