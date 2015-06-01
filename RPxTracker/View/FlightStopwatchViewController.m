@@ -27,8 +27,8 @@
   [super viewDidLoad];
 
   self.startPauseTimer.buttonColor = [UIColor ht_peterRiverColor];
-  self.resetTimer.buttonColor = [UIColor ht_peterRiverColor];
-  self.storeTime.buttonColor = [UIColor ht_peterRiverColor];
+  self.resetTimer.buttonColor = [UIColor ht_pomegranateColor];
+  self.storeTime.buttonColor = [UIColor ht_greenSeaColor];
 
   self.viewModel = [StopwatchViewModel new];
 
