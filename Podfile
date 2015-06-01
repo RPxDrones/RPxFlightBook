@@ -1,5 +1,4 @@
-# Uncomment this line to define a global platform for your project
-platform :ios, '8.1'
+platform :ios, '8.3'
 
 inhibit_all_warnings!
 
@@ -7,6 +6,10 @@ pod 'Masonry'
 pod 'BlocksKit'
 pod 'MagicalRecord'
 pod 'ReactiveCocoa'
+pod 'ReactiveCocoaLayout'
+pod 'TLIndexPathTools'
+pod 'RDHCollectionViewGridLayout'
+
 pod 'FBDigitalFont', '~> 0.0.4'
 pod 'HTPressableButton'
 

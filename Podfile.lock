@@ -1,4 +1,5 @@
 PODS:
+  - Archimedes (1.1)
   - BlocksKit (2.2.5):
     - BlocksKit/All (= 2.2.5)
   - BlocksKit/All (2.2.5):
@@ -23,6 +24,7 @@ PODS:
   - MagicalRecord/Core (2.2)
   - Masonry (0.6.1)
   - OCMock (3.1.2)
+  - RDHCollectionViewGridLayout (1.2.1)
   - ReactiveCocoa (2.5):
     - ReactiveCocoa/UI (= 2.5)
   - ReactiveCocoa/Core (2.5):
@@ -30,6 +32,10 @@ PODS:
   - ReactiveCocoa/no-arc (2.5)
   - ReactiveCocoa/UI (2.5):
     - ReactiveCocoa/Core
+  - ReactiveCocoaLayout (0.4):
+    - Archimedes
+    - ReactiveCocoa (~> 2.0)
+  - TLIndexPathTools (0.3.15)
 
 DEPENDENCIES:
   - BlocksKit
@@ -38,15 +44,22 @@ DEPENDENCIES:
   - MagicalRecord
   - Masonry
   - OCMock
+  - RDHCollectionViewGridLayout
   - ReactiveCocoa
+  - ReactiveCocoaLayout
+  - TLIndexPathTools
 
 SPEC CHECKSUMS:
+  Archimedes: a181c40a4de8d6bb8ee21bb0f89e9cd758fbb3ce
   BlocksKit: 7f422b971407001178d181a43b99014ea2591fe6
   FBDigitalFont: 20a6c7d54b1302aa77facca9cd6be2bc4e3342d4
   HTPressableButton: 8e0108962e6e4620378dcfccdaaf363a10e98fa2
   MagicalRecord: f8a56bb87ab6552f20c4bb8681a1958a197ea3cd
   Masonry: 4972309f2f134de9dd312f4dc4a21359b50e6caa
   OCMock: a10ea9f0a6e921651f96f78b6faee95ebc813b92
+  RDHCollectionViewGridLayout: 580e29225e8a625b05226d3d3bcd88833720cfee
   ReactiveCocoa: e2db045570aa97c695e7aa97c2bcab222ae51f4a
+  ReactiveCocoaLayout: d4bf94128119e5c56ba7425a296d58e1e9a4d7da
+  TLIndexPathTools: 23e38a2088ad460f97d20e82b6b054ae99e0e982
 
 COCOAPODS: 0.37.2
