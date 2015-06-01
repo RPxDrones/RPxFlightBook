@@ -12,7 +12,7 @@
 
 @property(strong, nonatomic) Stopwatch* stopwatch;
 @property(assign, nonatomic) BOOL hasDataToSave;
-
+@property(strong, nonatomic) NSCalendar* calendar;
 @end
 
 @implementation StopwatchViewModel
@@ -22,6 +22,7 @@
   if (self) {
 
     _stopwatch = [Stopwatch new];
+    _calendar = [NSCalendar new];
 
     @weakify(self);
     RAC(self, startPauseTitle) = [RACObserve(_stopwatch, running) map:^(NSNumber* isRunning) {
@@ -54,13 +55,21 @@
 
 }
 
-- (NSString*)formatTimerTime:(NSNumber *)time {
+- (NSString*)formatTimerTime:(NSNumber*)time {
   NSDate* timerDate = [NSDate dateWithTimeIntervalSince1970:time.floatValue];
   NSDateFormatter* dateFormatter = [NSDateFormatter new];
-  dateFormatter.dateFormat = @"HH:mm:ss.SS";
-  dateFormatter.timeZone = [NSTimeZone timeZoneForSecondsFromGMT:0];
+  dateFormatter.dateFormat = [self dateFormatForStopwatchTime:timerDate];
+  dateFormatter.calendar = self.calendar;
+//  dateFormatter.timeZone = [NSTimeZone timeZoneForSecondsFromGMT:0];
   return [dateFormatter stringFromDate:timerDate];
 }
+
+- (NSString*)dateFormatForStopwatchTime:(NSDate*)stopwatchTime {
+  NSInteger hours = [self.calendar component:NSCalendarUnitHour
+                                                   fromDate:stopwatchTime];
+  return hours ? @"HH:mm:ss.SS" : @"mm:ss.SS";
+}
+
 
 - (void)pause {
   [self.stopwatch pause];
@@ -77,7 +86,9 @@
   NSDateFormatter* dateFormatter = [NSDateFormatter new];
   dateFormatter.dateFormat = @"MMM dd, YYYY HH:mm";
 
-  NSString* logEntry = [NSString stringWithFormat:@"%@: %@", [dateFormatter stringFromDate:self.stopwatch.startTime], self.currentTime];
+  NSString* logEntry = [NSString stringWithFormat:@"%@: %@",
+                                                  [dateFormatter stringFromDate:self.stopwatch.startTime],
+                                                  self.currentTime];
   if (self.flightLog) {
     self.flightLog = [self.flightLog stringByAppendingFormat:@"\n%@", logEntry];
   }
