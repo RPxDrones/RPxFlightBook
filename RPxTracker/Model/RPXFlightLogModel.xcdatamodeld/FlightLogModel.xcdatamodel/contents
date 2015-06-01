@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <model userDefinedModelVersionIdentifier="" type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="7701" systemVersion="14D136" minimumToolsVersion="Automatic" macOSVersion="Automatic" iOSVersion="Automatic">
-    <entity name="Battery" syncable="YES">
+    <entity name="Battery" representedClassName="RPxBattery" syncable="YES">
         <attribute name="capacity" optional="YES" attributeType="Integer 16" defaultValueString="0" syncable="YES"/>
         <attribute name="image" optional="YES" attributeType="Binary" allowsExternalBinaryDataStorage="YES" syncable="YES"/>
         <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
-        <relationship name="logRecords" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="LogRecord" inverseName="battery" inverseEntity="LogRecord" syncable="YES"/>
+        <relationship name="logRecords" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="FlightLogRecord" inverseName="battery" inverseEntity="FlightLogRecord" syncable="YES"/>
         <relationship name="models" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="RCModel" inverseName="batteries" inverseEntity="RCModel" syncable="YES"/>
     </entity>
-    <entity name="LogRecord" syncable="YES">
+    <entity name="FlightLogRecord" representedClassName="RPxFlightLogRecord" syncable="YES">
         <attribute name="duration" optional="YES" attributeType="Double" defaultValueString="0.0" syncable="YES"/>
         <attribute name="startTime" optional="YES" attributeType="Date" syncable="YES"/>
         <relationship name="battery" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Battery" inverseName="logRecords" inverseEntity="Battery" syncable="YES"/>
         <relationship name="model" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="RCModel" inverseName="logRecords" inverseEntity="RCModel" syncable="YES"/>
     </entity>
-    <entity name="RCModel" syncable="YES">
+    <entity name="RCModel" representedClassName="RPxRCModel" syncable="YES">
         <attribute name="image" optional="YES" attributeType="Binary" allowsExternalBinaryDataStorage="YES" syncable="YES"/>
         <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
         <relationship name="batteries" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="Battery" inverseName="models" inverseEntity="Battery" syncable="YES"/>
-        <relationship name="logRecords" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="LogRecord" inverseName="model" inverseEntity="LogRecord" syncable="YES"/>
+        <relationship name="logRecords" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="FlightLogRecord" inverseName="model" inverseEntity="FlightLogRecord" syncable="YES"/>
     </entity>
     <elements>
-        <element name="Battery" positionX="-441" positionY="-27" width="128" height="118"/>
-        <element name="LogRecord" positionX="-261" positionY="-294" width="128" height="103"/>
-        <element name="RCModel" positionX="-56" positionY="-9" width="128" height="103"/>
+        <element name="Battery" positionX="-441" positionY="-27" width="128" height="120"/>
+        <element name="FlightLogRecord" positionX="-261" positionY="-294" width="128" height="105"/>
+        <element name="RCModel" positionX="-56" positionY="-9" width="128" height="105"/>
     </elements>
 </model>
