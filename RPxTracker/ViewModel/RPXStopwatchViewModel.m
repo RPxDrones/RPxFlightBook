@@ -3,25 +3,25 @@
 // Copyright (c) 2015 RPxCopter Team. All rights reserved.
 //
 
-#import "StopwatchViewModel.h"
-#import "Stopwatch.h"
+#import "RPxStopwatchViewModel.h"
+#import "RPxStopwatch.h"
 #import <ReactiveCocoa/ReactiveCocoa.h>
 #import <Foundation/Foundation.h>
 
-@interface StopwatchViewModel ()
+@interface RPxStopwatchViewModel ()
 
-@property(strong, nonatomic) Stopwatch* stopwatch;
+@property(strong, nonatomic) RPxStopwatch* stopwatch;
 @property(assign, nonatomic) BOOL hasDataToSave;
 @property(strong, nonatomic) NSCalendar* calendar;
 @end
 
-@implementation StopwatchViewModel
+@implementation RPxStopwatchViewModel
 
 - (instancetype)init {
   self = [super init];
   if (self) {
 
-    _stopwatch = [Stopwatch new];
+    _stopwatch = [RPxStopwatch new];
     _calendar = [NSCalendar new];
 
     @weakify(self);

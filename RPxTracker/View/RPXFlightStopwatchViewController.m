@@ -3,25 +3,25 @@
 //  Copyright (c) 2015 RPxCopter Team. All rights reserved.
 //
 
-#import "FlightStopwatchViewController.h"
+#import "RPxFlightStopwatchViewController.h"
 #import "HTPressableButton.h"
 #import "UIColor+HTColor.h"
-#import "StopwatchViewModel.h"
+#import "RPxStopwatchViewModel.h"
 #import <ReactiveCocoa/ReactiveCocoa.h>
 
-@interface FlightStopwatchViewController ()
+@interface RPxFlightStopwatchViewController ()
 
 @property(weak, nonatomic) IBOutlet UILabel* timeLabel;
 @property(weak, nonatomic) IBOutlet HTPressableButton* startPauseTimer;
 @property(weak, nonatomic) IBOutlet HTPressableButton* resetTimer;
 @property(weak, nonatomic) IBOutlet HTPressableButton* storeTime;
 
-@property(strong, nonatomic) StopwatchViewModel* viewModel;
+@property(strong, nonatomic) RPxStopwatchViewModel* viewModel;
 @property (weak, nonatomic) IBOutlet UILabel *flightLogLabel;
 
 @end
 
-@implementation FlightStopwatchViewController
+@implementation RPxFlightStopwatchViewController
 
 - (void)viewDidLoad {
   [super viewDidLoad];
@@ -30,7 +30,7 @@
   self.resetTimer.buttonColor = [UIColor ht_pomegranateColor];
   self.storeTime.buttonColor = [UIColor ht_greenSeaColor];
 
-  self.viewModel = [StopwatchViewModel new];
+  self.viewModel = [RPxStopwatchViewModel new];
 
   RAC(self.timeLabel, text) = RACObserve(self.viewModel, currentTime);
   RAC(self.flightLogLabel, text) = RACObserve(self.viewModel, flightLog);

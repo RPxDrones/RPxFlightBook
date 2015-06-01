@@ -3,11 +3,11 @@
 // Copyright (c) 2015 RPxCopter Team. All rights reserved.
 //
 
-#import "FlightLogCollectionViewCell.h"
-#import "FlightLogEntryViewModel.h"
+#import "RPxFlightLogCollectionViewCell.h"
+#import "RPxFlightLogEntryViewModel.h"
 #import <Masonry/Masonry.h>
 
-@interface FlightLogCollectionViewCell ()
+@interface RPxFlightLogCollectionViewCell ()
 
 @property(weak, nonatomic) IBOutlet UIImageView* batteryImageView;
 @property(weak, nonatomic) IBOutlet UIImageView* modelImageView;
@@ -16,7 +16,7 @@
 
 @end
 
-@implementation FlightLogCollectionViewCell
+@implementation RPxFlightLogCollectionViewCell
 
 - (void)awakeFromNib {
   [super awakeFromNib];
@@ -26,7 +26,7 @@
   }];
 }
 
-- (void)setViewModel:(FlightLogEntryViewModel*)viewModel {
+- (void)setViewModel:(RPxFlightLogEntryViewModel*)viewModel {
   if (_viewModel != viewModel) {
     _viewModel = viewModel;
 

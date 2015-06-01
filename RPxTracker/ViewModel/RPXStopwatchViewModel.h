@@ -5,7 +5,7 @@
 
 #import <Foundation/Foundation.h>
 
-@interface StopwatchViewModel : NSObject
+@interface RPxStopwatchViewModel : NSObject
 
 @property(strong, nonatomic) NSString* currentTime;
 @property(strong, nonatomic) NSString* startPauseTitle;

@@ -4,9 +4,9 @@
 //
 
 #import <UIKit/UIKit.h>
-#import "FlightLogEntryViewModel.h"
+#import "RPxFlightLogEntryViewModel.h"
 
-@implementation FlightLogEntryViewModel
+@implementation RPxFlightLogEntryViewModel
 
 - (instancetype)init {
   self = [super init];

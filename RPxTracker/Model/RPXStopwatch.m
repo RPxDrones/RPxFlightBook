@@ -3,11 +3,11 @@
 // Copyright (c) 2015 RPxCopter Team. All rights reserved.
 //
 
-#import "Stopwatch.h"
+#import "RPxStopwatch.h"
 #import <ReactiveCocoa/ReactiveCocoa.h>
 #import <BlocksKit/BlocksKit.h>
 
-@interface Stopwatch ()
+@interface RPxStopwatch ()
 
 @property(strong, nonatomic) NSTimer* timer;
 @property(assign, nonatomic) NSTimeInterval timeElapsed;
@@ -18,7 +18,7 @@
 @end
 
 
-@implementation Stopwatch
+@implementation RPxStopwatch
 
 - (void)setTimer:(NSTimer*)timer {
   _timer = timer;

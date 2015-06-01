@@ -5,7 +5,7 @@
 
 #import <UIKit/UIKit.h>
 
-@interface FlightStopwatchViewController : UIViewController
+@interface RPxFlightStopwatchViewController : UIViewController
 
 
 @end

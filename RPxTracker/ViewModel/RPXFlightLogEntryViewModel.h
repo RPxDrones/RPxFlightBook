@@ -7,7 +7,7 @@
 
 @class UIImage;
 
-@interface FlightLogEntryViewModel : NSObject
+@interface RPxFlightLogEntryViewModel : NSObject
 
 @property(strong, nonatomic) UIImage* batteryImage;
 @property(strong, nonatomic) UIImage* modelImage;

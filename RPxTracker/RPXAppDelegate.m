@@ -3,13 +3,13 @@
 //  Copyright (c) 2015 RPxCopter Team. All rights reserved.
 //
 
-#import "AppDelegate.h"
+#import "RPxAppDelegate.h"
 
-@interface AppDelegate ()
+@interface RPxAppDelegate ()
 
 @end
 
-@implementation AppDelegate
+@implementation RPxAppDelegate
 
 
 - (BOOL)application:(UIApplication*)application didFinishLaunchingWithOptions:(NSDictionary*)launchOptions {

@@ -5,7 +5,7 @@
 
 #import <Foundation/Foundation.h>
 
-@interface FlightLogViewModel : NSObject
+@interface RPxFlightLogViewModel : NSObject
 
 @property(strong, nonatomic) NSArray* logEntries;
 
