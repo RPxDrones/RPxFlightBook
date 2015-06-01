@@ -1,5 +1,9 @@
 #import "_RPxRCModel.h"
 
+@class UIImage;
+
 @interface RPxRCModel : _RPxRCModel {}
-// Custom logic goes here.
+
+@property(strong, nonatomic) UIImage* image;
+
 @end

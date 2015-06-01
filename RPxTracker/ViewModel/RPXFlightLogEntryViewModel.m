@@ -27,8 +27,8 @@
 - (instancetype)initWithRecord:(RPxFlightLogRecord*)record {
   self = [super init];
   if (self) {
-    _batteryImage = [UIImage imageWithData:record.battery.image];
-    _modelImage = [UIImage imageWithData:record.model.image];
+    _batteryImage = record.battery.image;
+    _modelImage = record.model.image;
 
     _startDateTime = @"May 31 12:54";
     _durationTime = @"00:25:31";

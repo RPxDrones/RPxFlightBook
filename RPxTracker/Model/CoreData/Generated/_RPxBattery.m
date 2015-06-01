@@ -5,7 +5,7 @@
 
 const struct RPxBatteryAttributes RPxBatteryAttributes = {
 	.capacity = @"capacity",
-	.image = @"image",
+	.imageData = @"imageData",
 	.name = @"name",
 };
 
@@ -69,7 +69,7 @@ const struct RPxBatteryRelationships RPxBatteryRelationships = {
 	[self setPrimitiveCapacity:@(value_)];
 }
 
-@dynamic image;
+@dynamic imageData;
 
 @dynamic name;
 

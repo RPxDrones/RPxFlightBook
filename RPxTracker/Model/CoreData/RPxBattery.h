@@ -1,5 +1,9 @@
 #import "_RPxBattery.h"
 
+@class UIImage;
+
 @interface RPxBattery : _RPxBattery {}
-// Custom logic goes here.
+
+@property(strong, nonatomic) UIImage* image;
+
 @end

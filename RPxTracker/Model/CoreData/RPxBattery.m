@@ -1,4 +1,5 @@
 #import "RPxBattery.h"
+#import <UIKit/UIKit.h>
 
 @interface RPxBattery ()
 
@@ -8,6 +9,12 @@
 
 @implementation RPxBattery
 
-// Custom logic goes here.
+- (UIImage*)image {
+  return [UIImage imageWithData:self.imageData];
+}
+
+- (void)setImage:(UIImage*)image {
+  self.imageData = UIImagePNGRepresentation(image);
+}
 
 @end

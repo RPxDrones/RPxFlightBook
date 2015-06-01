@@ -4,7 +4,7 @@
 #import "_RPxRCModel.h"
 
 const struct RPxRCModelAttributes RPxRCModelAttributes = {
-	.image = @"image",
+	.imageData = @"imageData",
 	.name = @"name",
 };
 
@@ -42,7 +42,7 @@ const struct RPxRCModelRelationships RPxRCModelRelationships = {
 	return keyPaths;
 }
 
-@dynamic image;
+@dynamic imageData;
 
 @dynamic name;
 

@@ -4,7 +4,7 @@
 @import CoreData;
 
 extern const struct RPxRCModelAttributes {
-	__unsafe_unretained NSString *image;
+	__unsafe_unretained NSString *imageData;
 	__unsafe_unretained NSString *name;
 } RPxRCModelAttributes;
 
@@ -25,9 +25,9 @@ extern const struct RPxRCModelRelationships {
 + (NSEntityDescription*)entityInManagedObjectContext:(NSManagedObjectContext*)moc_;
 @property (nonatomic, readonly, strong) RPxRCModelID* objectID;
 
-@property (nonatomic, strong) NSData* image;
+@property (nonatomic, strong) NSData* imageData;
 
-//- (BOOL)validateImage:(id*)value_ error:(NSError**)error_;
+//- (BOOL)validateImageData:(id*)value_ error:(NSError**)error_;
 
 @property (nonatomic, strong) NSString* name;
 
@@ -61,8 +61,8 @@ extern const struct RPxRCModelRelationships {
 
 @interface _RPxRCModel (CoreDataGeneratedPrimitiveAccessors)
 
-- (NSData*)primitiveImage;
-- (void)setPrimitiveImage:(NSData*)value;
+- (NSData*)primitiveImageData;
+- (void)setPrimitiveImageData:(NSData*)value;
 
 - (NSString*)primitiveName;
 - (void)setPrimitiveName:(NSString*)value;

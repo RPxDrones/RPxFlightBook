@@ -1,4 +1,5 @@
 #import "RPxRCModel.h"
+#import <UIKit/UIKit.h>
 
 @interface RPxRCModel ()
 
@@ -8,6 +9,12 @@
 
 @implementation RPxRCModel
 
-// Custom logic goes here.
+- (UIImage*)image {
+  return [UIImage imageWithData:self.imageData];
+}
+
+- (void)setImage:(UIImage*)image {
+  self.imageData = UIImagePNGRepresentation(image);
+}
 
 @end

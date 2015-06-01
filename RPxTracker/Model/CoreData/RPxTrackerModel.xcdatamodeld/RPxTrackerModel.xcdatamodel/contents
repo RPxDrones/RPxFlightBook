@@ -2,7 +2,7 @@
 <model userDefinedModelVersionIdentifier="" type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="7701" systemVersion="14D136" minimumToolsVersion="Automatic" macOSVersion="Automatic" iOSVersion="Automatic">
     <entity name="Battery" representedClassName="RPxBattery" syncable="YES">
         <attribute name="capacity" optional="YES" attributeType="Integer 16" defaultValueString="0" syncable="YES"/>
-        <attribute name="image" optional="YES" attributeType="Binary" allowsExternalBinaryDataStorage="YES" syncable="YES"/>
+        <attribute name="imageData" optional="YES" attributeType="Binary" allowsExternalBinaryDataStorage="YES" syncable="YES"/>
         <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
         <relationship name="logRecords" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="FlightLogRecord" inverseName="battery" inverseEntity="FlightLogRecord" syncable="YES"/>
         <relationship name="models" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="RCModel" inverseName="batteries" inverseEntity="RCModel" syncable="YES"/>
@@ -14,7 +14,7 @@
         <relationship name="model" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="RCModel" inverseName="logRecords" inverseEntity="RCModel" syncable="YES"/>
     </entity>
     <entity name="RCModel" representedClassName="RPxRCModel" syncable="YES">
-        <attribute name="image" optional="YES" attributeType="Binary" allowsExternalBinaryDataStorage="YES" syncable="YES"/>
+        <attribute name="imageData" optional="YES" attributeType="Binary" allowsExternalBinaryDataStorage="YES" syncable="YES"/>
         <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
         <relationship name="batteries" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="Battery" inverseName="models" inverseEntity="Battery" syncable="YES"/>
         <relationship name="logRecords" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="FlightLogRecord" inverseName="model" inverseEntity="FlightLogRecord" syncable="YES"/>

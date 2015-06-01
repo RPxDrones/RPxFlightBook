@@ -31,11 +31,11 @@
   [RPxFlightLogRecord MR_truncateAllInContext:localContext];
 
   RPxBattery* battery = [RPxBattery insertInManagedObjectContext:localContext];
-  battery.image = UIImagePNGRepresentation([UIImage imageNamed:@"BatterySample"]);
+  battery.image = [UIImage imageNamed:@"BatterySample"];
   battery.name = @"Sample battery";
 
   RPxRCModel* model = [RPxRCModel insertInManagedObjectContext:localContext];
-  model.image = UIImagePNGRepresentation([UIImage imageNamed:@"CopterSample"]);
+  model.image = [UIImage imageNamed:@"CopterSample"];
   model.name = @"Sample Copter";
   model.batteries = [NSSet setWithArray:@[battery]];
 
