@@ -47,6 +47,6 @@
     record.startTime = [NSDate new];
     record.duration = @(500.1234);
   }
-};
+}
 
 @end
