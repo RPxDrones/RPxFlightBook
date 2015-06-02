@@ -6,4 +6,5 @@
 
 @property(strong, nonatomic) UIImage* image;
 
++ (instancetype)createSampleModelInContext:(NSManagedObjectContext*)context;
 @end

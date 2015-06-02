@@ -9,6 +9,13 @@
 
 @implementation RPxRCModel
 
++ (instancetype)createSampleModelInContext:(NSManagedObjectContext*)context {
+  RPxRCModel* rcModel = [self insertInManagedObjectContext:context];
+  rcModel.image = [UIImage imageNamed:@"CopterSample"];
+  rcModel.name = @"Sample rcModel";
+  return rcModel;
+}
+
 - (UIImage*)image {
   return [UIImage imageWithData:self.imageData];
 }

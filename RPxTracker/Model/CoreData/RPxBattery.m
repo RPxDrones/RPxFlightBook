@@ -9,6 +9,13 @@
 
 @implementation RPxBattery
 
++ (instancetype)createSampleBatteryInContext:(NSManagedObjectContext*)context {
+  RPxBattery* battery = [self insertInManagedObjectContext:context];
+  battery.image = [UIImage imageNamed:@"BatterySample"];
+  battery.name = @"Sample battery";
+  return battery;
+}
+
 - (UIImage*)image {
   return [UIImage imageWithData:self.imageData];
 }

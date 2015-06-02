@@ -27,7 +27,7 @@
 
 //    [self deleteAllRecords];
 
-#if 1
+#if 0
     [MagicalRecord saveWithBlock:^(NSManagedObjectContext* localContext) {
         [self pupulateTestDataInContext:localContext];
     }];
@@ -47,16 +47,12 @@
 - (void)pupulateTestDataInContext:(NSManagedObjectContext*)localContext {
   [RPxFlightLogRecord MR_truncateAllInContext:localContext];
 
-  RPxBattery* battery = [RPxBattery insertInManagedObjectContext:localContext];
-  battery.image = [UIImage imageNamed:@"BatterySample"];
-  battery.name = @"Sample battery";
+  RPxRCModel* model = [RPxRCModel createSampleModelInContext:localContext];
 
-  RPxRCModel* model = [RPxRCModel insertInManagedObjectContext:localContext];
-  model.image = [UIImage imageNamed:@"CopterSample"];
-  model.name = @"Sample Copter";
-  model.batteries = [NSSet setWithArray:@[battery]];
+  RPxBattery* battery = [RPxBattery createSampleBatteryInContext:localContext];
+  [battery addModelsObject:model];
 
-  int i = 15;
+  int i = 7;
   while (--i) {
     RPxFlightLogRecord* record = [RPxFlightLogRecord insertInManagedObjectContext:localContext];
     record.battery = battery;
