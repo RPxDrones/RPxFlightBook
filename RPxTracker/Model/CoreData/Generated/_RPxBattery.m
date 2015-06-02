@@ -7,6 +7,7 @@ const struct RPxBatteryAttributes RPxBatteryAttributes = {
 	.capacity = @"capacity",
 	.imageData = @"imageData",
 	.name = @"name",
+	.purchaseDate = @"purchaseDate",
 };
 
 const struct RPxBatteryRelationships RPxBatteryRelationships = {
@@ -72,6 +73,8 @@ const struct RPxBatteryRelationships RPxBatteryRelationships = {
 @dynamic imageData;
 
 @dynamic name;
+
+@dynamic purchaseDate;
 
 @dynamic logRecords;
 

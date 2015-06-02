@@ -12,8 +12,8 @@
 
 @implementation RPxAppDelegate
 
-
 - (BOOL)application:(UIApplication*)application didFinishLaunchingWithOptions:(NSDictionary*)launchOptions {
+  NSLog(@"Home director: %@", NSHomeDirectory());
   [MagicalRecord setupCoreDataStackWithAutoMigratingSqliteStoreNamed:@"RPxTrackerModel"];
   return YES;
 }

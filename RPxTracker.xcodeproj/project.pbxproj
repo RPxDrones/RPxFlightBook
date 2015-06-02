@@ -18,6 +18,7 @@
 		7C157F9D1B1C389F00130BFF /* _RPxRCModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C157F9A1B1C389F00130BFF /* _RPxRCModel.m */; };
 		7C157F9E1B1C446400130BFF /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = A09425D7D22508B9AD7B770C /* LaunchScreen.xib */; };
 		7C157F9F1B1C446600130BFF /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A0942A4971C0A3B53900C0DC /* Main.storyboard */; };
+		A09420DD4A648F8FDC247437 /* RPxFormatters.m in Sources */ = {isa = PBXBuildFile; fileRef = A09428D0C421AC973DD6B246 /* RPxFormatters.m */; };
 		A094213FDD8A2C26D1536FAB /* RPxFlightLogViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A0942DE9550656F9826E4F02 /* RPxFlightLogViewModel.m */; };
 		A0942154B3BACC6BBD354776 /* RPxBatteryRegistryViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A094201E18E8D1C288EBB071 /* RPxBatteryRegistryViewController.m */; };
 		A094267207F9289B528A6EA3 /* RPxStopwatchViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A0942CDE698A1C190ED07CB3 /* RPxStopwatchViewModel.m */; };
@@ -74,6 +75,7 @@
 		A09421D8AEE197F76B0B718E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = RPxTracker/Base.lproj/LaunchScreen.xib; sourceTree = SOURCE_ROOT; };
 		A094225AE5E046B895F83888 /* RPxFlightStopwatchViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RPxFlightStopwatchViewController.h; sourceTree = "<group>"; };
 		A09422967940BBDA53525871 /* RPxFlightLogCollectionViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RPxFlightLogCollectionViewController.m; sourceTree = "<group>"; };
+		A09423266839E26473830367 /* RPxFormatters.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RPxFormatters.h; sourceTree = "<group>"; };
 		A09425E0ABF600B4D6D73686 /* RPxFlightLogCollectionViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RPxFlightLogCollectionViewController.h; sourceTree = "<group>"; };
 		A0942626786C0FBCED800821 /* RPxStopwatchViewModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RPxStopwatchViewModel.h; sourceTree = "<group>"; };
 		A094262D783305F9268445F9 /* RPxFlightLog.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RPxFlightLog.h; sourceTree = "<group>"; };
@@ -82,6 +84,7 @@
 		A09427E37ACA3647FC1B3975 /* bootstrap */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = bootstrap; sourceTree = "<group>"; };
 		A094285F2FF48D43A39E244C /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
 		A094288BE5C83932F834CD07 /* RPxFlightLogViewModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RPxFlightLogViewModel.h; sourceTree = "<group>"; };
+		A09428D0C421AC973DD6B246 /* RPxFormatters.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RPxFormatters.m; sourceTree = "<group>"; };
 		A0942965196D3B6F08FA0302 /* RPxFlightLog.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RPxFlightLog.m; sourceTree = "<group>"; };
 		A0942C9AFF033CA9A84AF14B /* RPxAppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RPxAppDelegate.h; sourceTree = "<group>"; };
 		A0942CDE698A1C190ED07CB3 /* RPxStopwatchViewModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RPxStopwatchViewModel.m; sourceTree = "<group>"; };
@@ -227,6 +230,8 @@
 				A094288BE5C83932F834CD07 /* RPxFlightLogViewModel.h */,
 				A094201567DE0E7245170927 /* RPxFlightLogEntryViewModel.m */,
 				A0942FBAFB8D50617DE758AB /* RPxFlightLogEntryViewModel.h */,
+				A09428D0C421AC973DD6B246 /* RPxFormatters.m */,
+				A09423266839E26473830367 /* RPxFormatters.h */,
 			);
 			path = ViewModel;
 			sourceTree = "<group>";
@@ -461,6 +466,7 @@
 				A0942743ABF43089541362C9 /* RPxFlightLogEntryViewModel.m in Sources */,
 				A0942B709A18173261540A2A /* RPxFlightLogCollectionViewController.m in Sources */,
 				A0942B6949C116E32AD1BB7F /* RPxFlightLog.m in Sources */,
+				A09420DD4A648F8FDC247437 /* RPxFormatters.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -7,6 +7,7 @@ extern const struct RPxBatteryAttributes {
 	__unsafe_unretained NSString *capacity;
 	__unsafe_unretained NSString *imageData;
 	__unsafe_unretained NSString *name;
+	__unsafe_unretained NSString *purchaseDate;
 } RPxBatteryAttributes;
 
 extern const struct RPxBatteryRelationships {
@@ -41,6 +42,10 @@ extern const struct RPxBatteryRelationships {
 @property (nonatomic, strong) NSString* name;
 
 //- (BOOL)validateName:(id*)value_ error:(NSError**)error_;
+
+@property (nonatomic, strong) NSDate* purchaseDate;
+
+//- (BOOL)validatePurchaseDate:(id*)value_ error:(NSError**)error_;
 
 @property (nonatomic, strong) NSSet *logRecords;
 
@@ -81,6 +86,9 @@ extern const struct RPxBatteryRelationships {
 
 - (NSString*)primitiveName;
 - (void)setPrimitiveName:(NSString*)value;
+
+- (NSDate*)primitivePurchaseDate;
+- (void)setPrimitivePurchaseDate:(NSDate*)value;
 
 - (NSMutableSet*)primitiveLogRecords;
 - (void)setPrimitiveLogRecords:(NSMutableSet*)value;

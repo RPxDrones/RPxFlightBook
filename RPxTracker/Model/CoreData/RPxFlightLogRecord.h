@@ -1,5 +1,13 @@
 #import "_RPxFlightLogRecord.h"
 
-@interface RPxFlightLogRecord : _RPxFlightLogRecord {}
-// Custom logic goes here.
+@class RPxRCModel;
+@class RPxBattery;
+@class RPxStopwatch;
+
+@interface RPxFlightLogRecord : _RPxFlightLogRecord
+
+- (void)setupWithModel:(RPxRCModel*)model
+               battery:(RPxBattery*)battery
+             stopwatch:(RPxStopwatch*)stopwatch;
+
 @end

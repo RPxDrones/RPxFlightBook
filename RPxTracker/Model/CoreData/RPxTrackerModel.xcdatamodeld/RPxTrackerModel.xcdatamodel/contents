@@ -4,6 +4,7 @@
         <attribute name="capacity" optional="YES" attributeType="Integer 16" defaultValueString="0" syncable="YES"/>
         <attribute name="imageData" optional="YES" attributeType="Binary" allowsExternalBinaryDataStorage="YES" syncable="YES"/>
         <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="purchaseDate" optional="YES" attributeType="Date" syncable="YES"/>
         <relationship name="logRecords" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="FlightLogRecord" inverseName="battery" inverseEntity="FlightLogRecord" syncable="YES"/>
         <relationship name="models" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="RCModel" inverseName="batteries" inverseEntity="RCModel" syncable="YES"/>
     </entity>
@@ -16,12 +17,13 @@
     <entity name="RCModel" representedClassName="RPxRCModel" syncable="YES">
         <attribute name="imageData" optional="YES" attributeType="Binary" allowsExternalBinaryDataStorage="YES" syncable="YES"/>
         <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="purchaseDate" optional="YES" attributeType="Date" syncable="YES"/>
         <relationship name="batteries" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="Battery" inverseName="models" inverseEntity="Battery" syncable="YES"/>
         <relationship name="logRecords" optional="YES" toMany="YES" deletionRule="Nullify" destinationEntity="FlightLogRecord" inverseName="model" inverseEntity="FlightLogRecord" syncable="YES"/>
     </entity>
     <elements>
-        <element name="Battery" positionX="-441" positionY="-27" width="128" height="120"/>
+        <element name="Battery" positionX="-441" positionY="-27" width="128" height="135"/>
         <element name="FlightLogRecord" positionX="-261" positionY="-294" width="128" height="105"/>
-        <element name="RCModel" positionX="-56" positionY="-9" width="128" height="105"/>
+        <element name="RCModel" positionX="-56" positionY="-9" width="128" height="120"/>
     </elements>
 </model>

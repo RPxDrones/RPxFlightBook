@@ -5,14 +5,18 @@
 
 #import "RPxStopwatchViewModel.h"
 #import "RPxStopwatch.h"
+#import "RPxFlightLogRecord.h"
+#import "NSManagedObject+MagicalRecord.h"
+#import "RPxRCModel.h"
+#import "RPxBattery.h"
+#import "RPxFormatters.h"
 #import <ReactiveCocoa/ReactiveCocoa.h>
-#import <Foundation/Foundation.h>
+#import <MagicalRecord/CoreData+MagicalRecord.h>
 
 @interface RPxStopwatchViewModel ()
 
 @property(strong, nonatomic) RPxStopwatch* stopwatch;
 @property(assign, nonatomic) BOOL hasDataToSave;
-@property(strong, nonatomic) NSCalendar* calendar;
 @end
 
 @implementation RPxStopwatchViewModel
@@ -22,7 +26,6 @@
   if (self) {
 
     _stopwatch = [RPxStopwatch new];
-    _calendar = [NSCalendar new];
 
     @weakify(self);
     RAC(self, startPauseTitle) = [RACObserve(_stopwatch, running) map:^(NSNumber* isRunning) {
@@ -31,7 +34,7 @@
 
     RAC(self, currentTime) = [RACObserve(_stopwatch, timeElapsed) map:^(NSNumber* timeElapsed) {
         @strongify(self);
-        return [self formatTimerTime:timeElapsed];
+        return [[RPxFormatters sharedInstance] formatDuration:timeElapsed];
     }];
   }
 
@@ -49,27 +52,9 @@
 }
 
 - (void)start {
-
   [self.stopwatch start];
   self.hasDataToSave = YES;
-
 }
-
-- (NSString*)formatTimerTime:(NSNumber*)time {
-  NSDate* timerDate = [NSDate dateWithTimeIntervalSince1970:time.floatValue];
-  NSDateFormatter* dateFormatter = [NSDateFormatter new];
-  dateFormatter.dateFormat = [self dateFormatForStopwatchTime:timerDate];
-  dateFormatter.calendar = self.calendar;
-//  dateFormatter.timeZone = [NSTimeZone timeZoneForSecondsFromGMT:0];
-  return [dateFormatter stringFromDate:timerDate];
-}
-
-- (NSString*)dateFormatForStopwatchTime:(NSDate*)stopwatchTime {
-  NSInteger hours = [self.calendar component:NSCalendarUnitHour
-                                                   fromDate:stopwatchTime];
-  return hours ? @"HH:mm:ss.SS" : @"mm:ss.SS";
-}
-
 
 - (void)pause {
   [self.stopwatch pause];
@@ -83,18 +68,14 @@
 }
 
 - (void)store {
-  NSDateFormatter* dateFormatter = [NSDateFormatter new];
-  dateFormatter.dateFormat = @"MMM dd, YYYY HH:mm";
+  RPxStopwatch* stopwatch = [self.stopwatch copy];
 
-  NSString* logEntry = [NSString stringWithFormat:@"%@: %@",
-                                                  [dateFormatter stringFromDate:self.stopwatch.startTime],
-                                                  self.currentTime];
-  if (self.flightLog) {
-    self.flightLog = [self.flightLog stringByAppendingFormat:@"\n%@", logEntry];
-  }
-  else {
-    self.flightLog = logEntry;
-  }
+  [MagicalRecord saveWithBlock:^(NSManagedObjectContext *localContext){
+      RPxFlightLogRecord* record = [RPxFlightLogRecord MR_createInContext:localContext];
+      [record setupWithModel:self.model
+                     battery:self.battery
+                   stopwatch:stopwatch];
+  }];
 }
 
 @end

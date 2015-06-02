@@ -5,7 +5,7 @@
 
 #import <Foundation/Foundation.h>
 
-@interface RPxStopwatch : NSObject
+@interface RPxStopwatch : NSObject <NSCopying>
 
 @property(readonly, nonatomic) NSDate* startTime;
 @property(readonly, nonatomic) NSTimeInterval timeElapsed;

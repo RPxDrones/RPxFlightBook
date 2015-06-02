@@ -6,6 +6,7 @@
 const struct RPxRCModelAttributes RPxRCModelAttributes = {
 	.imageData = @"imageData",
 	.name = @"name",
+	.purchaseDate = @"purchaseDate",
 };
 
 const struct RPxRCModelRelationships RPxRCModelRelationships = {
@@ -45,6 +46,8 @@ const struct RPxRCModelRelationships RPxRCModelRelationships = {
 @dynamic imageData;
 
 @dynamic name;
+
+@dynamic purchaseDate;
 
 @dynamic batteries;
 

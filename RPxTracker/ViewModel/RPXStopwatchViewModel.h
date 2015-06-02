@@ -5,6 +5,9 @@
 
 #import <Foundation/Foundation.h>
 
+@class RPxRCModel;
+@class RPxBattery;
+
 @interface RPxStopwatchViewModel : NSObject
 
 @property(strong, nonatomic) NSString* currentTime;
@@ -12,6 +15,8 @@
 @property(strong, nonatomic) NSString* flightLog;
 @property(readonly, nonatomic) BOOL hasDataToSave;
 
+@property(nonatomic, strong) RPxRCModel* model;
+@property(nonatomic, strong) RPxBattery* battery;
 - (void)startOrPause;
 - (void)start;
 - (void)pause;

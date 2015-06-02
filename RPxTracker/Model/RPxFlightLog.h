@@ -9,4 +9,6 @@
 
 @property(strong, nonatomic) NSArray* records;
 
+- (void)deleteAllRecords;
+
 @end

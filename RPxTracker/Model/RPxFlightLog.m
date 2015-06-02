@@ -7,24 +7,41 @@
 #import "RPxFlightLogRecord.h"
 #import "RPxBattery.h"
 #import "RPxRCModel.h"
+#import "NSNotificationCenter+RACSupport.h"
 #import <MagicalRecord/CoreData+MagicalRecord.h>
+#import <ReactiveCocoa/ReactiveCocoa.h>
 
 @implementation RPxFlightLog
 
 - (instancetype)init {
   self = [super init];
   if (self) {
+
+    [[[[NSNotificationCenter defaultCenter] rac_addObserverForName:NSManagedObjectContextObjectsDidChangeNotification
+                                                            object:[NSManagedObjectContext MR_defaultContext]]
+      takeUntil:[self rac_willDeallocSignal]]
+      subscribeNext:^(NSNotification *notification) {
+          [self fetchAllRecords];
+      }
+    ];
+
+//    [self deleteAllRecords];
+
+#if 1
     [MagicalRecord saveWithBlock:^(NSManagedObjectContext* localContext) {
         [self pupulateTestDataInContext:localContext];
-    }
-                   completion:^(BOOL success, NSError *error) {
-                       self.records = [RPxFlightLogRecord MR_findAllSortedBy:@"startTime"
-                                                               ascending:NO];
-                   }
-    ];
+    }];
+#endif
+
+    [self fetchAllRecords];
   }
 
   return self;
+}
+
+- (void)fetchAllRecords {
+  self.records = [RPxFlightLogRecord MR_findAllSortedBy:@"startTime"
+                                                      ascending:NO];
 }
 
 - (void)pupulateTestDataInContext:(NSManagedObjectContext*)localContext {
@@ -48,5 +65,10 @@
     record.duration = @(500.1234);
   }
 }
+
+- (void)deleteAllRecords {
+  [RPxFlightLogRecord MR_truncateAll];
+}
+
 
 @end

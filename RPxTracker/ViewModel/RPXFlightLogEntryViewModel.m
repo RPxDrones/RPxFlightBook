@@ -8,6 +8,7 @@
 #import "RPxFlightLogRecord.h"
 #import "RPxBattery.h"
 #import "RPxRCModel.h"
+#import "RPxFormatters.h"
 
 @implementation RPxFlightLogEntryViewModel
 
@@ -30,10 +31,9 @@
     _batteryImage = record.battery.image;
     _modelImage = record.model.image;
 
-    _startDateTime = @"May 31 12:54";
     _durationTime = @"00:25:31";
-//    _startDateTime = record.startTime;
-//    _durationTime = record.duration;
+    _startDateTime = [[RPxFormatters sharedInstance] formatDateTime:record.startTime];
+    _durationTime = [[RPxFormatters sharedInstance] formatDuration:record.duration];
   }
 
   return self;

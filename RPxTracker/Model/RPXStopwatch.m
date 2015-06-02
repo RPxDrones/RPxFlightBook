@@ -6,6 +6,7 @@
 #import "RPxStopwatch.h"
 #import <ReactiveCocoa/ReactiveCocoa.h>
 #import <BlocksKit/BlocksKit.h>
+#import <Foundation/Foundation.h>
 
 @interface RPxStopwatch ()
 
@@ -44,7 +45,6 @@
                                                         [self updateTimer];
                                                     }
                                                   repeats:YES];
-
 }
 
 - (void)updateTimer {
@@ -62,13 +62,23 @@
 
 - (void)reset {
   self.timeElapsed = 0;
-  if (self.running)
-  {
+  if (self.running) {
     self.startTime = [NSDate new];
   }
   else {
     self.startTime = nil;
   }
 }
+
+#pragma mark - NSCopying
+
+- (id)copyWithZone:(NSZone*)zone {
+  RPxStopwatch* copy = [RPxStopwatch new];
+  copy.timeElapsed = self.timeElapsed;
+  copy.startTime = [self.startTime copy];
+
+  return copy;
+}
+
 
 @end

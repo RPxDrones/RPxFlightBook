@@ -6,6 +6,7 @@
 extern const struct RPxRCModelAttributes {
 	__unsafe_unretained NSString *imageData;
 	__unsafe_unretained NSString *name;
+	__unsafe_unretained NSString *purchaseDate;
 } RPxRCModelAttributes;
 
 extern const struct RPxRCModelRelationships {
@@ -32,6 +33,10 @@ extern const struct RPxRCModelRelationships {
 @property (nonatomic, strong) NSString* name;
 
 //- (BOOL)validateName:(id*)value_ error:(NSError**)error_;
+
+@property (nonatomic, strong) NSDate* purchaseDate;
+
+//- (BOOL)validatePurchaseDate:(id*)value_ error:(NSError**)error_;
 
 @property (nonatomic, strong) NSSet *batteries;
 
@@ -66,6 +71,9 @@ extern const struct RPxRCModelRelationships {
 
 - (NSString*)primitiveName;
 - (void)setPrimitiveName:(NSString*)value;
+
+- (NSDate*)primitivePurchaseDate;
+- (void)setPrimitivePurchaseDate:(NSDate*)value;
 
 - (NSMutableSet*)primitiveBatteries;
 - (void)setPrimitiveBatteries:(NSMutableSet*)value;
