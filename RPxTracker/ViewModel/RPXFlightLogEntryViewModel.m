@@ -12,26 +12,12 @@
 
 @implementation RPxFlightLogEntryViewModel
 
-- (instancetype)init {
-  self = [super init];
-  if (self) {
-    _batteryImage = [UIImage imageNamed:@"BatterySample"];
-    _modelImage = [UIImage imageNamed:@"CopterSample"];
-    _startDateTime = @"May 31 12:54";
-    _durationTime = @"00:25:31";
-  }
-
-  return self;
-}
-
-
 - (instancetype)initWithRecord:(RPxFlightLogRecord*)record {
   self = [super init];
   if (self) {
     _batteryImage = record.battery.image;
     _modelImage = record.model.image;
 
-    _durationTime = @"00:25:31";
     _startDateTime = [[RPxFormatters sharedInstance] formatDateTime:record.startTime];
     _durationTime = [[RPxFormatters sharedInstance] formatDuration:record.duration];
   }
