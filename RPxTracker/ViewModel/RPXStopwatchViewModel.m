@@ -29,13 +29,11 @@
 
     _stopwatch = [RPxStopwatch new];
 
-    @weakify(self);
     RAC(self, startPauseTitle) = [RACObserve(_stopwatch, running) map:^(NSNumber* isRunning) {
         return isRunning.boolValue ? @"Pause" : @"Start";
     }];
 
     RAC(self, currentTime) = [RACObserve(_stopwatch, timeElapsed) map:^(NSNumber* timeElapsed) {
-        @strongify(self);
         return [[RPxFormatters sharedInstance] formatDuration:timeElapsed];
     }];
   }
