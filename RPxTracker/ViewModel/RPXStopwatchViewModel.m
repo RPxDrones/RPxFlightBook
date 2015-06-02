@@ -10,6 +10,8 @@
 #import "RPxRCModel.h"
 #import "RPxBattery.h"
 #import "RPxFormatters.h"
+#import "RPxRCModelViewModel+Private.h"
+#import "RPxBatteryViewModel+Private.h"
 #import <ReactiveCocoa/ReactiveCocoa.h>
 #import <MagicalRecord/CoreData+MagicalRecord.h>
 
@@ -72,8 +74,8 @@
 
   [MagicalRecord saveWithBlock:^(NSManagedObjectContext *localContext){
       RPxFlightLogRecord* record = [RPxFlightLogRecord MR_createInContext:localContext];
-      [record setupWithModel:self.model
-                     battery:self.battery
+      [record setupWithModel:self.rcModelViewModel.model
+                     battery:self.batteryViewModel.battery
                    stopwatch:stopwatch];
   }];
 }
