@@ -11,11 +11,12 @@
 #import "RPxFlightLogViewModel.h"
 #import <ReactiveCocoa/ReactiveCocoa.h>
 
-static const float kFlighLogCellHeight = 60.f;
+static const CGFloat kFlightLogCellHeight = 60.f;
+static const CGFloat kFlightLogCellRecommendedWidth = 320.f;
 
 @interface RPxFlightLogCollectionViewController () <UICollectionViewDelegateFlowLayout>
 
-@property(assign, nonatomic) BOOL isVertical;
+@property(assign, nonatomic) NSInteger numberOfColumns;
 
 @end
 
@@ -24,10 +25,15 @@ static const float kFlighLogCellHeight = 60.f;
 - (void)viewDidLoad {
   [super viewDidLoad];
 
-  self.isVertical = CGRectGetWidth(self.view.frame) < CGRectGetHeight(self.view.frame);
+  [self updateColumnsCountForSize:self.view.frame.size];
   self.viewModel = [RPxFlightLogViewModel new];
 
   RAC(self.indexPathController, items) = RACObserve(self.viewModel, logEntries);
+}
+
+- (void)updateColumnsCountForSize:(CGSize)size {
+
+  self.numberOfColumns = (NSInteger)floor(size.width / kFlightLogCellRecommendedWidth);
 }
 
 - (void)collectionView:(UICollectionView*)collectionView
@@ -42,20 +48,19 @@ static const float kFlighLogCellHeight = 60.f;
 
   CGFloat width = CGRectGetWidth(self.view.frame);
 
-  return CGSizeMake(self.isVertical ? width : width / 2, kFlighLogCellHeight);
+  return CGSizeMake(width / self.numberOfColumns, kFlightLogCellHeight);
 }
 
 - (void)viewWillTransitionToSize:(CGSize)size
        withTransitionCoordinator:(id<UIViewControllerTransitionCoordinator>)coordinator {
   [super viewWillTransitionToSize:size withTransitionCoordinator:coordinator];
 
-  self.isVertical = size.width < size.height;
+  [self updateColumnsCountForSize:size];
   [self.collectionViewLayout invalidateLayout];
   [coordinator animateAlongsideTransition:^(id<UIViewControllerTransitionCoordinatorContext> context) {
        [self.collectionView layoutIfNeeded];
    }
                                completion:nil];
 }
-
 
 @end

@@ -366,13 +366,14 @@
                                     <subviews>
                                         <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="BatterySample" translatesAutoresizingMaskIntoConstraints="NO" id="Zgg-Cl-s58">
                                             <rect key="frame" x="0.0" y="0.0" width="60" height="60"/>
+                                            <color key="backgroundColor" white="0.0" alpha="1" colorSpace="calibratedWhite"/>
                                             <constraints>
                                                 <constraint firstAttribute="width" secondItem="Zgg-Cl-s58" secondAttribute="height" id="tsB-Pp-sWq"/>
                                             </constraints>
                                         </imageView>
                                         <imageView userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="CopterSample" translatesAutoresizingMaskIntoConstraints="NO" id="3Dp-mb-THJ">
                                             <rect key="frame" x="60" y="0.0" width="60" height="60"/>
-                                            <color key="backgroundColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                                            <color key="backgroundColor" white="0.0" alpha="1" colorSpace="calibratedWhite"/>
                                             <constraints>
                                                 <constraint firstAttribute="width" secondItem="3Dp-mb-THJ" secondAttribute="height" id="Pa9-so-quy"/>
                                             </constraints>
