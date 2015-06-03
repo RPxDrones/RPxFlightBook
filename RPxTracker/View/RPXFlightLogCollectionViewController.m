@@ -12,7 +12,7 @@
 #import <ReactiveCocoa/ReactiveCocoa.h>
 
 static const CGFloat kFlightLogCellHeight = 60.f;
-static const CGFloat kFlightLogCellRecommendedWidth = 320.f;
+static const CGFloat kFlightLogCellRecommendedWidth = 240.f;
 
 @interface RPxFlightLogCollectionViewController () <UICollectionViewDelegateFlowLayout>
 
