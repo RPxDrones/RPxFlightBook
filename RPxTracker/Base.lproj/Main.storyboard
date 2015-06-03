@@ -86,7 +86,9 @@
                                 </subviews>
                                 <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
                                 <constraints>
-                                    <constraint firstAttribute="height" constant="60" id="2LU-CE-kYi"/>
+                                    <constraint firstAttribute="height" constant="60" id="2LU-CE-kYi">
+                                        <variation key="heightClass=compact" constant="50"/>
+                                    </constraint>
                                     <constraint firstAttribute="centerY" secondItem="UZK-s9-uKF" secondAttribute="centerY" id="Yhn-v8-f91"/>
                                     <constraint firstAttribute="centerX" secondItem="UZK-s9-uKF" secondAttribute="centerX" id="idE-ho-HMD"/>
                                 </constraints>
@@ -188,7 +190,7 @@
                                     <constraint firstAttribute="trailing" secondItem="c6u-tU-ZaX" secondAttribute="trailing" id="7Xm-xN-jih"/>
                                     <constraint firstItem="Pmc-Ws-2HX" firstAttribute="leading" secondItem="pab-Vw-pqP" secondAttribute="leading" id="Ao4-sQ-hF8"/>
                                     <constraint firstAttribute="height" constant="120" id="Che-fF-hD4">
-                                        <variation key="heightClass=compact" constant="60"/>
+                                        <variation key="heightClass=compact" constant="40"/>
                                     </constraint>
                                     <constraint firstItem="exn-CU-1yw" firstAttribute="width" secondItem="Pmc-Ws-2HX" secondAttribute="width" id="G7I-WX-9pC"/>
                                     <constraint firstAttribute="trailing" secondItem="Pmc-Ws-2HX" secondAttribute="trailing" id="HAU-aV-qOc"/>
