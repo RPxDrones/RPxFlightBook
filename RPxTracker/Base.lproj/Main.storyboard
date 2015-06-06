@@ -463,14 +463,14 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="Ixa-5U-DsT" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="768" y="1169"/>
+            <point key="canvasLocation" x="588" y="1282.5"/>
         </scene>
         <!--Fligh Log Collection View-->
         <scene sceneID="mI0-Mj-hoz">
             <objects>
                 <collectionViewController id="zWi-ZJ-aD7" userLabel="Fligh Log Collection View" customClass="RPxFlightLogCollectionViewController" sceneMemberID="viewController">
                     <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" id="djw-6w-CX0">
-                        <rect key="frame" x="0.0" y="0.0" width="600" height="334"/>
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="491"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <color key="backgroundColor" red="0.1137254902" green="0.41568627450000001" blue="0.67843137249999996" alpha="1" colorSpace="calibratedRGB"/>
                         <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="0.0" minimumInteritemSpacing="0.0" id="9aC-bx-X3E">
@@ -579,7 +579,7 @@
                 </collectionViewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="PUs-g0-43H" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1369" y="852.5"/>
+            <point key="canvasLocation" x="1781" y="1241.25"/>
         </scene>
         <!--Tab Bar Controller-->
         <scene sceneID="yl2-sM-qoP">
@@ -618,6 +618,6 @@
         <image name="list" width="32" height="32"/>
     </resources>
     <inferredMetricsTieBreakers>
-        <segue reference="BOw-yj-XVL"/>
+        <segue reference="2ZO-KI-HEw"/>
     </inferredMetricsTieBreakers>
 </document>
