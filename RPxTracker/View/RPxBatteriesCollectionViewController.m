@@ -3,13 +3,13 @@
 //  Copyright (c) 2015 RPxCopter Team. All rights reserved.
 //
 
-#import "RPxBatteryRegistryViewController.h"
+#import "RPxBatteriesCollectionViewController.h"
 
-@interface RPxBatteryRegistryViewController ()
+@interface RPxBatteriesCollectionViewController ()
 
 @end
 
-@implementation RPxBatteryRegistryViewController
+@implementation RPxBatteriesCollectionViewController
 
 - (void)viewDidLoad {
   [super viewDidLoad];

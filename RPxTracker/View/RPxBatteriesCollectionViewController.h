@@ -5,8 +5,7 @@
 
 #import <UIKit/UIKit.h>
 
-@interface RPxBatteryRegistryViewController : UIViewController
-
+@interface RPxBatteriesCollectionViewController : UICollectionViewController
 
 @end
 
