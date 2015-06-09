@@ -12,6 +12,7 @@ pod 'RDHCollectionViewGridLayout'
 
 pod 'FBDigitalFont', '~> 0.0.4'
 pod 'HTPressableButton'
+pod 'LinqToObjectiveC'
 
 target 'RPxTracker' do
 
