@@ -9,4 +9,12 @@
 
 @property(readonly, nonatomic) NSArray* logEntries;
 
+@property(assign, nonatomic) BOOL inEditMode;
+
+@property(strong, nonatomic) NSString* editButtonTitle;
+@property(strong, nonatomic) NSString* sortButtonTitle;
+@property(strong, nonatomic) NSString* filterButtonTitle;
+@property(strong, nonatomic) NSString* groupButtonTitle;
+@property(strong, nonatomic) NSString* deleteAllButtonTitle;
+
 @end
