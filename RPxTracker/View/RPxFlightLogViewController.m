@@ -22,16 +22,18 @@
 
 @implementation RPxFlightLogViewController
 
-- (void)viewDidLoad {
-  [super viewDidLoad];
+- (void)viewWillAppear:(BOOL)animated {
+  [super viewWillAppear:animated];
 
-  self.editButton.rac_command = [[RACCommand alloc] initWithEnabled:RACObserve(self.viewModel.logEntries, count)
-                                                        signalBlock:^(id input) {
-                                                            [self.slideOutConstraint rpx_togglePriority];
-                                                            [self.view rpx_animateLayoutWithDefaultDuration];
-                                                            
-                                                            return [RACSignal empty];
-                                                        }];
+  self.viewModel = [RPxFlightLogViewModel new];
+
+  self.editButton.rac_command = self.viewModel.toggleEditing;
+
+  [[self.viewModel.toggleEditing.executing not]
+    subscribeNext:^(NSNumber* isExecuting) {
+      [self.slideOutConstraint rpx_setEnabled:isExecuting.boolValue];
+      [self.view rpx_animateLayoutWithDefaultDuration];
+  }];
 }
 
 

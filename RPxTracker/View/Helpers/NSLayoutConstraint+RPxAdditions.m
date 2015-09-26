@@ -13,4 +13,9 @@ static const int kPriorityIgnoreMe = 1;
 - (void)rpx_togglePriority {
   self.priority = self.priority == kPriorityAlmostRequired ? kPriorityIgnoreMe : kPriorityAlmostRequired;
 }
+
+- (void)rpx_setEnabled:(BOOL)enabled {
+  self.priority = enabled ? kPriorityAlmostRequired : kPriorityIgnoreMe;
+}
+
 @end

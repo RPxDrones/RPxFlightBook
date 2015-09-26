@@ -4,6 +4,7 @@
 //
 
 #import <Foundation/Foundation.h>
+#import <ReactiveCocoa/ReactiveCocoa.h>
 
 @interface RPxFlightLogViewModel : NSObject
 
@@ -16,5 +17,7 @@
 @property(strong, nonatomic) NSString* filterButtonTitle;
 @property(strong, nonatomic) NSString* groupButtonTitle;
 @property(strong, nonatomic) NSString* deleteAllButtonTitle;
+
+@property (strong, nonatomic) RACCommand *toggleEditing;
 
 @end

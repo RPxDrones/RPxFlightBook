@@ -9,4 +9,6 @@
 @interface NSLayoutConstraint (RPxAdditions)
 
 - (void)rpx_togglePriority;
+- (void)rpx_setEnabled:(BOOL)enabled;
+
 @end

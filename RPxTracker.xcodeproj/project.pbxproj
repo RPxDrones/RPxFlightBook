@@ -19,6 +19,8 @@
 		7C157F9E1B1C446400130BFF /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = A09425D7D22508B9AD7B770C /* LaunchScreen.xib */; };
 		7C157F9F1B1C446600130BFF /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A0942A4971C0A3B53900C0DC /* Main.storyboard */; };
 		7C3A922D1B26D1D3008158CC /* RPxFlightLogViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C3A922C1B26D1D3008158CC /* RPxFlightLogViewController.m */; };
+		7C5DE5761B881C6B00DFC8C8 /* Pods-RPxTracker.debug.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 7C5DE5751B881C6B00DFC8C8 /* Pods-RPxTracker.debug.xcconfig */; };
+		7C5DE5781B881C7300DFC8C8 /* Pods-RPxTracker.release.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = 7C5DE5771B881C7300DFC8C8 /* Pods-RPxTracker.release.xcconfig */; };
 		A09420DD4A648F8FDC247437 /* RPxFormatters.m in Sources */ = {isa = PBXBuildFile; fileRef = A09428D0C421AC973DD6B246 /* RPxFormatters.m */; };
 		A094213FDD8A2C26D1536FAB /* RPxFlightLogViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A0942DE9550656F9826E4F02 /* RPxFlightLogViewModel.m */; };
 		A0942154B3BACC6BBD354776 /* RPxBatteriesCollectionViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A094201E18E8D1C288EBB071 /* RPxBatteriesCollectionViewController.m */; };
@@ -38,6 +40,7 @@
 		A0942FE7194BA9DFEBB88DBA /* RPxFlightStopwatchViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A09426B2EBD6C431C9177737 /* RPxFlightStopwatchViewController.m */; };
 		B8011663B960829699ABA5C6 /* libPods-RPxTrackerTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = A8C0B7A195C52095766E439D /* libPods-RPxTrackerTests.a */; };
 		C951056EA6A5D35A5EE35885 /* libPods.a in Frameworks */ = {isa = PBXBuildFile; fileRef = EC7CAD6F303910AD54A8BB09 /* libPods.a */; };
+		DB6F167290EB8B8C5660F3D0 /* libPods-RPxTracker.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 87BE4370A9B9E720E646F808 /* libPods-RPxTracker.a */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -75,7 +78,10 @@
 		7C157F9A1B1C389F00130BFF /* _RPxRCModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = _RPxRCModel.m; sourceTree = "<group>"; };
 		7C3A922B1B26D1D3008158CC /* RPxFlightLogViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RPxFlightLogViewController.h; sourceTree = "<group>"; };
 		7C3A922C1B26D1D3008158CC /* RPxFlightLogViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RPxFlightLogViewController.m; sourceTree = "<group>"; };
+		7C5DE5751B881C6B00DFC8C8 /* Pods-RPxTracker.debug.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "Pods-RPxTracker.debug.xcconfig"; path = "Pods/Target Support Files/Pods-RPxTracker/Pods-RPxTracker.debug.xcconfig"; sourceTree = "<group>"; };
+		7C5DE5771B881C7300DFC8C8 /* Pods-RPxTracker.release.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = "Pods-RPxTracker.release.xcconfig"; path = "Pods/Target Support Files/Pods-RPxTracker/Pods-RPxTracker.release.xcconfig"; sourceTree = "<group>"; };
 		86196789C9D51596D86E987F /* Pods.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = Pods.debug.xcconfig; path = "Pods/Target Support Files/Pods/Pods.debug.xcconfig"; sourceTree = "<group>"; };
+		87BE4370A9B9E720E646F808 /* libPods-RPxTracker.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-RPxTracker.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A094201567DE0E7245170927 /* RPxFlightLogEntryViewModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RPxFlightLogEntryViewModel.m; sourceTree = "<group>"; };
 		A094201E18E8D1C288EBB071 /* RPxBatteriesCollectionViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RPxBatteriesCollectionViewController.m; sourceTree = "<group>"; };
 		A0942069A03F77925041DC04 /* RPxStopwatch.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RPxStopwatch.m; sourceTree = "<group>"; };
@@ -125,6 +131,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				C951056EA6A5D35A5EE35885 /* libPods.a in Frameworks */,
+				DB6F167290EB8B8C5660F3D0 /* libPods-RPxTracker.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -144,6 +151,7 @@
 			children = (
 				EC7CAD6F303910AD54A8BB09 /* libPods.a */,
 				A8C0B7A195C52095766E439D /* libPods-RPxTrackerTests.a */,
+				87BE4370A9B9E720E646F808 /* libPods-RPxTracker.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -157,8 +165,6 @@
 				810DD8E44FEE58728348E0D6 /* Pods */,
 				45FB7059DFB37CEB30ED6B4B /* Frameworks */,
 				A094204B8432AFCCC752F36F /* scripts */,
-				A09423B37ED9EAEA81E63E08,
-				A0942DF82FAD6854EDAD40C2,
 			);
 			sourceTree = "<group>";
 		};
@@ -228,6 +234,8 @@
 			children = (
 				86196789C9D51596D86E987F /* Pods.debug.xcconfig */,
 				27B6616EC8992B5648A2DC2E /* Pods.release.xcconfig */,
+				7C5DE5751B881C6B00DFC8C8 /* Pods-RPxTracker.debug.xcconfig */,
+				7C5DE5771B881C7300DFC8C8 /* Pods-RPxTracker.release.xcconfig */,
 				331A4C95C1A10E357F6BE265 /* Pods-RPxTrackerTests.debug.xcconfig */,
 				415893368EC3ED04DFDDFD9A /* Pods-RPxTrackerTests.release.xcconfig */,
 			);
@@ -412,6 +420,8 @@
 				A09427F528E6583CA7F5776F /* Images.xcassets in Resources */,
 				7C157F9E1B1C446400130BFF /* LaunchScreen.xib in Resources */,
 				7C157F9F1B1C446600130BFF /* Main.storyboard in Resources */,
+				7C5DE5781B881C7300DFC8C8 /* Pods-RPxTracker.release.xcconfig in Resources */,
+				7C5DE5761B881C6B00DFC8C8 /* Pods-RPxTracker.debug.xcconfig in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -437,7 +447,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods/Pods-resources.sh\"\n";
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-RPxTracker/Pods-RPxTracker-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		19C1C70AF8DA05DFA28E75B6 /* Copy Pods Resources */ = {
@@ -642,7 +652,7 @@
 		};
 		7C02811C1B16FC9C00F2AC75 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 86196789C9D51596D86E987F /* Pods.debug.xcconfig */;
+			baseConfigurationReference = 7C5DE5751B881C6B00DFC8C8 /* Pods-RPxTracker.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = RPxTracker/Info.plist;
@@ -654,7 +664,7 @@
 		};
 		7C02811D1B16FC9C00F2AC75 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 27B6616EC8992B5648A2DC2E /* Pods.release.xcconfig */;
+			baseConfigurationReference = 7C5DE5771B881C7300DFC8C8 /* Pods-RPxTracker.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = RPxTracker/Info.plist;

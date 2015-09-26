@@ -5,6 +5,7 @@
 
 #import "RPxAppDelegate.h"
 #import <MagicalRecord/CoreData+MagicalRecord.h>
+#import <Lookback/Lookback.h>
 
 @interface RPxAppDelegate ()
 
@@ -15,6 +16,12 @@
 - (BOOL)application:(UIApplication*)application didFinishLaunchingWithOptions:(NSDictionary*)launchOptions {
   NSLog(@"Home director: %@", NSHomeDirectory());
   [MagicalRecord setupCoreDataStackWithAutoMigratingSqliteStoreNamed:@"RPxTrackerModel"];
+
+
+  [Lookback setupWithAppToken:@"YOUR-ORGANIZATION-TOKEN"];
+  [Lookback sharedLookback].shakeToRecord = YES;
+  [Lookback sharedLookback].feedbackBubbleVisible = YES;
+
   return YES;
 }
 

@@ -9,8 +9,7 @@
 #import "RPxFlightLogRecord.h"
 #import <ReactiveCocoa/ReactiveCocoa.h>
 
-@interface RPxFlightLogViewModel ()
-{
+@interface RPxFlightLogViewModel () {
   NSMutableArray* _logEntries;
 }
 
@@ -33,11 +32,31 @@
 
             [_logEntries addObject:[[RPxFlightLogEntryViewModel alloc] initWithRecord:record]];
         }];
+        if (_logEntries.count == 0) {
+          _logEntries = nil;
+        }
         [self didChangeValueForKey:@keypath(self, logEntries)];
     }];
   }
 
   return self;
+}
+
+- (RACCommand*)toggleEditing {
+  if (!_toggleEditing && self.logEntries) {
+    RACSignal* hasLogEntries = [RACObserve(self, logEntries) map:^(id value) {
+        return @(value != nil);
+    }];
+
+    _toggleEditing = [[RACCommand alloc] initWithEnabled:hasLogEntries
+      signalBlock:^(id input) {
+          return [[[[RACSignal empty]
+            logAll]
+            delay:2.0]
+            logAll];
+      }];
+  }
+  return _toggleEditing;
 }
 
 
