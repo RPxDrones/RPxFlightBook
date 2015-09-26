@@ -1,10 +1,11 @@
-platform :ios, '9.0.1'
+platform :ios, '9.0'
 
 inhibit_all_warnings!
 use_frameworks!
 
 pod 'Masonry'
-pod 'BlocksKit'
+pod 'BlocksKit', :git => "https://github.com/anton-matosov/BlocksKit.git", :branch => 'next'
+# pod 'BlocksKit', :path => "/Users/amatosov.ctr/Develop/BlocksKit"
 pod 'MagicalRecord'
 pod 'ReactiveCocoa', "~> 4.0.0-alpha-1"
 pod 'TLIndexPathTools'

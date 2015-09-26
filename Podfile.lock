@@ -8,10 +8,14 @@ PODS:
     - BlocksKit/Core
     - BlocksKit/DynamicDelegate
     - BlocksKit/MessageUI
+    - BlocksKit/QuickLook
     - BlocksKit/UIKit
   - BlocksKit/Core (2.2.5)
   - BlocksKit/DynamicDelegate (2.2.5)
   - BlocksKit/MessageUI (2.2.5):
+    - BlocksKit/Core
+    - BlocksKit/DynamicDelegate
+  - BlocksKit/QuickLook (2.2.5):
     - BlocksKit/Core
     - BlocksKit/DynamicDelegate
   - BlocksKit/UIKit (2.2.5):
@@ -54,7 +58,7 @@ PODS:
 
 DEPENDENCIES:
   - AsyncDisplayKit
-  - BlocksKit
+  - BlocksKit (from `https://github.com/anton-matosov/BlocksKit.git`, branch `next`)
   - COSTouchVisualizer
   - FBDigitalFont (~> 0.0.4)
   - HTPressableButton
@@ -72,9 +76,19 @@ DEPENDENCIES:
   - TLIndexPathTools
   - Tweaks
 
+EXTERNAL SOURCES:
+  BlocksKit:
+    :branch: next
+    :git: https://github.com/anton-matosov/BlocksKit.git
+
+CHECKOUT OPTIONS:
+  BlocksKit:
+    :commit: 024bfdafd7d379a3cb432b2a738adca9f23f19ff
+    :git: https://github.com/anton-matosov/BlocksKit.git
+
 SPEC CHECKSUMS:
   AsyncDisplayKit: 5c8f38225f7478e39c48196cec0dd0d2ac3455ed
-  BlocksKit: 7f422b971407001178d181a43b99014ea2591fe6
+  BlocksKit: 12a7974b6b58ecb620b4306f6e9a1842a6245265
   COSTouchVisualizer: a398089327a6c02897823614d7447ccc97198997
   FBDigitalFont: 20a6c7d54b1302aa77facca9cd6be2bc4e3342d4
   HTPressableButton: 8e0108962e6e4620378dcfccdaaf363a10e98fa2
