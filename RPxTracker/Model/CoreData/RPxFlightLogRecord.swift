@@ -1,3 +1,5 @@
+import Foundation
+
 @objc(RPxFlightLogRecord)
 public class RPxFlightLogRecord: _RPxFlightLogRecord {
 

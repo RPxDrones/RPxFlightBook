@@ -1,3 +1,5 @@
+import Foundation
+
 @objc(RPxBattery)
 public class RPxBattery: _RPxBattery {
 
