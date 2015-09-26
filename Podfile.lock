@@ -1,5 +1,7 @@
 PODS:
-  - Archimedes (1.1)
+  - AsyncDisplayKit (1.2.3):
+    - AsyncDisplayKit/ASDealloc2MainObject (= 1.2.3)
+  - AsyncDisplayKit/ASDealloc2MainObject (1.2.3)
   - BlocksKit (2.2.5):
     - BlocksKit/All (= 2.2.5)
   - BlocksKit/All (2.2.5):
@@ -15,75 +17,81 @@ PODS:
   - BlocksKit/UIKit (2.2.5):
     - BlocksKit/Core
     - BlocksKit/DynamicDelegate
-  - ComponentKit (0.12)
   - COSTouchVisualizer (1.0.6)
   - FBDigitalFont (0.0.4)
   - HTPressableButton (1.3.2):
     - HTPressableButton/All (= 1.3.2)
   - HTPressableButton/All (1.3.2)
+  - KVOController (1.0.3)
   - LinqToObjectiveC (2.0.0)
-  - Lookback (1.0.5):
-    - SSZipArchive
-  - LookbackSafe (1.0.5):
-    - SSZipArchive
-  - MagicalRecord (2.2):
-    - MagicalRecord/Core (= 2.2)
-  - MagicalRecord/Core (2.2)
-  - Masonry (0.6.1)
-  - OCMock (3.1.2)
-  - RDHCollectionViewGridLayout (1.2.1)
-  - ReactiveCocoa (2.5):
-    - ReactiveCocoa/UI (= 2.5)
-  - ReactiveCocoa/Core (2.5):
+  - Lookback (1.1.2):
+    - PDKTZipArchive
+  - LookbackSafe (1.1.2):
+    - PDKTZipArchive
+  - MagicalRecord (2.3.0)
+  - Masonry (0.6.3)
+  - OCMock (3.1.5)
+  - PDKTZipArchive (0.3.5)
+  - pop (1.0.8)
+  - RDHCollectionViewGridLayout (1.2.2)
+  - ReactiveCocoa (4.0.2-alpha-1):
+    - ReactiveCocoa/UI (= 4.0.2-alpha-1)
+    - Result (~> 0.6-beta.1)
+  - ReactiveCocoa/Core (4.0.2-alpha-1):
     - ReactiveCocoa/no-arc
-  - ReactiveCocoa/no-arc (2.5)
-  - ReactiveCocoa/UI (2.5):
+    - Result (~> 0.6-beta.1)
+  - ReactiveCocoa/no-arc (4.0.2-alpha-1):
+    - Result (~> 0.6-beta.1)
+  - ReactiveCocoa/UI (4.0.2-alpha-1):
     - ReactiveCocoa/Core
-  - ReactiveCocoaLayout (0.4):
-    - Archimedes
-    - ReactiveCocoa (~> 2.0)
+    - Result (~> 0.6-beta.1)
+  - Result (0.6-beta.1)
   - SDWebImage (3.7.3):
     - SDWebImage/Core (= 3.7.3)
   - SDWebImage/Core (3.7.3)
-  - SSZipArchive (0.3.2)
-  - TLIndexPathTools (0.3.15)
+  - TLIndexPathTools (0.4.1)
+  - Tweaks (2.0.0)
 
 DEPENDENCIES:
+  - AsyncDisplayKit
   - BlocksKit
-  - ComponentKit
   - COSTouchVisualizer
   - FBDigitalFont (~> 0.0.4)
   - HTPressableButton
+  - KVOController
   - LinqToObjectiveC
   - Lookback
   - LookbackSafe
   - MagicalRecord
   - Masonry
   - OCMock
+  - pop
   - RDHCollectionViewGridLayout
-  - ReactiveCocoa
-  - ReactiveCocoaLayout
+  - ReactiveCocoa (~> 4.0.0-alpha-1)
   - SDWebImage
   - TLIndexPathTools
+  - Tweaks
 
 SPEC CHECKSUMS:
-  Archimedes: a181c40a4de8d6bb8ee21bb0f89e9cd758fbb3ce
+  AsyncDisplayKit: 5c8f38225f7478e39c48196cec0dd0d2ac3455ed
   BlocksKit: 7f422b971407001178d181a43b99014ea2591fe6
-  ComponentKit: 4bf3ce82a9e28f2ec26ba112102a2120ef312aa6
   COSTouchVisualizer: a398089327a6c02897823614d7447ccc97198997
   FBDigitalFont: 20a6c7d54b1302aa77facca9cd6be2bc4e3342d4
   HTPressableButton: 8e0108962e6e4620378dcfccdaaf363a10e98fa2
+  KVOController: 9fd8f0343670994e4b6f9f0b31f5a45663f3e1cf
   LinqToObjectiveC: 768f98c62d5b57cb6bdb7ab869e33d0a7a2da29c
-  Lookback: 73d744e90d1756a1ab2ed3f732cc7977de66bc6a
-  LookbackSafe: 2babad03349aeeb4265048c1364dfd4792af0885
-  MagicalRecord: f8a56bb87ab6552f20c4bb8681a1958a197ea3cd
-  Masonry: 4972309f2f134de9dd312f4dc4a21359b50e6caa
-  OCMock: a10ea9f0a6e921651f96f78b6faee95ebc813b92
-  RDHCollectionViewGridLayout: 580e29225e8a625b05226d3d3bcd88833720cfee
-  ReactiveCocoa: e2db045570aa97c695e7aa97c2bcab222ae51f4a
-  ReactiveCocoaLayout: d4bf94128119e5c56ba7425a296d58e1e9a4d7da
+  Lookback: f0d902c52e719c8cbb1ffea2c8095a4c5360b42d
+  LookbackSafe: 601491317d61d006b27592fd9c91b3c81b578813
+  MagicalRecord: 89eb7d7ead39fb37f01c3d010665ee94d17f8dba
+  Masonry: ff105a956abcd19a618b2028b121cb638d7a8e2f
+  OCMock: 4c2925291f80407c3738dd1db14d21d0cc278864
+  PDKTZipArchive: 81c4824eb5587131e422fc58b92c043c4aa96466
+  pop: bb773ae2c791ca2629de13b347e7a8b450fa6a57
+  RDHCollectionViewGridLayout: 9a0a574d47335101a417acee7ab9cb030373641b
+  ReactiveCocoa: 652cf90e5de65708e7e2111f77405756da21aabe
+  Result: af24e3e57ab81005ec4221a53fd36dc1e7a52869
   SDWebImage: 1d2b1a1efda1ade1b00b6f8498865f8ddedc8a84
-  SSZipArchive: 11801759495fa4efb7512ef652eb0042d68305d7
-  TLIndexPathTools: 23e38a2088ad460f97d20e82b6b054ae99e0e982
+  TLIndexPathTools: 569dfaa167ed1a409f6ffed9e50393d1ba3cf9f2
+  Tweaks: 524fa47636cce3bf3a4d9156e980f10ae9480e81
 
 COCOAPODS: 0.38.2

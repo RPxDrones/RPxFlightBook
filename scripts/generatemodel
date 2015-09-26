@@ -1,3 +1,3 @@
 #!/bin/bash
 
-mogenerator --v2 --model ./RPxTracker/Model/CoreData/RPxTrackerModel.xcdatamodeld --machine-dir ./RPxTracker/Model/CoreData/Generated --human-dir ./RPxTracker/Model/CoreData
+mogenerator --v2 --swift --model ./RPxTracker/Model/CoreData/RPxTrackerModel.xcdatamodeld --machine-dir ./RPxTracker/Model/CoreData/Generated --human-dir ./RPxTracker/Model/CoreData

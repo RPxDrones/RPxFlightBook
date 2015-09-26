@@ -1,29 +1,36 @@
-platform :ios, '8.3'
+platform :ios, '9.0.1'
 
 inhibit_all_warnings!
+use_frameworks!
 
 pod 'Masonry'
 pod 'BlocksKit'
 pod 'MagicalRecord'
-pod 'ReactiveCocoa'
-pod 'ReactiveCocoaLayout'
+pod 'ReactiveCocoa', "~> 4.0.0-alpha-1"
 pod 'TLIndexPathTools'
 pod 'RDHCollectionViewGridLayout'
 
 pod 'FBDigitalFont', '~> 0.0.4' # for digital stopwatch
 pod 'HTPressableButton'
 pod 'LinqToObjectiveC'
-pod 'ComponentKit'
+
 pod 'SDWebImage'
 # https://github.com/tranngoclinh88/CKNetworkImageComponent-SDWebImage
 
-pod 'COSTouchVisualizer'
+
+# Facebook kits
+pod 'pop'
+pod 'Tweaks'
+pod 'KVOController'
+pod 'AsyncDisplayKit'
 
 target 'RPxTracker' do
 
   pod 'Lookback', :configurations => ['Debug']
   pod 'LookbackSafe', :configurations => ['Release']
 
+  # Presentation
+  pod 'COSTouchVisualizer'
 end
 
 
@@ -33,3 +40,5 @@ target 'RPxTrackerTests' do
 
 end
 
+target 'RPxTrackerUITests' do
+end
