@@ -75,13 +75,13 @@ extension _RPxBattery {
 
     func addLogRecords(objects: NSSet) {
         let mutable = self.logRecords.mutableCopy() as! NSMutableSet
-        mutable.unionSet(objects as! Set<NSObject>)
+        mutable.unionSet(objects as Set<NSObject>)
         self.logRecords = mutable.copy() as! NSSet
     }
 
     func removeLogRecords(objects: NSSet) {
         let mutable = self.logRecords.mutableCopy() as! NSMutableSet
-        mutable.minusSet(objects as! Set<NSObject>)
+        mutable.minusSet(objects as Set<NSObject>)
         self.logRecords = mutable.copy() as! NSSet
     }
 
@@ -103,13 +103,13 @@ extension _RPxBattery {
 
     func addModels(objects: NSSet) {
         let mutable = self.models.mutableCopy() as! NSMutableSet
-        mutable.unionSet(objects as! Set<NSObject>)
+        mutable.unionSet(objects as Set<NSObject>)
         self.models = mutable.copy() as! NSSet
     }
 
     func removeModels(objects: NSSet) {
         let mutable = self.models.mutableCopy() as! NSMutableSet
-        mutable.minusSet(objects as! Set<NSObject>)
+        mutable.minusSet(objects as Set<NSObject>)
         self.models = mutable.copy() as! NSSet
     }
 

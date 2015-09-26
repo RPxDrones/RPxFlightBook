@@ -1,3 +1,6 @@
 #!/bin/bash
 
-mogenerator --v2 --swift --model ./RPxTracker/Model/CoreData/RPxTrackerModel.xcdatamodeld --machine-dir ./RPxTracker/Model/CoreData/Generated --human-dir ./RPxTracker/Model/CoreData
+DIR=$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )
+ROOT=$DIR/..
+
+$DIR/mogenerator --swift --model $ROOT/RPxTracker/Model/CoreData/RPxTrackerModel.xcdatamodeld --machine-dir $ROOT/RPxTracker/Model/CoreData/Generated --human-dir $ROOT/RPxTracker/Model/CoreData
