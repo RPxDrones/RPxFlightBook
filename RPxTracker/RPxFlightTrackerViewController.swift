@@ -29,6 +29,17 @@ class RPxFlightTrackerViewController: UIViewController {
 //@property(strong, nonatomic) RPxStopwatchViewModel* viewModel;
 //@property (weak, nonatomic) IBOutlet UILabel *flightLogLabel;
 
+    typealias ButtonAction = Action<AnyObject?, String, NSError>
+
+    lazy var cocoaAction : CocoaAction = {
+        var button = ButtonAction {
+            _ in
+            self.viewModel.startOrPause()
+            return SignalProducer(value: "none")
+        }
+        return CocoaAction(button, input: nil)
+    }()
+
     override func viewDidLoad() {
         super.viewDidLoad()
 
@@ -37,17 +48,11 @@ class RPxFlightTrackerViewController: UIViewController {
 //        self.flightLogLabel.rex_text <~ self.viewModel.flightLog
 
         self.viewModel.startPauseTitle.producer.start {
-            self.startPauseTimer.setTitle($0, forState: UIControlStateNormal)
+            self.startPauseTimer.setTitle($0.value, forState: .Normal)
         }
 
-//        cocoaAction = CocoaAction(viewModel.action, input:"Actually I don't need any input.")
-//        button.addTarget(cocoaAction, action: CocoaAction.selector, forControlEvents: UIControlEvents.TouchDown)
 
-//        self.startPauseTimer.rac_action = RACCommand(signalBlock: {(_: AnyObject) in
-//            self.viewModel.startOrPause()
-//            return RACSignal.empty()
-//
-//        })
+        self.startPauseTimer.addTarget(self.cocoaAction, action: CocoaAction.selector, forControlEvents: .TouchDown)
     }
 
     override func didReceiveMemoryWarning() {
