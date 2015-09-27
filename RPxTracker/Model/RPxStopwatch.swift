@@ -5,17 +5,18 @@
 
 import Foundation
 import BlocksKit
+import ReactiveCocoa
 
 internal struct RPxStopwatch {
-    private(set) internal var startTime: NSDate? = nil
-    private(set) internal var timeElapsed = NSTimeInterval()
-    private(set) internal var running = false
+    private(set) internal var startTime = MutableProperty<NSDate?>(nil)
+    private(set) internal var timeElapsed = MutableProperty<NSTimeInterval>(0)
+    private(set) internal var running = MutableProperty(false)
 
     private var timer: NSTimer? = nil
     private var lastUpdate: NSDate? = nil
 
     mutating func startOrPause() {
-        if (self.running) {
+        if (self.running.value) {
             self.pause();
         } else {
             self.start();
@@ -23,9 +24,9 @@ internal struct RPxStopwatch {
     }
 
     mutating func start() {
-        self.startTime = NSDate();
-        self.lastUpdate = self.startTime;
-        self.running = true;
+        self.startTime.value = NSDate();
+        self.lastUpdate = self.startTime.value;
+        self.running.value = true;
         self.timer = NSTimer.bk_scheduleTimerWithTimeInterval(0.061, repeats:true ) { timer in
             self.updateTimer();
         };
@@ -34,7 +35,7 @@ internal struct RPxStopwatch {
     mutating func updateTimer() {
         if let lastUpdate = self.lastUpdate {
             let currentDate = NSDate();
-            self.timeElapsed += currentDate.timeIntervalSinceDate(lastUpdate);
+            self.timeElapsed.value += currentDate.timeIntervalSinceDate(lastUpdate);
             self.lastUpdate = currentDate;
         }
     }
@@ -45,15 +46,15 @@ internal struct RPxStopwatch {
             self.timer = nil
         }
         self.lastUpdate = nil
-        self.running = false
+        self.running.value = false
     }
 
     mutating func reset() {
-        self.timeElapsed = 0;
-        if (self.running) {
-            self.startTime = NSDate();
+        self.timeElapsed.value = 0;
+        if (self.running.value) {
+            self.startTime.value = NSDate();
         } else {
-            self.startTime = nil;
+            self.startTime.value = nil;
         }
     }
 

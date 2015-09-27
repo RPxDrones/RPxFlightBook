@@ -15,6 +15,7 @@ pod 'RDHCollectionViewGridLayout'
 pod 'FBDigitalFont', '~> 0.0.4' # for digital stopwatch
 pod 'HTPressableButton'
 pod 'LinqToObjectiveC'
+pod 'Typhoon'
 
 pod 'SDWebImage'
 # https://github.com/tranngoclinh88/CKNetworkImageComponent-SDWebImage

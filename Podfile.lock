@@ -57,6 +57,9 @@ PODS:
   - SDWebImage/Core (3.7.3)
   - TLIndexPathTools (0.4.1)
   - Tweaks (2.0.0)
+  - Typhoon (3.3.2):
+    - Typhoon/no-arc (= 3.3.2)
+  - Typhoon/no-arc (3.3.2)
 
 DEPENDENCIES:
   - AsyncDisplayKit
@@ -78,6 +81,7 @@ DEPENDENCIES:
   - SDWebImage
   - TLIndexPathTools
   - Tweaks
+  - Typhoon
 
 EXTERNAL SOURCES:
   BlocksKit:
@@ -111,5 +115,6 @@ SPEC CHECKSUMS:
   SDWebImage: 1d2b1a1efda1ade1b00b6f8498865f8ddedc8a84
   TLIndexPathTools: 569dfaa167ed1a409f6ffed9e50393d1ba3cf9f2
   Tweaks: 524fa47636cce3bf3a4d9156e980f10ae9480e81
+  Typhoon: d0f4b40120b7011ac41748c3ca141cb12aac3737
 
 COCOAPODS: 0.38.2

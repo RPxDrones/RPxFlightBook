@@ -1,23 +1,34 @@
 import Foundation
 import MagicalRecord
-
+import ReactiveCocoa
 
 class RPxStopwatchViewModel {
     var stopwatch = RPxStopwatch()
 
-    var currentTime: String?
-
-    var startPauseTitle: String?
-
-    var flightLog: String?
+    var currentTime = MutableProperty<String>(" ")
+    var startPauseTitle = MutableProperty<String>(" ")
+    var flightLog = MutableProperty<String>(" ")
 
     var hasDataToSave = false
 
     var rcModelViewModel: RPxRCModelViewModel?
     var batteryViewModel: RPxBatteryViewModel?
 
+    init ()
+    {
+
+        self.startPauseTitle <~ self.stopwatch.running.producer.map {
+            $0 ? "Pause" : "Start"
+        }
+
+        self.currentTime <~ self.stopwatch.timeElapsed.producer.map {
+            return RPxFormatters.sharedInstance.formatDuration($0)
+        }
+    }
+
+
     func startOrPause() {
-        if self.stopwatch.running {
+        if self.stopwatch.running.value {
             self.pause()
         } else {
             self.start()
@@ -35,7 +46,7 @@ class RPxStopwatchViewModel {
 
     func reset() {
         self.stopwatch.reset()
-        if !self.stopwatch.running {
+        if !self.stopwatch.running.value {
             self.hasDataToSave = false
         }
     }
@@ -45,7 +56,7 @@ class RPxStopwatchViewModel {
         stopwatch.pause();
 
         MagicalRecord.saveWithBlock() { localContext in
-            var record = RPxFlightLogRecord(managedObjectContext:localContext)
+            let record = RPxFlightLogRecord(managedObjectContext:localContext)
             record.setupWithModel(self.rcModelViewModel?.model, battery: self.batteryViewModel?.battery!, stopwatch: stopwatch)
         }
     }
