@@ -29,7 +29,11 @@ class RPxFormatters {
         return formatter
     }()
 
-    lazy var calendar = NSCalendar.autoupdatingCurrentCalendar()
+    lazy var calendar : NSCalendar = {
+        let calendar = NSCalendar.autoupdatingCurrentCalendar().copy() as! NSCalendar
+        calendar.timeZone = NSTimeZone(forSecondsFromGMT:0)
+        return calendar
+    }()
 
     lazy var currentYear : Int = {
         return self.calendar.component(.Year, fromDate: NSDate())
