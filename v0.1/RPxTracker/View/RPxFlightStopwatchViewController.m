@@ -34,7 +34,7 @@
 
   RAC(self.timeLabel, text) = RACObserve(self.viewModel, currentTime);
   RAC(self.flightLogLabel, text) = RACObserve(self.viewModel, flightLog);
-//  RAC(self.storeTime, enabled) = RACObserve(self.viewModel, hasDataToSave);
+//  RAC(self.saveLogRecord, enabled) = RACObserve(self.viewModel, hasDataToSave);
 
   [RACObserve(self.viewModel, startPauseTitle) subscribeNext:^(NSString* startPauseTitle){
       [self.startPauseTimer setTitle:startPauseTitle forState:UIControlStateNormal];

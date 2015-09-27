@@ -26,20 +26,17 @@ class RPxFlightLogViewModel {
         }
     }
 
-    typealias EditAction = Action<Int, String, NSError>
+    typealias EditAction = Action<Void, Void, NSError>
 
     lazy var toggleEditing: EditAction = {
         var enabled = MutableProperty(false)
-
         enabled <~ self.logEntries.producer.map {
-            _ in
-            return self.logEntries.value.count > 0
+            $0.count > 0
         }
 
         var action = EditAction(enabledIf: enabled) {
             _ in
-//            return (RACSignal.returns(nil)).logAll().delay(2.0).logAll()
-            return SignalProducer(value: "none").on(event:{ print($0) }).delay(2.0, onScheduler: ReactiveCocoa.QueueScheduler.mainQueueScheduler).on(event:{ print($0) })
+            return SignalProducer.empty.on(event: { print($0) }).delay(2.0, onScheduler: ReactiveCocoa.QueueScheduler.mainQueueScheduler).on(event: { print($0) })
         }
 
         return action

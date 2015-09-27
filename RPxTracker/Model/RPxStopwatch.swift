@@ -11,6 +11,11 @@ internal struct RPxStopwatch {
     private(set) internal var startTime = MutableProperty<NSDate?>(nil)
     private(set) internal var timeElapsed = MutableProperty<NSTimeInterval>(0)
     private(set) internal var running = MutableProperty(false)
+    internal var stopped : MutableProperty<Bool> {
+        let result = MutableProperty(true)
+        result <~ self.running.producer.map { !$0 }
+        return result
+    }
 
     private var timer: NSTimer? = nil
     private var lastUpdate: NSDate? = nil

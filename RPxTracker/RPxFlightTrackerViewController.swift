@@ -11,33 +11,41 @@ import ReactiveCocoa
 import Rex
 import HTPressableButton
 
+
+extension UIView {
+    /// Wraps a view's `hidden` value in a bindable property.
+    public var rex_hidden: MutableProperty<Bool> {
+        return rex_valueProperty(&hidden,
+                { [weak self] in self?.hidden ?? false },
+                { [weak self] in self?.hidden = $0 })
+    }
+
+    /// Wraps and negates view's `hidden` value in a bindable property.
+    public var rex_visible: MutableProperty<Bool> {
+        return rex_valueProperty(&visible,
+                { [weak self] in !(self?.hidden ?? false) },
+                { [weak self] in self?.hidden = !$0 })
+    }
+}
+
+private var hidden: UInt8 = 0
+private var visible: UInt8 = 0
+
 class RPxFlightTrackerViewController: UIViewController {
 
     @IBOutlet weak var timeLabel: UILabel!
     @IBOutlet weak var flightLogLabel: UILabel!
-    @IBOutlet weak var startPauseTimer: HTPressableButton!
-    @IBOutlet weak var resetTimer: HTPressableButton!
-    @IBOutlet weak var storeTime: HTPressableButton!
+    @IBOutlet weak var startTimer: UIButton!
+    @IBOutlet weak var pauseTimer: UIButton!
+    @IBOutlet weak var resetTimer: UIButton!
+    @IBOutlet weak var saveLogRecord: UIButton!
+    @IBOutlet weak var selectModel: UIButton!
+    @IBOutlet weak var selectBattery: UIButton!
 
     private var viewModel = RPxStopwatchViewModel()
 
-//@property(weak, nonatomic) IBOutlet UILabel* timeLabel;
-//@property(weak, nonatomic) IBOutlet HTPressableButton* startPauseTimer;
-//@property(weak, nonatomic) IBOutlet HTPressableButton* resetTimer;
-//@property(weak, nonatomic) IBOutlet HTPressableButton* storeTime;
-//
-//@property(strong, nonatomic) RPxStopwatchViewModel* viewModel;
-//@property (weak, nonatomic) IBOutlet UILabel *flightLogLabel;
-
-    typealias ButtonAction = Action<AnyObject?, String, NSError>
-
-    lazy var cocoaAction : CocoaAction = {
-        var button = ButtonAction {
-            _ in
-            self.viewModel.startOrPause()
-            return SignalProducer(value: "none")
-        }
-        return CocoaAction(button, input: nil)
+    lazy var startTimerAction: CocoaAction = {
+        return CocoaAction(self.viewModel.startAction, input: Void())
     }()
 
     override func viewDidLoad() {
@@ -45,53 +53,21 @@ class RPxFlightTrackerViewController: UIViewController {
 
 
         self.timeLabel.rex_text <~ self.viewModel.currentTime
-//        self.flightLogLabel.rex_text <~ self.viewModel.flightLog
 
-        self.viewModel.startPauseTitle.producer.start {
-            self.startPauseTimer.setTitle($0.value, forState: .Normal)
-        }
+        self.startTimer.rex_pressed.value = CocoaAction(self.viewModel.startAction, input: Void())
+        self.pauseTimer.rex_pressed.value = CocoaAction(self.viewModel.pauseAction, input: Void())
+        self.resetTimer.rex_pressed.value = CocoaAction(self.viewModel.resetAction, input: Void())
+        self.saveLogRecord.rex_pressed.value = CocoaAction(self.viewModel.storeAction, input: Void())
 
-
-        self.startPauseTimer.addTarget(self.cocoaAction, action: CocoaAction.selector, forControlEvents: .TouchDown)
+        self.startTimer.rex_hidden <~ self.viewModel.running
+        self.startTimer.rex_hidden <~ self.viewModel.running
+        self.startTimer.rex_hidden <~ self.viewModel.running
+        self.saveLogRecord.rex_visible <~ self.viewModel.hasDataToSave
     }
 
     override func didReceiveMemoryWarning() {
         super.didReceiveMemoryWarning()
         // Dispose of any resources that can be recreated.
     }
-
-    /*
-    func viewDidLoad() {
-        super.viewDidLoad()
-        self.startPauseTimer.buttonColor = UIColor.ht_peterRiverColor()
-        self.resetTimer.buttonColor = UIColor.ht_pomegranateColor()
-        self.storeTime.buttonColor = UIColor.ht_greenSeaColor()
-
-        self.viewModel = RPxStopwatchViewModel.new()
-        RAC(self.timeLabel, text) = RACObserve(self.viewModel, currentTime)
-        RAC(self.flightLogLabel, text) = RACObserve(self.viewModel, flightLog)
-        RACObserve(self.viewModel, startPauseTitle).subscribeNext({(startPauseTitle: String) in
-                   self.startPauseTimer.setTitle(startPauseTitle, forState: UIControlStateNormal)
-
-        })
-
-
-
-        self.startPauseTimer.rac_command = RACCommand(signalBlock: {(_: AnyObject) in            self.viewModel.startOrPause()
-            return RACSignal.empty()
-
-        })
-        self.resetTimer.rac_command = RACCommand(enabled: RACObserve(self.viewModel, hasDataToSave), signalBlock: {(_: AnyObject) in            self.viewModel.reset()
-            return RACSignal.empty()
-
-        })
-        self.storeTime.rac_command = RACCommand(enabled: RACObserve(self.viewModel, hasDataToSave), signalBlock: {(_: AnyObject) in            self.viewModel.store()
-            self.viewModel.pause()
-            self.viewModel.reset()
-            return RACSignal.empty()
-
-        })
-    }
-    */
 }
 
