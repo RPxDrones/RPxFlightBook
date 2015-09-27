@@ -6,7 +6,7 @@
 import Foundation
 import BlocksKit
 
-internal class RPxStopwatch {
+internal struct RPxStopwatch {
     private(set) internal var startTime: NSDate? = nil
     private(set) internal var timeElapsed = NSTimeInterval()
     private(set) internal var running = false
@@ -14,7 +14,7 @@ internal class RPxStopwatch {
     private var timer: NSTimer? = nil
     private var lastUpdate: NSDate? = nil
 
-    func startOrPause() {
+    mutating func startOrPause() {
         if (self.running) {
             self.pause();
         } else {
@@ -22,7 +22,7 @@ internal class RPxStopwatch {
         }
     }
 
-    func start() {
+    mutating func start() {
         self.startTime = NSDate();
         self.lastUpdate = self.startTime;
         self.running = true;
@@ -31,7 +31,7 @@ internal class RPxStopwatch {
         };
     }
 
-    func updateTimer() {
+    mutating func updateTimer() {
         if let lastUpdate = self.lastUpdate {
             let currentDate = NSDate();
             self.timeElapsed += currentDate.timeIntervalSinceDate(lastUpdate);
@@ -39,7 +39,7 @@ internal class RPxStopwatch {
         }
     }
 
-    func pause() {
+    mutating func pause() {
         if let timer = self.timer {
             timer.invalidate()
             self.timer = nil
@@ -48,7 +48,7 @@ internal class RPxStopwatch {
         self.running = false
     }
 
-    func reset() {
+    mutating func reset() {
         self.timeElapsed = 0;
         if (self.running) {
             self.startTime = NSDate();

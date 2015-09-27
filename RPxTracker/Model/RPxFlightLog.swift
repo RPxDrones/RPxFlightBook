@@ -9,7 +9,7 @@ import ReactiveCocoa
 
 class RPxFlightLog {
 
-    var records: [RPxFlightLogRecord]?
+    var records = MutableProperty<[RPxFlightLogRecord]>([RPxFlightLogRecord]())
 
     init() {
 //        NSNotificationCenter.defaultCenter().rac_addObserverForName(NSManagedObjectContextObjectsDidChangeNotification, object: NSManagedObjectContext.MR_defaultContext()).takeUntil(self.rac_willDeallocSignal()).subscribeNext({
@@ -25,7 +25,7 @@ class RPxFlightLog {
     }
 
     func fetchAllRecords() {
-        self.records = RPxFlightLogRecord.MR_findAllSortedBy("startTime", ascending: false) as? [RPxFlightLogRecord]
+        self.records.value = RPxFlightLogRecord.MR_findAllSortedBy("startTime", ascending: false) as! [RPxFlightLogRecord]
     }
 
     func pupulateTestDataInContext(localContext: NSManagedObjectContext) {
