@@ -1,5 +1,6 @@
 import Foundation
 import ReactiveCocoa
+import Rex
 
 class RPxFlightLogViewModel {
 
@@ -18,8 +19,7 @@ class RPxFlightLogViewModel {
             records in
 
             var newEntries = [RPxFlightLogEntryViewModel]()
-            for record in records.value!
-            {
+            for record in records.value! {
                 newEntries += [RPxFlightLogEntryViewModel(record: record)]
             }
             self.logEntries.value = newEntries
@@ -29,16 +29,17 @@ class RPxFlightLogViewModel {
     typealias EditAction = Action<Int, String, NSError>
 
     lazy var toggleEditing: EditAction = {
-        var hasLogEntries = self.logEntries.producer.map { val in
-            return val != nil
-        }
         var enabled = MutableProperty(false)
-        var action = Action(enabledIf: enabled) {
-            (val : Int) -> SignalProducer<String, NSError> in
+
+        enabled <~ self.logEntries.producer.map {
+            _ in
+            return self.logEntries.value.count > 0
+        }
+
+        var action = EditAction(enabledIf: enabled) {
+            _ in
 //            return (RACSignal.returns(nil)).logAll().delay(2.0).logAll()
-            return SignalProducer { observer, disposable in
-                sendNext(observer, "next")
-            }
+            return SignalProducer(value: "none").on(event:{ print($0) }).delay(2.0, onScheduler: ReactiveCocoa.QueueScheduler.mainQueueScheduler).on(event:{ print($0) })
         }
 
         return action

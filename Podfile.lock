@@ -50,6 +50,8 @@ PODS:
     - ReactiveCocoa/Core
     - Result (~> 0.6-beta.1)
   - Result (0.6-beta.1)
+  - Rex (0.8.0):
+    - ReactiveCocoa (= 4.0.2-alpha-1)
   - SDWebImage (3.7.3):
     - SDWebImage/Core (= 3.7.3)
   - SDWebImage/Core (3.7.3)
@@ -72,6 +74,7 @@ DEPENDENCIES:
   - pop
   - RDHCollectionViewGridLayout
   - ReactiveCocoa (~> 4.0.0-alpha-1)
+  - Rex (~> 0.8)
   - SDWebImage
   - TLIndexPathTools
   - Tweaks
@@ -104,6 +107,7 @@ SPEC CHECKSUMS:
   RDHCollectionViewGridLayout: 9a0a574d47335101a417acee7ab9cb030373641b
   ReactiveCocoa: 652cf90e5de65708e7e2111f77405756da21aabe
   Result: af24e3e57ab81005ec4221a53fd36dc1e7a52869
+  Rex: 5e2cc451f41c7e9b218faddf58c566d4d6c78f00
   SDWebImage: 1d2b1a1efda1ade1b00b6f8498865f8ddedc8a84
   TLIndexPathTools: 569dfaa167ed1a409f6ffed9e50393d1ba3cf9f2
   Tweaks: 524fa47636cce3bf3a4d9156e980f10ae9480e81
