@@ -24,6 +24,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         Lookback.sharedLookback().shakeToRecord = true
         Lookback.sharedLookback().feedbackBubbleVisible = false
 
+        // UITableView doesn't reset its own background color, so keep it clear
+        UITableView.appearance().backgroundColor = UIColor.clearColor()
+
         return true
     }
 
