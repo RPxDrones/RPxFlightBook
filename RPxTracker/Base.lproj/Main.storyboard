@@ -207,7 +207,7 @@
                                     </view>
                                 </subviews>
                             </stackView>
-                            <containerView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="zrm-j3-Wgx">
+                            <containerView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="zrm-j3-Wgx" customClass="AutolayoutContainerView" customModule="UIToolKit">
                                 <rect key="frame" x="0.0" y="572" width="600" height="179"/>
                                 <connections>
                                     <segue destination="mOk-fF-z9N" kind="embed" id="3sJ-Ff-t60"/>
@@ -216,7 +216,7 @@
                         </subviews>
                         <color key="backgroundColor" red="0.17254902422428131" green="0.24313725531101227" blue="0.31372550129890442" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                         <constraints>
-                            <constraint firstItem="4ug-Mw-9AY" firstAttribute="top" secondItem="zrm-j3-Wgx" secondAttribute="bottom" id="5Nc-tb-Nxs"/>
+                            <constraint firstItem="4ug-Mw-9AY" firstAttribute="top" secondItem="zrm-j3-Wgx" secondAttribute="bottom" priority="900" id="5Nc-tb-Nxs"/>
                             <constraint firstAttribute="trailing" secondItem="zrm-j3-Wgx" secondAttribute="trailing" id="5RX-D7-b83"/>
                             <constraint firstItem="N0Y-eS-W6E" firstAttribute="leading" secondItem="tsR-hK-woN" secondAttribute="leading" id="San-1A-Gdv"/>
                             <constraint firstItem="N0Y-eS-W6E" firstAttribute="top" secondItem="Ia1-K6-d13" secondAttribute="bottom" id="d1F-s8-jn6"/>
@@ -225,7 +225,7 @@
                             <constraint firstAttribute="trailing" secondItem="N0Y-eS-W6E" secondAttribute="trailing" id="pr2-wk-api"/>
                         </constraints>
                     </view>
-                    <tabBarItem key="tabBarItem" title="Track" image="first" id="acW-dT-cKf"/>
+                    <tabBarItem key="tabBarItem" title="Track" image="iconStopwatch" id="acW-dT-cKf"/>
                     <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
                     <size key="freeformSize" width="600" height="800"/>
                     <connections>
@@ -247,13 +247,13 @@
         <scene sceneID="s3R-6T-RGi">
             <objects>
                 <tableViewController storyboardIdentifier="FlightLogEntryOptionsEditor" useStoryboardIdentifierAsRestorationIdentifier="YES" id="mOk-fF-z9N" sceneMemberID="viewController">
-                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="static" style="plain" allowsSelection="NO" rowHeight="48" sectionHeaderHeight="28" sectionFooterHeight="28" id="quW-gv-lHH">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="static" style="plain" allowsSelection="NO" showsSelectionImmediatelyOnTouchBegin="NO" rowHeight="48" sectionHeaderHeight="28" sectionFooterHeight="28" id="quW-gv-lHH">
                         <rect key="frame" x="0.0" y="0.0" width="600" height="179"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
                         <color key="separatorColor" red="0.58431375026702881" green="0.64705884456634521" blue="0.65098041296005249" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                         <inset key="separatorInset" minX="8" minY="0.0" maxX="8" maxY="0.0"/>
-                        <color key="sectionIndexBackgroundColor" red="0.17254902422428131" green="0.24313725531101227" blue="0.31372550129890442" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <color key="sectionIndexBackgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
                         <sections>
                             <tableViewSection id="eTl-Yd-QNM">
                                 <cells>
@@ -335,7 +335,7 @@
             </objects>
             <point key="canvasLocation" x="1458" y="-234.5"/>
         </scene>
-        <!--Second-->
+        <!--Flight Log-->
         <scene sceneID="wg7-f3-ORb">
             <objects>
                 <viewController id="8rJ-Kc-sve" customClass="SecondViewController" customModule="RPxTracker" customModuleProvider="target" sceneMemberID="viewController">
@@ -369,7 +369,7 @@
                             <constraint firstAttribute="centerY" secondItem="zEq-FU-wV5" secondAttribute="centerY" id="qzY-Ky-pLD"/>
                         </constraints>
                     </view>
-                    <tabBarItem key="tabBarItem" title="Second" image="second" id="cPa-gy-q4n"/>
+                    <tabBarItem key="tabBarItem" title="Flight Log" image="iconFlightLog" id="cPa-gy-q4n"/>
                     <connections>
                         <outlet property="das" destination="zEq-FU-wV5" id="ZCq-hk-UI1"/>
                     </connections>
@@ -387,6 +387,8 @@
                         <rect key="frame" x="0.0" y="975" width="768" height="49"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                         <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                        <color key="tintColor" red="0.49803921580314636" green="0.54901963472366333" blue="0.55294120311737061" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <color key="selectedImageTintColor" red="0.16078431904315948" green="0.50196081399917603" blue="0.72549021244049072" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                     </tabBar>
                     <connections>
                         <segue destination="9pv-A4-QxB" kind="relationship" relationship="viewControllers" id="u7Y-xg-7CH"/>
@@ -399,7 +401,7 @@
         </scene>
     </scenes>
     <resources>
-        <image name="first" width="30" height="30"/>
-        <image name="second" width="30" height="30"/>
+        <image name="iconFlightLog" width="31" height="33"/>
+        <image name="iconStopwatch" width="27" height="33"/>
     </resources>
 </document>

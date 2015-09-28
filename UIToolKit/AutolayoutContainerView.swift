@@ -3,7 +3,17 @@
 // Copyright (c) 2015 RPxCopter Team. All rights reserved.
 //
 
-import Foundation
+import UIKit
+import Masonry
 
-class AutolayoutContainerView {
+public class AutolayoutContainerView: UIView {
+
+    public override func addSubview(subview: UIView) {
+        super.addSubview(subview)
+
+        subview.mas_makeConstraints {
+            make in
+            make.edges.equalTo()(self)
+        }
+    }
 }
