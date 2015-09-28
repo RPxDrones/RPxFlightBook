@@ -9,7 +9,7 @@
 import UIKit
 import ReactiveCocoa
 import Rex
-import UITools
+import UIToolKit
 
 class RPxFlightTrackerViewController: UIViewController {
 

@@ -1,15 +1,15 @@
 //
-//  UIToolsTests.swift
-//  UIToolsTests
+//  UIToolKitTests.swift
+//  UIToolKitTests
 //
-//  Created by Anton Matosov [CTR] on 9/27/15.
+//  Created by Anton Matosov [CTR] on 9/28/15.
 //  Copyright © 2015 RPxCopter Team. All rights reserved.
 //
 
 import XCTest
-@testable import UITools
+@testable import UIToolKit
 
-class UIToolsTests: XCTestCase {
+class UIToolKitTests: XCTestCase {
     
     override func setUp() {
         super.setUp()
