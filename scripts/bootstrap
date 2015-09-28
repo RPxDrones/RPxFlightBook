@@ -1,7 +1,9 @@
 #!/bin/bash
 
-brew update
-brew install mogenerator
+#brew update
+
+# using custom build from https://github.com/anton-matosov/mogenerator
+#brew install mogenerator 
 
 sudo gem install cocoapods
 sudo gem install storyboardlint
