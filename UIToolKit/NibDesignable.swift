@@ -38,7 +38,6 @@ public class NibDesignable: UIView {
         :returns: UIView instance loaded from a nib file.
     */
     public func loadNib() -> UIView {
-//        let bundle = NSBundle(identifier: "org.rpxcopter.UITools")
         let bundle = NSBundle(forClass: self.dynamicType)
         let nibName = self.nibName()
         let xib = bundle.loadNibNamed(nibName, owner: self, options: nil)

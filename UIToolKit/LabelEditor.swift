@@ -7,8 +7,8 @@ import UIKit
 
 @IBDesignable
 public class LabelEditor: NibDesignable {
-    @IBInspectable @IBOutlet weak var textInput: UITextField!
-    @IBInspectable @IBOutlet weak var label: UILabel!
+    @IBOutlet weak var textInput: UITextField!
+    @IBOutlet weak var label: UILabel!
 
     @IBInspectable var text: String = "Sample text" {
         didSet {
