@@ -3,3 +3,6 @@
 brew update
 brew install mogenerator
 
+sudo gem install cocoapods
+sudo gem install storyboardlint
+
