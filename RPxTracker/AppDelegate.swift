@@ -20,9 +20,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         print("Home director: {}", NSHomeDirectory())
         MagicalRecord.setupCoreDataStackWithAutoMigratingSqliteStoreNamed("RPxTrackerModel")
 
-        Lookback.setupWithAppToken("G9bxjqRtxzebdAMtB");
-        Lookback.sharedLookback().shakeToRecord = true;
-        Lookback.sharedLookback().feedbackBubbleVisible = true;
+        Lookback.setupWithAppToken("G9bxjqRtxzebdAMtB")
+        Lookback.sharedLookback().shakeToRecord = true
+        Lookback.sharedLookback().feedbackBubbleVisible = false
 
         return true
     }
