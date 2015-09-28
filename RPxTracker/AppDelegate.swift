@@ -7,6 +7,7 @@
 //
 
 import UIKit
+import MagicalRecord
 
 @UIApplicationMain
 class AppDelegate: UIResponder, UIApplicationDelegate {
@@ -15,7 +16,14 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
 
     func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {
-        // Override point for customization after application launch.
+
+        print("Home director: {}", NSHomeDirectory())
+        MagicalRecord.setupCoreDataStackWithAutoMigratingSqliteStoreNamed("RPxTrackerModel")
+
+        Lookback.setupWithAppToken("G9bxjqRtxzebdAMtB");
+        Lookback.sharedLookback().shakeToRecord = true;
+        Lookback.sharedLookback().feedbackBubbleVisible = true;
+
         return true
     }
 

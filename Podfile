@@ -28,7 +28,7 @@ pod 'KVOController'
 pod 'AsyncDisplayKit'
 
 target 'RPxTracker' do
-
+  # Screen recording
   pod 'Lookback', :configurations => ['Debug']
   pod 'LookbackSafe', :configurations => ['Release']
 

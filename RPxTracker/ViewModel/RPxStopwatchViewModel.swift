@@ -7,9 +7,9 @@ class RPxStopwatchViewModel {
 
     typealias ButtonAction = Action<Void, Void, NoError>
 
-    var currentTime = MutableProperty<String>(" ")
-    var startPauseTitle = MutableProperty<String>(" ")
-    var flightLog = MutableProperty<String>(" ")
+    var currentTime = MutableProperty<String>("")
+    var pauseResumeTitle = MutableProperty<String>("")
+    var flightLog = MutableProperty<String>("")
 
     var hasDataToSave = MutableProperty(false)
     var running = MutableProperty(false)
@@ -23,16 +23,20 @@ class RPxStopwatchViewModel {
         self.running <~ self.stopwatch.running
         self.stopped <~ self.stopwatch.stopped
 
+        self.pauseResumeTitle <~ self.running.producer.map {
+            $0 ? "Pause" : "Resume"
+        }
+
         self.currentTime <~ self.stopwatch.timeElapsed.producer.map {
             return RPxFormatters.sharedInstance.formatDuration($0)
         }
     }
 
-    func startOrPause() {
+    func pauseOrResume() {
         if self.stopwatch.running.value {
             self.stopwatch.pause()
         } else {
-            self.start()
+            self.stopwatch.start()
         }
     }
 
@@ -49,16 +53,16 @@ class RPxStopwatchViewModel {
         self.hasDataToSave.value = true
     }
 
-    lazy var pauseAction: ButtonAction = {
-        return ButtonAction(enabledIf: self.stopwatch.running) {
+    lazy var pauseOrResumeAction: ButtonAction = {
+        return ButtonAction {
             _ in
-            self.stopwatch.pause()
+            self.pauseOrResume()
             return SignalProducer.empty
         }
     }()
 
     lazy var resetAction: ButtonAction = {
-        return ButtonAction {
+        return ButtonAction(enabledIf: self.hasDataToSave) {
             _ in
             self.reset()
             return SignalProducer.empty
@@ -83,16 +87,16 @@ class RPxStopwatchViewModel {
 
                 var stopwatch = self.stopwatch
 
-                MagicalRecord.saveWithBlock() {
-                    localContext in
-                    let record = RPxFlightLogRecord(managedObjectContext: localContext)
-                    record.setupWithModel(self.rcModelViewModel?.model, battery: self.batteryViewModel?.battery!, stopwatch: stopwatch)
+//                MagicalRecord.saveWithBlock() {
+//                    localContext in
+//                    let record = RPxFlightLogRecord(managedObjectContext: localContext)
+//                    record.setupWithModel(self.rcModelViewModel?.model, battery: self.batteryViewModel?.battery!, stopwatch: stopwatch)
 
-                    self.stopwatch.reset()
+                    self.reset()
 
                     sendNext(observer, Void())
                     sendCompleted(observer)
-                }
+//                }
             }
         }
     }()

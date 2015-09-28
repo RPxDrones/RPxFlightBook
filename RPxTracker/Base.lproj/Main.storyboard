@@ -18,41 +18,92 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="N0Y-eS-W6E">
-                                <rect key="frame" x="0.0" y="0.0" width="600" height="513"/>
+                                <rect key="frame" x="0.0" y="20" width="600" height="546"/>
                                 <subviews>
-                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="02:43.375" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="JKp-dq-WJf">
-                                        <rect key="frame" x="0.0" y="0.0" width="600" height="71"/>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="02:43.37" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="JKp-dq-WJf">
+                                        <rect key="frame" x="0.0" y="0.0" width="600" height="85"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="85" id="K53-zC-Asq"/>
+                                        </constraints>
                                         <fontDescription key="fontDescription" name="CourierNewPSMT" family="Courier New" pointSize="62"/>
                                         <color key="textColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
                                         <nil key="highlightedColor"/>
                                     </label>
-                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="ZVT-1b-5E1">
-                                        <rect key="frame" x="0.0" y="71" width="600" height="44"/>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="wPJ-4p-1Vu" userLabel="Separator">
+                                        <rect key="frame" x="0.0" y="85" width="600" height="1"/>
+                                        <color key="backgroundColor" red="0.58431375026702881" green="0.64705884456634521" blue="0.65098041296005249" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="1" id="Scs-s8-JTz"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="RUO-Tu-qnG">
+                                        <rect key="frame" x="0.0" y="86" width="600" height="60"/>
                                         <subviews>
-                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nki-54-BQE">
-                                                <rect key="frame" x="0.0" y="0.0" width="300" height="44"/>
-                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
-                                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
-                                                <color key="tintColor" red="1" green="0.99997437" blue="0.99999129769999995" alpha="1" colorSpace="calibratedRGB"/>
-                                                <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
-                                                <state key="normal" title="Pause">
-                                                    <color key="titleShadowColor" white="0.5" alpha="1" colorSpace="calibratedWhite"/>
-                                                </state>
-                                            </button>
-                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="0Vd-WZ-h5h">
-                                                <rect key="frame" x="300" y="0.0" width="300" height="44"/>
-                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
-                                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
-                                                <color key="tintColor" red="1" green="0.99997437" blue="0.99999129769999995" alpha="1" colorSpace="calibratedRGB"/>
-                                                <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
-                                                <state key="normal" title="Reset">
-                                                    <color key="titleShadowColor" white="0.5" alpha="1" colorSpace="calibratedWhite"/>
-                                                </state>
-                                            </button>
+                                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" alignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="ZVT-1b-5E1">
+                                                <rect key="frame" x="0.0" y="0.0" width="600" height="60"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nki-54-BQE">
+                                                        <rect key="frame" x="0.0" y="8" width="300" height="44"/>
+                                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                        <color key="tintColor" red="1" green="0.99997437" blue="0.99999129769999995" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
+                                                        <state key="normal" title="Pause">
+                                                            <color key="titleShadowColor" white="0.5" alpha="1" colorSpace="calibratedWhite"/>
+                                                        </state>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="0Vd-WZ-h5h">
+                                                        <rect key="frame" x="300" y="8" width="300" height="44"/>
+                                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                        <color key="tintColor" red="1" green="0.99997437" blue="0.99999129769999995" alpha="1" colorSpace="calibratedRGB"/>
+                                                        <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
+                                                        <state key="normal" title="Reset">
+                                                            <color key="titleShadowColor" white="0.5" alpha="1" colorSpace="calibratedWhite"/>
+                                                        </state>
+                                                    </button>
+                                                </subviews>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="59" id="Lvi-ay-5vD"/>
+                                                </constraints>
+                                                <variation key="default">
+                                                    <mask key="constraints">
+                                                        <exclude reference="Lvi-ay-5vD"/>
+                                                    </mask>
+                                                </variation>
+                                            </stackView>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="XwP-WN-9ot" userLabel="Separator">
+                                                <rect key="frame" x="299" y="13" width="1" height="34"/>
+                                                <color key="backgroundColor" red="0.58431375029999999" green="0.64705884459999996" blue="0.65098041299999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="1" id="bsO-6P-qna"/>
+                                                    <constraint firstAttribute="height" constant="34" id="hap-14-YoF"/>
+                                                </constraints>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="C6T-0n-TeH" userLabel="Separator">
+                                                <rect key="frame" x="0.0" y="59" width="600" height="1"/>
+                                                <color key="backgroundColor" red="0.58431375029999999" green="0.64705884459999996" blue="0.65098041299999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="1" id="WS4-6Q-Be9"/>
+                                                </constraints>
+                                            </view>
                                         </subviews>
-                                    </stackView>
+                                        <color key="backgroundColor" red="0.17254902422428131" green="0.24313725531101227" blue="0.31372550129890442" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" priority="900" constant="60" id="5pB-yR-Vwx"/>
+                                            <constraint firstItem="XwP-WN-9ot" firstAttribute="centerX" secondItem="RUO-Tu-qnG" secondAttribute="centerX" id="6Qa-e3-5VG"/>
+                                            <constraint firstAttribute="bottom" secondItem="ZVT-1b-5E1" secondAttribute="bottom" id="Ljz-MG-Ea8"/>
+                                            <constraint firstItem="ZVT-1b-5E1" firstAttribute="top" secondItem="RUO-Tu-qnG" secondAttribute="top" id="OAH-gw-WDr"/>
+                                            <constraint firstAttribute="bottom" secondItem="C6T-0n-TeH" secondAttribute="bottom" id="Qk4-Fv-vqV"/>
+                                            <constraint firstItem="ZVT-1b-5E1" firstAttribute="leading" secondItem="RUO-Tu-qnG" secondAttribute="leading" id="XdA-Cr-sZu"/>
+                                            <constraint firstItem="C6T-0n-TeH" firstAttribute="leading" secondItem="RUO-Tu-qnG" secondAttribute="leading" id="ho4-Ki-nDz"/>
+                                            <constraint firstAttribute="trailing" secondItem="C6T-0n-TeH" secondAttribute="trailing" id="iuf-VZ-Ju6"/>
+                                            <constraint firstAttribute="trailing" secondItem="ZVT-1b-5E1" secondAttribute="trailing" id="mAn-K4-ftS"/>
+                                            <constraint firstItem="XwP-WN-9ot" firstAttribute="centerY" secondItem="RUO-Tu-qnG" secondAttribute="centerY" id="wHI-he-YrE"/>
+                                        </constraints>
+                                    </view>
                                     <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="4Qk-sp-vbv">
-                                        <rect key="frame" x="0.0" y="115" width="600" height="300"/>
+                                        <rect key="frame" x="0.0" y="146" width="600" height="300"/>
                                         <subviews>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="bottom" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ndn-qN-2zg">
                                                 <rect key="frame" x="0.0" y="0.0" width="300" height="300"/>
@@ -73,8 +124,15 @@
                                             </button>
                                         </subviews>
                                     </stackView>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="7Tb-Fa-CTZ" userLabel="Separator">
+                                        <rect key="frame" x="0.0" y="446" width="600" height="1"/>
+                                        <color key="backgroundColor" red="0.58431375029999999" green="0.64705884459999996" blue="0.65098041299999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="1" id="peY-lg-XfS"/>
+                                        </constraints>
+                                    </view>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rIA-1N-5yI">
-                                        <rect key="frame" x="0.0" y="415" width="600" height="49"/>
+                                        <rect key="frame" x="0.0" y="447" width="600" height="49"/>
                                         <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="24"/>
                                         <color key="tintColor" red="1" green="0.99997437" blue="0.99999129769999995" alpha="1" colorSpace="calibratedRGB"/>
@@ -84,7 +142,7 @@
                                         </state>
                                     </button>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jP0-eH-IUc">
-                                        <rect key="frame" x="0.0" y="464" width="600" height="49"/>
+                                        <rect key="frame" x="0.0" y="496" width="600" height="49"/>
                                         <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="24"/>
                                         <color key="tintColor" red="1" green="0.99997437" blue="0.99999129769999995" alpha="1" colorSpace="calibratedRGB"/>
@@ -93,14 +151,20 @@
                                             <color key="titleShadowColor" white="0.5" alpha="1" colorSpace="calibratedWhite"/>
                                         </state>
                                     </button>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="NwS-ly-LNn" userLabel="Separator">
+                                        <rect key="frame" x="0.0" y="545" width="600" height="1"/>
+                                        <color key="backgroundColor" red="0.58431375029999999" green="0.64705884459999996" blue="0.65098041299999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="1" id="h2y-XK-qxQ"/>
+                                        </constraints>
+                                    </view>
                                 </subviews>
                             </stackView>
                         </subviews>
                         <color key="backgroundColor" red="0.17254902422428131" green="0.24313725531101227" blue="0.31372550129890442" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                         <constraints>
-                            <constraint firstItem="N0Y-eS-W6E" firstAttribute="top" secondItem="tsR-hK-woN" secondAttribute="top" id="219-BB-KaC"/>
                             <constraint firstItem="N0Y-eS-W6E" firstAttribute="leading" secondItem="tsR-hK-woN" secondAttribute="leading" id="San-1A-Gdv"/>
-                            <constraint firstItem="4ug-Mw-9AY" firstAttribute="top" relation="greaterThanOrEqual" secondItem="N0Y-eS-W6E" secondAttribute="bottom" id="dvG-1B-Dfg"/>
+                            <constraint firstItem="N0Y-eS-W6E" firstAttribute="top" secondItem="Ia1-K6-d13" secondAttribute="bottom" id="d1F-s8-jn6"/>
                             <constraint firstAttribute="trailing" secondItem="N0Y-eS-W6E" secondAttribute="trailing" id="pr2-wk-api"/>
                         </constraints>
                     </view>
@@ -113,6 +177,7 @@
                         <outlet property="selectModel" destination="ndn-qN-2zg" id="D10-C1-eR8"/>
                         <outlet property="startTimer" destination="rIA-1N-5yI" id="l8B-6H-UIG"/>
                         <outlet property="timeLabel" destination="JKp-dq-WJf" id="wRO-ts-cUZ"/>
+                        <outlet property="topControlsArea" destination="RUO-Tu-qnG" id="doX-gL-iPT"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="W5J-7L-Pyd" sceneMemberID="firstResponder"/>
