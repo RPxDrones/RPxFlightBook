@@ -9,7 +9,7 @@
 import UIKit
 import ReactiveCocoa
 import Rex
-import HTPressableButton
+import UITools
 
 class RPxFlightTrackerViewController: UIViewController {
 

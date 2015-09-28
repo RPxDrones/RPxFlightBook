@@ -3,6 +3,7 @@
     <dependencies>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="8154"/>
         <capability name="Aspect ratio constraints" minToolsVersion="5.1"/>
+        <capability name="Constraints to layout margins" minToolsVersion="6.0"/>
     </dependencies>
     <scenes>
         <!--Track-->
@@ -269,18 +270,21 @@
                                                     <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                                     <nil key="highlightedColor"/>
                                                 </label>
-                                                <view contentMode="scaleToFill" horizontalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Fou-jg-Gki" customClass="LabelEditor" customModule="RPxTracker" customModuleProvider="target">
-                                                    <rect key="frame" x="75.5" y="6.5" width="508" height="35.5"/>
+                                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="JdN-BJ-fwv" customClass="LabelEditor" customModule="UITools">
+                                                    <rect key="frame" x="75.5" y="13" width="505.5" height="26"/>
                                                     <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                                    <userDefinedRuntimeAttributes>
+                                                        <userDefinedRuntimeAttribute type="string" keyPath="text" value="Custom text"/>
+                                                    </userDefinedRuntimeAttributes>
                                                 </view>
                                             </subviews>
                                             <constraints>
-                                                <constraint firstAttribute="bottom" secondItem="Fou-jg-Gki" secondAttribute="bottom" constant="6" id="4M0-51-cAC"/>
-                                                <constraint firstAttribute="trailing" secondItem="Fou-jg-Gki" secondAttribute="trailing" constant="16" id="Bgu-Kr-384"/>
-                                                <constraint firstItem="Fou-jg-Gki" firstAttribute="leading" secondItem="OuX-Yu-3vL" secondAttribute="trailing" constant="20" id="Nhf-mx-vjJ"/>
+                                                <constraint firstAttribute="trailingMargin" secondItem="JdN-BJ-fwv" secondAttribute="trailing" constant="11" id="9gy-ek-qTO"/>
                                                 <constraint firstAttribute="bottom" secondItem="OuX-Yu-3vL" secondAttribute="bottom" constant="8" id="XWa-Uz-aSc"/>
-                                                <constraint firstItem="Fou-jg-Gki" firstAttribute="top" secondItem="Mjl-D0-Utc" secondAttribute="top" constant="6" id="loo-vb-aPA"/>
+                                                <constraint firstItem="JdN-BJ-fwv" firstAttribute="top" secondItem="Mjl-D0-Utc" secondAttribute="topMargin" constant="5" id="iOR-tZ-2AE"/>
                                                 <constraint firstItem="OuX-Yu-3vL" firstAttribute="top" secondItem="Mjl-D0-Utc" secondAttribute="top" constant="8" id="mfy-aM-NpO"/>
+                                                <constraint firstItem="JdN-BJ-fwv" firstAttribute="leading" secondItem="OuX-Yu-3vL" secondAttribute="trailing" constant="20" id="qhq-10-Nyt"/>
+                                                <constraint firstAttribute="bottomMargin" secondItem="JdN-BJ-fwv" secondAttribute="bottom" constant="0.5" id="sqC-Ow-1zu"/>
                                                 <constraint firstItem="OuX-Yu-3vL" firstAttribute="leading" secondItem="Mjl-D0-Utc" secondAttribute="leading" constant="16" id="xat-Oa-hPE"/>
                                             </constraints>
                                         </tableViewCellContentView>
@@ -329,7 +333,7 @@
                 </tableViewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="Vbp-ym-Ipi" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1458" y="-234"/>
+            <point key="canvasLocation" x="1458" y="-234.5"/>
         </scene>
         <!--Second-->
         <scene sceneID="wg7-f3-ORb">
