@@ -41,12 +41,16 @@ public class LabelEditor: NibDesignable, UITextFieldDelegate {
             return self.label
         }
     }
-    
+
     public override var viewForLastBaselineLayout: UIView {
         get {
             return self.label
         }
     }
+    
+//    public override func viewForBaselineLayout() -> UIView {
+//        return self.label
+//    }
 
     public required init?(coder aDecoder: NSCoder) {
         super.init(coder: aDecoder)
