@@ -36,8 +36,16 @@ public class LabelEditor: NibDesignable, UITextFieldDelegate {
         }
     }
 
-    public override func viewForBaselineLayout() -> UIView {
-        return self.label
+    public override var viewForFirstBaselineLayout: UIView {
+        get {
+            return self.label
+        }
+    }
+    
+    public override var viewForLastBaselineLayout: UIView {
+        get {
+            return self.label
+        }
     }
 
     public required init?(coder aDecoder: NSCoder) {
