@@ -264,27 +264,31 @@
                                             <rect key="frame" x="0.0" y="0.0" width="600" height="47.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
-                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OuX-Yu-3vL">
-                                                    <rect key="frame" x="16" y="8" width="39.5" height="31.5"/>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="1000" horizontalCompressionResistancePriority="1000" text="Summary:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OuX-Yu-3vL">
+                                                    <rect key="frame" x="16.5" y="14" width="74" height="20"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="16"/>
                                                     <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                                     <nil key="highlightedColor"/>
                                                 </label>
                                                 <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="JdN-BJ-fwv" customClass="LabelEditor" customModule="UIToolKit">
-                                                    <rect key="frame" x="75.5" y="13" width="505.5" height="26"/>
+                                                    <rect key="frame" x="110" y="0.0" width="466" height="30"/>
                                                     <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="30" id="ory-Id-5Ia"/>
+                                                    </constraints>
                                                     <userDefinedRuntimeAttributes>
-                                                        <userDefinedRuntimeAttribute type="string" keyPath="text" value="Custom text 2"/>
+                                                        <userDefinedRuntimeAttribute type="string" keyPath="text" value="Flight on June 29"/>
+                                                        <userDefinedRuntimeAttribute type="number" keyPath="minWidth">
+                                                            <real key="value" value="120"/>
+                                                        </userDefinedRuntimeAttribute>
                                                     </userDefinedRuntimeAttributes>
                                                 </view>
                                             </subviews>
                                             <constraints>
-                                                <constraint firstAttribute="trailingMargin" secondItem="JdN-BJ-fwv" secondAttribute="trailing" constant="11" id="9gy-ek-qTO"/>
-                                                <constraint firstAttribute="bottom" secondItem="OuX-Yu-3vL" secondAttribute="bottom" constant="8" id="XWa-Uz-aSc"/>
-                                                <constraint firstItem="JdN-BJ-fwv" firstAttribute="top" secondItem="Mjl-D0-Utc" secondAttribute="topMargin" constant="5" id="iOR-tZ-2AE"/>
-                                                <constraint firstItem="OuX-Yu-3vL" firstAttribute="top" secondItem="Mjl-D0-Utc" secondAttribute="top" constant="8" id="mfy-aM-NpO"/>
+                                                <constraint firstAttribute="trailingMargin" secondItem="JdN-BJ-fwv" secondAttribute="trailing" constant="16" id="9gy-ek-qTO"/>
+                                                <constraint firstItem="OuX-Yu-3vL" firstAttribute="centerY" secondItem="Mjl-D0-Utc" secondAttribute="centerY" id="USR-6k-mZe"/>
+                                                <constraint firstItem="JdN-BJ-fwv" firstAttribute="baseline" secondItem="OuX-Yu-3vL" secondAttribute="baseline" id="daU-WW-jDk"/>
                                                 <constraint firstItem="JdN-BJ-fwv" firstAttribute="leading" secondItem="OuX-Yu-3vL" secondAttribute="trailing" constant="20" id="qhq-10-Nyt"/>
-                                                <constraint firstAttribute="bottomMargin" secondItem="JdN-BJ-fwv" secondAttribute="bottom" constant="0.5" id="sqC-Ow-1zu"/>
                                                 <constraint firstItem="OuX-Yu-3vL" firstAttribute="leading" secondItem="Mjl-D0-Utc" secondAttribute="leading" constant="16" id="xat-Oa-hPE"/>
                                             </constraints>
                                         </tableViewCellContentView>

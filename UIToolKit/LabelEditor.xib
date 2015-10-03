@@ -7,6 +7,7 @@
         <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="LabelEditor" customModule="UITools">
             <connections>
                 <outlet property="label" destination="tGW-ep-iyt" id="Xta-7F-mlp"/>
+                <outlet property="minWidthConstraint" destination="hey-ha-YkS" id="cbO-AV-zuK"/>
                 <outlet property="textInput" destination="TlY-hJ-6Tb" id="XMU-Jq-A3n"/>
             </connections>
         </placeholder>
@@ -15,37 +16,52 @@
             <rect key="frame" x="0.0" y="0.0" width="200" height="44"/>
             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
             <subviews>
-                <textField hidden="YES" opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="right" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TlY-hJ-6Tb">
-                    <rect key="frame" x="0.0" y="0.0" width="200" height="44"/>
-                    <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                <textField hidden="YES" opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" horizontalCompressionResistancePriority="950" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="Text" borderStyle="roundedRect" textAlignment="right" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TlY-hJ-6Tb">
+                    <rect key="frame" x="0.0" y="5" width="200" height="32.5"/>
+                    <constraints>
+                        <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="150" id="hey-ha-YkS"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
                     <textInputTraits key="textInputTraits"/>
+                    <connections>
+                        <action selector="textFieldDidChange:" destination="-1" eventType="editingChanged" id="2Lk-pL-jxB"/>
+                    </connections>
                 </textField>
-                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tGW-ep-iyt">
-                    <rect key="frame" x="0.0" y="0.0" width="200" height="44"/>
+                <label opaque="NO" contentMode="left" horizontalHuggingPriority="1000" verticalHuggingPriority="1000" text="Label" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tGW-ep-iyt">
+                    <rect key="frame" x="6" y="12" width="188" height="20.5"/>
                     <gestureRecognizers/>
                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
                     <color key="textColor" red="0.49803921580314636" green="0.54901963472366333" blue="0.55294120311737061" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                     <nil key="highlightedColor"/>
-                    <connections>
-                        <outletCollection property="gestureRecognizers" destination="56W-ng-BTK" appends="YES" id="rjp-bE-yNd"/>
-                    </connections>
                 </label>
             </subviews>
             <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
             <gestureRecognizers/>
             <constraints>
                 <constraint firstItem="TlY-hJ-6Tb" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="8zZ-4F-DSg"/>
-                <constraint firstItem="tGW-ep-iyt" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="9AK-Ef-pZR"/>
+                <constraint firstItem="tGW-ep-iyt" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="6" id="9AK-Ef-pZR"/>
                 <constraint firstAttribute="bottom" secondItem="TlY-hJ-6Tb" secondAttribute="bottom" id="9xs-QP-Nyb"/>
-                <constraint firstAttribute="trailing" secondItem="tGW-ep-iyt" secondAttribute="trailing" id="KEx-Fk-PSo"/>
+                <constraint firstItem="tGW-ep-iyt" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="Dr8-EU-VGY"/>
+                <constraint firstItem="tGW-ep-iyt" firstAttribute="baseline" secondItem="TlY-hJ-6Tb" secondAttribute="baseline" id="JCe-s6-LcO"/>
+                <constraint firstAttribute="trailing" secondItem="tGW-ep-iyt" secondAttribute="trailing" constant="6" id="KEx-Fk-PSo"/>
                 <constraint firstAttribute="trailing" secondItem="TlY-hJ-6Tb" secondAttribute="trailing" id="On2-IS-CSt"/>
-                <constraint firstItem="tGW-ep-iyt" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="lAV-nC-ik5"/>
+                <constraint firstItem="tGW-ep-iyt" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="WAi-tc-4Dg"/>
+                <constraint firstAttribute="bottom" secondItem="tGW-ep-iyt" secondAttribute="bottom" id="XQd-Kh-AYW"/>
+                <constraint firstItem="tGW-ep-iyt" firstAttribute="baseline" secondItem="TlY-hJ-6Tb" secondAttribute="baseline" id="aEE-e2-3pM"/>
+                <constraint firstItem="TlY-hJ-6Tb" firstAttribute="height" secondItem="tGW-ep-iyt" secondAttribute="height" constant="12" id="uZJ-Wi-afN"/>
                 <constraint firstItem="TlY-hJ-6Tb" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="vIh-eG-eSj"/>
-                <constraint firstAttribute="bottom" secondItem="tGW-ep-iyt" secondAttribute="bottom" id="wHn-aI-gPQ"/>
             </constraints>
             <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <variation key="default">
+                <mask key="constraints">
+                    <exclude reference="9xs-QP-Nyb"/>
+                    <exclude reference="vIh-eG-eSj"/>
+                    <exclude reference="JCe-s6-LcO"/>
+                    <exclude reference="WAi-tc-4Dg"/>
+                    <exclude reference="XQd-Kh-AYW"/>
+                </mask>
+            </variation>
             <point key="canvasLocation" x="265" y="305"/>
         </view>
-        <tapGestureRecognizer id="56W-ng-BTK"/>
     </objects>
 </document>
