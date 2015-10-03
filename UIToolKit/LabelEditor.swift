@@ -47,7 +47,7 @@ public class LabelEditor: NibDesignable, UITextFieldDelegate {
             return self.label
         }
     }
-    
+
 //    public override func viewForBaselineLayout() -> UIView {
 //        return self.label
 //    }

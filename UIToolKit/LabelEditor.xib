@@ -22,7 +22,7 @@
                         <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="150" id="hey-ha-YkS"/>
                     </constraints>
                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                    <textInputTraits key="textInputTraits"/>
+                    <textInputTraits key="textInputTraits" autocapitalizationType="sentences" autocorrectionType="yes" spellCheckingType="yes" returnKeyType="done"/>
                     <connections>
                         <action selector="textFieldDidChange:" destination="-1" eventType="editingChanged" id="2Lk-pL-jxB"/>
                     </connections>
