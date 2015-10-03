@@ -32,7 +32,7 @@ public class LabelEditor: NibDesignable, UITextFieldDelegate {
             if label.text!.isEmpty {
                 label.text = placeholder
             }
-//            textInput.placeholder = placeholder
+            textInput.placeholder = placeholder
         }
     }
 
@@ -49,10 +49,10 @@ public class LabelEditor: NibDesignable, UITextFieldDelegate {
         let tapGesture = UITapGestureRecognizer.bk_recognizerWithHandler {
             _ in
 
-            self.label.hidden = true
-            self.textInput.hidden = false
-
-            self.textInput.becomeFirstResponder()
+            self.label.rpx_fadeOut()
+            self.textInput.rpx_fadeIn() {
+                self.textInput.becomeFirstResponder()
+            }
         }
 
         tapGesture.numberOfTapsRequired = 1
@@ -79,7 +79,7 @@ public class LabelEditor: NibDesignable, UITextFieldDelegate {
     @IBAction func finishEditing() {
         self.text = self.textInput.text ?? ""
 
-        self.label.hidden = false
-        self.textInput.hidden = true
+        self.label.rpx_fadeIn()
+        self.textInput.rpx_fadeOut()
     }
 }

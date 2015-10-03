@@ -16,7 +16,7 @@
             <rect key="frame" x="0.0" y="0.0" width="200" height="44"/>
             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
             <subviews>
-                <textField hidden="YES" opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" horizontalCompressionResistancePriority="950" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="Text" borderStyle="roundedRect" textAlignment="right" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TlY-hJ-6Tb">
+                <textField hidden="YES" opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" horizontalCompressionResistancePriority="950" contentHorizontalAlignment="right" contentVerticalAlignment="center" text="Text" borderStyle="roundedRect" textAlignment="right" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="TlY-hJ-6Tb">
                     <rect key="frame" x="0.0" y="5" width="200" height="32.5"/>
                     <constraints>
                         <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="150" id="hey-ha-YkS"/>
@@ -28,7 +28,7 @@
                     </connections>
                 </textField>
                 <label opaque="NO" contentMode="left" horizontalHuggingPriority="1000" verticalHuggingPriority="1000" text="Label" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tGW-ep-iyt">
-                    <rect key="frame" x="6" y="12" width="188" height="20.5"/>
+                    <rect key="frame" x="12" y="12" width="182" height="20.5"/>
                     <gestureRecognizers/>
                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
                     <color key="textColor" red="0.49803921580314636" green="0.54901963472366333" blue="0.55294120311737061" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
@@ -39,7 +39,7 @@
             <gestureRecognizers/>
             <constraints>
                 <constraint firstItem="TlY-hJ-6Tb" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="8zZ-4F-DSg"/>
-                <constraint firstItem="tGW-ep-iyt" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="6" id="9AK-Ef-pZR"/>
+                <constraint firstItem="tGW-ep-iyt" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="12" id="9AK-Ef-pZR"/>
                 <constraint firstAttribute="bottom" secondItem="TlY-hJ-6Tb" secondAttribute="bottom" id="9xs-QP-Nyb"/>
                 <constraint firstItem="tGW-ep-iyt" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="Dr8-EU-VGY"/>
                 <constraint firstItem="tGW-ep-iyt" firstAttribute="baseline" secondItem="TlY-hJ-6Tb" secondAttribute="baseline" id="JCe-s6-LcO"/>
