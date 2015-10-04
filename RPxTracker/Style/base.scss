@@ -43,6 +43,7 @@ navigation-bar button-appearance {
 
 tab-bar {
     background-color: $tabbar-bg;
+    selected-color : $tabbar-text-color-selected;
 }
 
 tab-bar tab-bar-item {

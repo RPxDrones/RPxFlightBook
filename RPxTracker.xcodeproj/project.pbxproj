@@ -11,7 +11,6 @@
 		7C35ABD41BB681CF007F136A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C35ABD31BB681CF007F136A /* Assets.xcassets */; };
 		7C35ABE21BB681CF007F136A /* RPxTrackerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C35ABE11BB681CF007F136A /* RPxTrackerTests.swift */; };
 		7C35ABED1BB681CF007F136A /* RPxTrackerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C35ABEC1BB681CF007F136A /* RPxTrackerUITests.swift */; };
-		7C5DB96E1BC0A60A00FF394F /* default.scss in Resources */ = {isa = PBXBuildFile; fileRef = A0942ECDFF6EA82C109191B7 /* default.scss */; };
 		7C5DB9811BC0AB8800FF394F /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942F2900DE5CDBB4787271 /* main.swift */; settings = {ASSET_TAGS = (); }; };
 		7C98F7151BB9347A0010F40F /* UIToolKit.h in Headers */ = {isa = PBXBuildFile; fileRef = 7C98F7141BB9347A0010F40F /* UIToolKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		7C98F71C1BB9347A0010F40F /* UIToolKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C98F7121BB9347A0010F40F /* UIToolKit.framework */; };
@@ -61,7 +60,7 @@
 			outputFiles = (
 				"$(DERIVED_FILE_DIR)/$(INPUT_FILE_BASE).css",
 			);
-			script = "sass ${INPUT_FILE_PATH} ${DERIVED_FILE_DIR}/${INPUT_FILE_BASE}.css";
+			script = "sass \"${INPUT_FILE_PATH}\" \"${DERIVED_FILE_DIR}/${INPUT_FILE_BASE}.css\"";
 		};
 /* End PBXBuildRule section */
 
@@ -178,7 +177,6 @@
 		A0942D8D9EAB057541F82921 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = RPxTracker/Base.lproj/Main.storyboard; sourceTree = SOURCE_ROOT; };
 		A0942D99D7989DF6D8E37C98 /* RPxFlightLogRecord.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxFlightLogRecord.swift; sourceTree = "<group>"; };
 		A0942E4B5406C53A3E5471C2 /* RPxStopwatch.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxStopwatch.swift; sourceTree = "<group>"; };
-		A0942ECDFF6EA82C109191B7 /* default.scss */ = {isa = PBXFileReference; lastKnownFileType = text; name = default.scss; path = /Users/amatosov.ctr/Develop/XCopter/RPxTracker/RPxTracker/Style/default.scss; sourceTree = "<absolute>"; };
 		A0942F2900DE5CDBB4787271 /* main.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 		A0942FA4CD666CA7A5622339 /* AutolayoutContainerView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AutolayoutContainerView.swift; sourceTree = "<group>"; };
 		A0942FB00431931A2D24CA7B /* RPxBattery.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxBattery.swift; sourceTree = "<group>"; };
@@ -440,6 +438,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 7C35ABF11BB681CF007F136A /* Build configuration list for PBXNativeTarget "RPxTracker" */;
 			buildPhases = (
+				7C5DB9871BC1D19E00FF394F /* Compile default.css */,
 				8595133917FB597485CFCADE /* Check Pods Manifest.lock */,
 				7C35ABC31BB681CF007F136A /* Sources */,
 				7C35ABC41BB681CF007F136A /* Frameworks */,
@@ -594,7 +593,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7C5DB96E1BC0A60A00FF394F /* default.scss in Resources */,
 				7C35ABD41BB681CF007F136A /* Assets.xcassets in Resources */,
 				A09428F054EEBB9488DAECEC /* LaunchScreen.storyboard in Resources */,
 				A094239C8136DD9DB45C46BE /* Main.storyboard in Resources */,
@@ -677,6 +675,20 @@
 			shellPath = /bin/sh;
 			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-RPxTrackerTests/Pods-RPxTrackerTests-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
+		};
+		7C5DB9871BC1D19E00FF394F /* Compile default.css */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Compile default.css";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "sass ${SRCROOT}/RPxTracker/Style/default.scss ${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/default.css";
 		};
 		821CD2CAB11661641A0C06D0 /* Copy Pods Resources */ = {
 			isa = PBXShellScriptBuildPhase;
