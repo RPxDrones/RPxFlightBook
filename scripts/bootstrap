@@ -5,6 +5,15 @@
 # using custom build from https://github.com/anton-matosov/mogenerator
 #brew install mogenerator 
 
-sudo gem install cocoapods
-sudo gem install storyboardlint
 
+if [ -z $(which brew) ] ;then
+	echo "Installing brew"
+	ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+fi
+
+echo "Installing gems"
+gem install --user-install cocoapods
+gem install --user-install storyboardlint
+
+# should be installed globally to be accessible from the Xcode compilation step
+sudo gem install sass

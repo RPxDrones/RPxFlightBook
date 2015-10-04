@@ -9,14 +9,12 @@
 import UIKit
 import MagicalRecord
 
-@UIApplicationMain
 class AppDelegate: UIResponder, UIApplicationDelegate {
 
     var window: UIWindow?
 
 
-    func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {
-
+    func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject:AnyObject]?) -> Bool {
         print("Home director: {}", NSHomeDirectory())
         MagicalRecord.setupCoreDataStackWithAutoMigratingSqliteStoreNamed("RPxTrackerModel")
 
@@ -26,6 +24,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
         // UITableView doesn't reset its own background color, so keep it clear
         UITableView.appearance().backgroundColor = UIColor.clearColor()
+
+        UISegmentedControl.appearance().setTitleTextAttributes([NSForegroundColorAttributeName: UIColor.whiteColor()], forState:.Selected);
 
         return true
     }
