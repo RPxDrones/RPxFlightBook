@@ -49,21 +49,6 @@
 		E0FB3C8D7A532F59ADE73460 /* Pods.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 49C2C9ECFBF8E61335B11928 /* Pods.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
 /* End PBXBuildFile section */
 
-/* Begin PBXBuildRule section */
-		7C5DB96A1BC0A3A800FF394F /* PBXBuildRule */ = {
-			isa = PBXBuildRule;
-			compilerSpec = com.apple.compilers.proxy.script;
-			filePatterns = "*.scss";
-			fileType = pattern.proxy;
-			isEditable = 1;
-			name = "Sass files";
-			outputFiles = (
-				"$(DERIVED_FILE_DIR)/$(INPUT_FILE_BASE).css",
-			);
-			script = "sass \"${INPUT_FILE_PATH}\" \"${DERIVED_FILE_DIR}/${INPUT_FILE_BASE}.css\"";
-		};
-/* End PBXBuildRule section */
-
 /* Begin PBXContainerItemProxy section */
 		7C35ABDE1BB681CF007F136A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -438,17 +423,16 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 7C35ABF11BB681CF007F136A /* Build configuration list for PBXNativeTarget "RPxTracker" */;
 			buildPhases = (
-				7C5DB9871BC1D19E00FF394F /* Compile default.css */,
 				8595133917FB597485CFCADE /* Check Pods Manifest.lock */,
 				7C35ABC31BB681CF007F136A /* Sources */,
 				7C35ABC41BB681CF007F136A /* Frameworks */,
 				7C35ABC51BB681CF007F136A /* Resources */,
 				821CD2CAB11661641A0C06D0 /* Copy Pods Resources */,
+				7C5DB9871BC1D19E00FF394F /* Compile default.css */,
 				DB5F39A4BFD5AFC39B0B81FD /* Embed Pods Frameworks */,
 				7C4C9E641BB932E6008D1E64 /* Embed Frameworks */,
 			);
 			buildRules = (
-				7C5DB96A1BC0A3A800FF394F /* PBXBuildRule */,
 			);
 			dependencies = (
 				7C98F7261BB9347A0010F40F /* PBXTargetDependency */,
