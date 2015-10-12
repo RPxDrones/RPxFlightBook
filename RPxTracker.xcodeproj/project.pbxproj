@@ -22,7 +22,6 @@
 		7C98F7341BB934980010F40F /* NibDesignable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C98F7311BB934980010F40F /* NibDesignable.swift */; };
 		7C98F7371BB934C30010F40F /* UIView+RPxAnimations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C98F7361BB934C30010F40F /* UIView+RPxAnimations.swift */; };
 		7C98F7391BB934D50010F40F /* UIView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C98F7381BB934D50010F40F /* UIView.swift */; };
-		7CC237E51BB935EC00520199 /* Pods.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7CC237E41BB935EC00520199 /* Pods.framework */; };
 		80B622869EEE5EEA2679C869 /* Pods_RPxTrackerTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4733F811ED9B0DCB6DCE3A58 /* Pods_RPxTrackerTests.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
 		A0942048853D15322A86081B /* RPxBattery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942FB00431931A2D24CA7B /* RPxBattery.swift */; };
 		A094225A7CE8C591B21B77D7 /* _RPxFlightLogRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09424627119FCAD2A524F96 /* _RPxFlightLogRecord.swift */; };
@@ -199,7 +198,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7CC237E51BB935EC00520199 /* Pods.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -855,6 +853,7 @@
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_BITCODE = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
@@ -900,6 +899,7 @@
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_BITCODE = NO;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu99;
