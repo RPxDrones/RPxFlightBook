@@ -538,7 +538,7 @@
         </scene>
     </scenes>
     <resources>
-        <image name="iconFlightLog" width="31" height="33"/>
-        <image name="iconStopwatch" width="27" height="33"/>
+        <image name="iconFlightLog" width="27" height="30"/>
+        <image name="iconStopwatch" width="23" height="30"/>
     </resources>
 </document>
