@@ -1,8 +1,5 @@
 //
-//  RPxTrackerUITests.swift
-//  RPxTrackerUITests
-//
-//  Created by Anton Matosov [CTR] on 9/26/15.
+//  Created by Anton Matosov on 9/26/15.
 //  Copyright © 2015 RPxCopter Team. All rights reserved.
 //
 
