@@ -87,16 +87,17 @@ class RPxStopwatchViewModel {
 
                 var stopwatch = self.stopwatch
 
-//                MagicalRecord.saveWithBlock() {
+//                MagicalRecord.saveWithBlock()
+                do {
 //                    localContext in
 //                    let record = RPxFlightLogRecord(managedObjectContext: localContext)
 //                    record.setupWithModel(self.rcModelViewModel?.model, battery: self.batteryViewModel?.battery!, stopwatch: stopwatch)
 
                     self.reset()
 
-                    sendNext(observer, Void())
-                    sendCompleted(observer)
-//                }
+                    observer.sendNext()
+                    observer.sendCompleted()
+                }
             }
         }
     }()

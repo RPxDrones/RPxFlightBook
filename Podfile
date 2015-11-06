@@ -7,8 +7,8 @@ pod 'Masonry'
 pod 'BlocksKit', :git => "https://github.com/anton-matosov/BlocksKit.git", :branch => 'next'
 # pod 'BlocksKit', :path => "/Users/amatosov.ctr/Develop/BlocksKit"
 pod 'MagicalRecord'
-pod 'ReactiveCocoa', "~> 4.0.0-alpha-1"
-pod 'Rex', "~> 0.8" # RAC 4 alpha 1
+pod 'ReactiveCocoa', "~> 4.0.0-alpha-3"
+pod 'Rex', "~> 0.9-alpha-3" # RAC 4 alpha 1
 pod 'TLIndexPathTools'
 pod 'RDHCollectionViewGridLayout'
 

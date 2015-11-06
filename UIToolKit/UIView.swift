@@ -8,13 +8,6 @@ import Rex
 import ReactiveCocoa
 
 extension UIView {
-    /// Wraps a view's `hidden` value in a bindable property.
-    public var rex_hidden: MutableProperty<Bool> {
-        return rex_valueProperty(&hidden,
-                { [weak self] in self?.hidden ?? false },
-                { [weak self] in self?.hidden = $0 })
-    }
-
     /// Wraps and negates view's `hidden` value in a bindable property.
     public var rex_visible: MutableProperty<Bool> {
         return rex_valueProperty(&visible,

@@ -39,21 +39,21 @@ PODS:
   - PixateFreestyle (2.1.4)
   - pop (1.0.8)
   - RDHCollectionViewGridLayout (1.2.2)
-  - ReactiveCocoa (4.0.2-alpha-1):
-    - ReactiveCocoa/UI (= 4.0.2-alpha-1)
-    - Result (~> 0.6-beta.1)
-  - ReactiveCocoa/Core (4.0.2-alpha-1):
+  - ReactiveCocoa (4.0.0-alpha-3):
+    - ReactiveCocoa/UI (= 4.0.0-alpha-3)
+    - Result (~> 0.6-beta.4)
+  - ReactiveCocoa/Core (4.0.0-alpha-3):
     - ReactiveCocoa/no-arc
-    - Result (~> 0.6-beta.1)
-  - ReactiveCocoa/no-arc (4.0.2-alpha-1):
-    - Result (~> 0.6-beta.1)
-  - ReactiveCocoa/UI (4.0.2-alpha-1):
+    - Result (~> 0.6-beta.4)
+  - ReactiveCocoa/no-arc (4.0.0-alpha-3):
+    - Result (~> 0.6-beta.4)
+  - ReactiveCocoa/UI (4.0.0-alpha-3):
     - ReactiveCocoa/Core
-    - Result (~> 0.6-beta.1)
-  - Result (0.6-beta.1)
+    - Result (~> 0.6-beta.4)
+  - Result (0.6.0-beta.6)
   - Reveal-iOS-SDK (1.5.1)
-  - Rex (0.8.0):
-    - ReactiveCocoa (= 4.0.2-alpha-1)
+  - Rex (0.9.0-alpha.3):
+    - ReactiveCocoa (= 4.0.0-alpha-3)
   - SDWebImage (3.7.3):
     - SDWebImage/Core (= 3.7.3)
   - SDWebImage/Core (3.7.3)
@@ -79,9 +79,9 @@ DEPENDENCIES:
   - PixateFreestyle
   - pop
   - RDHCollectionViewGridLayout
-  - ReactiveCocoa (~> 4.0.0-alpha-1)
+  - ReactiveCocoa (~> 4.0.0-alpha-3)
   - Reveal-iOS-SDK
-  - Rex (~> 0.8)
+  - Rex (~> 0.9-alpha-3)
   - SDWebImage
   - TLIndexPathTools
   - Tweaks
@@ -114,13 +114,13 @@ SPEC CHECKSUMS:
   PixateFreestyle: 46d97070c7d647519dc367c70cbe84c189e07ca9
   pop: bb773ae2c791ca2629de13b347e7a8b450fa6a57
   RDHCollectionViewGridLayout: 9a0a574d47335101a417acee7ab9cb030373641b
-  ReactiveCocoa: 652cf90e5de65708e7e2111f77405756da21aabe
-  Result: af24e3e57ab81005ec4221a53fd36dc1e7a52869
+  ReactiveCocoa: f03dcfd385b0e4ee5b7a323f5e0b146a498e12d3
+  Result: dc390d0b58f9ec43fcd536f1ebdd130803cc6cbc
   Reveal-iOS-SDK: c9c55cad2729c85f6ced415f1b21857c9a2d8ef9
-  Rex: 5e2cc451f41c7e9b218faddf58c566d4d6c78f00
+  Rex: f218c1d83c6f8fca31a780b9ee958c1186f50015
   SDWebImage: 1d2b1a1efda1ade1b00b6f8498865f8ddedc8a84
   TLIndexPathTools: 569dfaa167ed1a409f6ffed9e50393d1ba3cf9f2
   Tweaks: 524fa47636cce3bf3a4d9156e980f10ae9480e81
   Typhoon: d0f4b40120b7011ac41748c3ca141cb12aac3737
 
-COCOAPODS: 0.38.2
+COCOAPODS: 0.39.0
