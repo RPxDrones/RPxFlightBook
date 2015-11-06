@@ -7,13 +7,18 @@ if [ -z $(which brew) ] ;then
 	ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 fi
 
+brew_install()
+{
+	brew outdated $1 || brew install $1
+}
+
 echo "Updating homebrew database"
 brew update
 
 echo "Updating tools"
 
-brew outdated ruby || brew install ruby # must have for El Capitan
-brew outdated xctool || brew install xctool
+brew_install ruby # must have for El Capitan
+brew_install xctool
 
 # using custom build from https://github.com/anton-matosov/mogenerator
 #brew install mogenerator 
@@ -26,7 +31,7 @@ brew outdated xctool || brew install xctool
 
 gem install cocoapods
 
-brew install libxml2
+brew_install libxml2 # required by storyboardlint
 gem install storyboardlint
 
 gem install sass
