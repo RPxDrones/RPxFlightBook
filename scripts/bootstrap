@@ -1,27 +1,5 @@
 #!/bin/bash
 
-if [ -z $(which brew) ] ;then
-	echo "Installing brew"
-	ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-fi
-
-#brew update
-
-# using custom build from https://github.com/anton-matosov/mogenerator
-#brew install mogenerator 
-
-
-if [ $EUID != 0 ]; then
-    sudo "$0" "$@"
-    exit $?
-fi
-
-echo "Installing gems"
-sudo gem install cocoapods
-sudo gem install storyboardlint
-
-# should be installed globally to be accessible from the Xcode compilation step
-sudo gem install sass
-
+./before_install
 
 pod install

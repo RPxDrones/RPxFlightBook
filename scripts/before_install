@@ -1,0 +1,36 @@
+#!/bin/bash
+
+if [ -z $(which brew) ] ;then
+	echo "Installing brew"
+	ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+fi
+
+echo "Updating brew"
+brew update
+
+echo "Installing ruby from brew"
+brew outdated ruby || install ruby # must have for El Capitan
+
+echo "Installing xctool"
+brew outdated xctool || brew upgrade xctool
+
+# using custom build from https://github.com/anton-matosov/mogenerator
+#brew install mogenerator 
+
+
+# if [ $EUID != 0 ]; then
+#    sudo "$0" "$@"
+#    exit $?
+#fi
+
+echo "Installing cocoapods gem"
+gem install cocoapods
+
+echo "Installing storyboardlint gem"
+gem install storyboardlint
+
+# should be installed globally to be accessible from the Xcode compilation step
+echo "Installing sass gem"
+gem install sass
+
+

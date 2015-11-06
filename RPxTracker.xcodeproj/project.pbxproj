@@ -839,6 +839,7 @@
 /* Begin XCBuildConfiguration section */
 		7C35ABEF1BB681CF007F136A /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7C557B951BB8BF8600532428 /* Pods.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
@@ -885,6 +886,7 @@
 		};
 		7C35ABF01BB681CF007F136A /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7C557B961BB8BF8600532428 /* Pods.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
