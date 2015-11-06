@@ -9,7 +9,7 @@ fi
 
 brew_install()
 {
-	brew outdated $1 || brew install $1
+	brew outdated $1 || brew upgrade $1 || brew install $1
 }
 
 echo "Updating homebrew database"
