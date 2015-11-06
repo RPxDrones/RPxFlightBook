@@ -1,18 +1,19 @@
 #!/bin/bash
 
+set -e
+
 if [ -z $(which brew) ] ;then
-	echo "Installing brew"
+	echo "Installing homebrew package manager"
 	ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 fi
 
-echo "Updating brew"
+echo "Updating homebrew database"
 brew update
 
-echo "Installing ruby from brew"
-brew outdated ruby || install ruby # must have for El Capitan
+echo "Updating tools"
 
-echo "Installing xctool"
-brew outdated xctool || brew upgrade xctool
+brew outdated ruby || brew install ruby # must have for El Capitan
+brew outdated xctool || brew install xctool
 
 # using custom build from https://github.com/anton-matosov/mogenerator
 #brew install mogenerator 
@@ -23,14 +24,10 @@ brew outdated xctool || brew upgrade xctool
 #    exit $?
 #fi
 
-echo "Installing cocoapods gem"
 gem install cocoapods
 
-echo "Installing storyboardlint gem"
+brew install libxml2
 gem install storyboardlint
 
-# should be installed globally to be accessible from the Xcode compilation step
-echo "Installing sass gem"
 gem install sass
-
 
