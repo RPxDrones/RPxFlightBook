@@ -435,10 +435,11 @@
 			buildPhases = (
 				8595133917FB597485CFCADE /* Check Pods Manifest.lock */,
 				7C35ABC31BB681CF007F136A /* Sources */,
-				7C35ABC41BB681CF007F136A /* Frameworks */,
+				7C5014501BEE05A3007FE5B7 /* Select AppIcon */,
 				7C35ABC51BB681CF007F136A /* Resources */,
 				821CD2CAB11661641A0C06D0 /* Copy Pods Resources */,
 				7C5DB9871BC1D19E00FF394F /* Compile default.css */,
+				7C35ABC41BB681CF007F136A /* Frameworks */,
 				DB5F39A4BFD5AFC39B0B81FD /* Embed Pods Frameworks */,
 				7C4C9E641BB932E6008D1E64 /* Embed Frameworks */,
 			);
@@ -668,6 +669,21 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-RPxTrackerTests/Pods-RPxTrackerTests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		7C5014501BEE05A3007FE5B7 /* Select AppIcon */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Select AppIcon";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = $SRCROOT/scripts/relink_appiconset;
 			showEnvVarsInLog = 0;
 		};
 		7C5DB9871BC1D19E00FF394F /* Compile default.css */ = {

@@ -1,0 +1,16 @@
+#!/bin/bash
+
+set -x
+
+# Dev config
+# SRCROOT=$HOME/Develop/XCopter/RPxTracker
+# CONFIGURATION=Debug
+
+assetsPath=$SRCROOT/RPxTracker/Assets.xcassets
+
+linkPath="$assetsPath/AppIcon.appiconset"
+
+rm -rf "$linkPath" > /dev/null
+cp -r "$assetsPath/AppIcon_$CONFIGURATION.appiconset" "$linkPath"
+
+# symlinks created with ln are not working with Xcode (tested once with 7.1)
