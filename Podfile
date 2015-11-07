@@ -41,10 +41,11 @@ end
 
 
 target 'RPxTrackerTests' do
-
-  pod 'OCMock'
-
+    pod 'OCMock'
+    pod 'Expecta'
 end
 
 target 'RPxTrackerUITests' do
+    pod 'OCMock'
+    pod 'Expecta'
 end
