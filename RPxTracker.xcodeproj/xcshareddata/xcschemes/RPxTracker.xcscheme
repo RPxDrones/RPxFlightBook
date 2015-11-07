@@ -39,10 +39,10 @@
             </BuildableReference>
          </TestableReference>
          <TestableReference
-            skipped = "NO">
+            skipped = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "7C35ABE71BB681CF007F136A"
+               BlueprintIdentifier = "7C5014631BEE9EE1007FE5B7"
                BuildableName = "RPxTrackerUITests.xctest"
                BlueprintName = "RPxTrackerUITests"
                ReferencedContainer = "container:RPxTracker.xcodeproj">
