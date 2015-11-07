@@ -49,7 +49,6 @@
 		A0942E9C19FFE5CAFD1A4FD8 /* RPxStopwatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942E4B5406C53A3E5471C2 /* RPxStopwatch.swift */; };
 		A0942EAE3D5519430D8C51A5 /* RPxStopwatchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09429D6D780594A2993CC3E /* RPxStopwatchViewModel.swift */; };
 		A0942F9AF2BA6BE3D64DF42A /* RPxFormatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942788B822F26C19CE02A5 /* RPxFormatters.swift */; };
-		E0FB3C8D7A532F59ADE73460 /* Pods.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 49C2C9ECFBF8E61335B11928 /* Pods.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -185,7 +184,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E0FB3C8D7A532F59ADE73460 /* Pods.framework in Frameworks */,
 				5E081780132A34B1B11953B0 /* Pods_RPxTracker.framework in Frameworks */,
 				7C98F7271BB9347A0010F40F /* UIToolKit.framework in Frameworks */,
 			);
