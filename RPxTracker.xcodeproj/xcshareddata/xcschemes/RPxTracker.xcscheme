@@ -52,16 +52,6 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "7C35AC0B1BB7F0B8007F136A"
-               BuildableName = "UIToolsTests.xctest"
-               BlueprintName = "UIToolsTests"
-               ReferencedContainer = "container:RPxTracker.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
-         <TestableReference
-            skipped = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
                BlueprintIdentifier = "7C98F71A1BB9347A0010F40F"
                BuildableName = "UIToolKitTests.xctest"
                BlueprintName = "UIToolKitTests"
