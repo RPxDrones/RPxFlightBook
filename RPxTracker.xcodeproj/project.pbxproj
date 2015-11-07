@@ -7,13 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0A970DF7AE6D953A66B429C6 /* Pods_RPxTrackerUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5296D00E0BBD73F0BB045710 /* Pods_RPxTrackerUITests.framework */; };
 		5E081780132A34B1B11953B0 /* Pods_RPxTracker.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F50E9B2DC4C45EF467A66759 /* Pods_RPxTracker.framework */; };
 		7C35ABD41BB681CF007F136A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C35ABD31BB681CF007F136A /* Assets.xcassets */; };
 		7C35ABE21BB681CF007F136A /* RPxTrackerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C35ABE11BB681CF007F136A /* RPxTrackerTests.swift */; };
-		7C35ABED1BB681CF007F136A /* RPxTrackerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C35ABEC1BB681CF007F136A /* RPxTrackerUITests.swift */; };
 		7C5013FB1BEC64BC007FE5B7 /* Rex.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C5013FA1BEC64BC007FE5B7 /* Rex.framework */; settings = {ATTRIBUTES = (Required, ); }; };
 		7C5014361BEC941A007FE5B7 /* BlocksKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C5014351BEC941A007FE5B7 /* BlocksKit.framework */; };
 		7C50144D1BEDF883007FE5B7 /* Masonry.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C50144C1BEDF883007FE5B7 /* Masonry.framework */; };
+		7C5014671BEE9EE2007FE5B7 /* RPxTrackerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C5014661BEE9EE2007FE5B7 /* RPxTrackerUITests.swift */; };
 		7C5DB9811BC0AB8800FF394F /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942F2900DE5CDBB4787271 /* main.swift */; };
 		7C98F7151BB9347A0010F40F /* UIToolKit.h in Headers */ = {isa = PBXBuildFile; fileRef = 7C98F7141BB9347A0010F40F /* UIToolKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		7C98F71C1BB9347A0010F40F /* UIToolKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C98F7121BB9347A0010F40F /* UIToolKit.framework */; };
@@ -59,7 +60,7 @@
 			remoteGlobalIDString = 7C35ABC61BB681CF007F136A;
 			remoteInfo = RPxTracker;
 		};
-		7C35ABE91BB681CF007F136A /* PBXContainerItemProxy */ = {
+		7C5014691BEE9EE2007FE5B7 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 7C35ABBF1BB681CF007F136A /* Project object */;
 			proxyType = 1;
@@ -106,17 +107,22 @@
 /* Begin PBXFileReference section */
 		4733F811ED9B0DCB6DCE3A58 /* Pods_RPxTrackerTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RPxTrackerTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		49C2C9ECFBF8E61335B11928 /* Pods.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5296D00E0BBD73F0BB045710 /* Pods_RPxTrackerUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RPxTrackerUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C35ABC71BB681CF007F136A /* RPxTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RPxTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C35ABD31BB681CF007F136A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		7C35ABDD1BB681CF007F136A /* RPxTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RPxTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C35ABE11BB681CF007F136A /* RPxTrackerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RPxTrackerTests.swift; sourceTree = "<group>"; };
 		7C35ABE31BB681CF007F136A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		7C35ABE81BB681CF007F136A /* RPxTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RPxTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C35ABEC1BB681CF007F136A /* RPxTrackerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RPxTrackerUITests.swift; sourceTree = "<group>"; };
 		7C35ABEE1BB681CF007F136A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		7C5013FA1BEC64BC007FE5B7 /* Rex.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Rex.framework; path = "Pods/../build/Debug-iphoneos/Rex.framework"; sourceTree = "<group>"; };
 		7C5014351BEC941A007FE5B7 /* BlocksKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BlocksKit.framework; path = "Pods/../build/Debug-iphoneos/BlocksKit.framework"; sourceTree = "<group>"; };
 		7C50144C1BEDF883007FE5B7 /* Masonry.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Masonry.framework; path = "Pods/../build/Debug-iphoneos/Masonry.framework"; sourceTree = "<group>"; };
+		7C5014581BEE9B67007FE5B7 /* RPxTrackerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RPxTrackerUITests.swift; sourceTree = "<group>"; };
+		7C50145A1BEE9B67007FE5B7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7C5014641BEE9EE1007FE5B7 /* RPxTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RPxTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7C5014661BEE9EE2007FE5B7 /* RPxTrackerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RPxTrackerUITests.swift; sourceTree = "<group>"; };
+		7C5014681BEE9EE2007FE5B7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		7C557B8F1BB8BF5100532428 /* Pods-RPxTracker.debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Pods-RPxTracker.debug.xcconfig"; path = "Pods/Target Support Files/Pods-RPxTracker/Pods-RPxTracker.debug.xcconfig"; sourceTree = "<group>"; };
 		7C557B901BB8BF5100532428 /* Pods-RPxTracker.release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Pods-RPxTracker.release.xcconfig"; path = "Pods/Target Support Files/Pods-RPxTracker/Pods-RPxTracker.release.xcconfig"; sourceTree = "<group>"; };
 		7C557B911BB8BF5100532428 /* Pods-RPxTrackerTests.debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Pods-RPxTrackerTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-RPxTrackerTests/Pods-RPxTrackerTests.debug.xcconfig"; sourceTree = "<group>"; };
@@ -193,10 +199,11 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		7C35ABE51BB681CF007F136A /* Frameworks */ = {
+		7C5014611BEE9EE1007FE5B7 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0A970DF7AE6D953A66B429C6 /* Pods_RPxTrackerUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -244,6 +251,8 @@
 				7C35ABEB1BB681CF007F136A /* RPxTrackerUITests */,
 				7C98F7131BB9347A0010F40F /* UIToolKit */,
 				7C98F7211BB9347A0010F40F /* UIToolKitTests */,
+				7C5014571BEE9B67007FE5B7 /* RPxTrackerUITests */,
+				7C5014651BEE9EE2007FE5B7 /* RPxTrackerUITests */,
 				7C35ABC81BB681CF007F136A /* Products */,
 				4D152DFA19B9B5F1304C3EAD /* Pods */,
 				F685E89893EACA15FF563047 /* Frameworks */,
@@ -255,9 +264,9 @@
 			children = (
 				7C35ABC71BB681CF007F136A /* RPxTracker.app */,
 				7C35ABDD1BB681CF007F136A /* RPxTrackerTests.xctest */,
-				7C35ABE81BB681CF007F136A /* RPxTrackerUITests.xctest */,
 				7C98F7121BB9347A0010F40F /* UIToolKit.framework */,
 				7C98F71B1BB9347A0010F40F /* UIToolKitTests.xctest */,
+				7C5014641BEE9EE1007FE5B7 /* RPxTrackerUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -289,6 +298,24 @@
 			children = (
 				7C35ABEC1BB681CF007F136A /* RPxTrackerUITests.swift */,
 				7C35ABEE1BB681CF007F136A /* Info.plist */,
+			);
+			path = RPxTrackerUITests;
+			sourceTree = "<group>";
+		};
+		7C5014571BEE9B67007FE5B7 /* RPxTrackerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				7C5014581BEE9B67007FE5B7 /* RPxTrackerUITests.swift */,
+				7C50145A1BEE9B67007FE5B7 /* Info.plist */,
+			);
+			path = RPxTrackerUITests;
+			sourceTree = "<group>";
+		};
+		7C5014651BEE9EE2007FE5B7 /* RPxTrackerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				7C5014661BEE9EE2007FE5B7 /* RPxTrackerUITests.swift */,
+				7C5014681BEE9EE2007FE5B7 /* Info.plist */,
 			);
 			path = RPxTrackerUITests;
 			sourceTree = "<group>";
@@ -411,6 +438,7 @@
 				49C2C9ECFBF8E61335B11928 /* Pods.framework */,
 				F50E9B2DC4C45EF467A66759 /* Pods_RPxTracker.framework */,
 				4733F811ED9B0DCB6DCE3A58 /* Pods_RPxTrackerTests.framework */,
+				5296D00E0BBD73F0BB045710 /* Pods_RPxTrackerUITests.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -474,22 +502,24 @@
 			productReference = 7C35ABDD1BB681CF007F136A /* RPxTrackerTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		7C35ABE71BB681CF007F136A /* RPxTrackerUITests */ = {
+		7C5014631BEE9EE1007FE5B7 /* RPxTrackerUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 7C35ABF71BB681CF007F136A /* Build configuration list for PBXNativeTarget "RPxTrackerUITests" */;
+			buildConfigurationList = 7C50146B1BEE9EE2007FE5B7 /* Build configuration list for PBXNativeTarget "RPxTrackerUITests" */;
 			buildPhases = (
-				7C35ABE41BB681CF007F136A /* Sources */,
-				7C35ABE51BB681CF007F136A /* Frameworks */,
-				7C35ABE61BB681CF007F136A /* Resources */,
+				F62C672D59F5C373FFD32DDE /* Check Pods Manifest.lock */,
+				7C5014601BEE9EE1007FE5B7 /* Sources */,
+				7C5014611BEE9EE1007FE5B7 /* Frameworks */,
+				7C5014621BEE9EE1007FE5B7 /* Resources */,
+				CD19D1E180EDF0D833F05F27 /* Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				7C35ABEA1BB681CF007F136A /* PBXTargetDependency */,
+				7C50146A1BEE9EE2007FE5B7 /* PBXTargetDependency */,
 			);
 			name = RPxTrackerUITests;
 			productName = RPxTrackerUITests;
-			productReference = 7C35ABE81BB681CF007F136A /* RPxTrackerUITests.xctest */;
+			productReference = 7C5014641BEE9EE1007FE5B7 /* RPxTrackerUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 		7C98F7111BB9347A0010F40F /* UIToolKit */ = {
@@ -535,7 +565,7 @@
 		7C35ABBF1BB681CF007F136A /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 0700;
+				LastSwiftUpdateCheck = 0710;
 				LastUpgradeCheck = 0700;
 				ORGANIZATIONNAME = "RPxCopter Team";
 				TargetAttributes = {
@@ -547,8 +577,8 @@
 						CreatedOnToolsVersion = 7.0;
 						TestTargetID = 7C35ABC61BB681CF007F136A;
 					};
-					7C35ABE71BB681CF007F136A = {
-						CreatedOnToolsVersion = 7.0;
+					7C5014631BEE9EE1007FE5B7 = {
+						CreatedOnToolsVersion = 7.1;
 						TestTargetID = 7C35ABC61BB681CF007F136A;
 					};
 					7C98F7111BB9347A0010F40F = {
@@ -576,7 +606,7 @@
 			targets = (
 				7C35ABC61BB681CF007F136A /* RPxTracker */,
 				7C35ABDC1BB681CF007F136A /* RPxTrackerTests */,
-				7C35ABE71BB681CF007F136A /* RPxTrackerUITests */,
+				7C5014631BEE9EE1007FE5B7 /* RPxTrackerUITests */,
 				7C98F7111BB9347A0010F40F /* UIToolKit */,
 				7C98F71A1BB9347A0010F40F /* UIToolKitTests */,
 			);
@@ -601,7 +631,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		7C35ABE61BB681CF007F136A /* Resources */ = {
+		7C5014621BEE9EE1007FE5B7 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -698,7 +728,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "sass ${SRCROOT}/RPxTracker/Style/default.scss ${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/default.css";
+			shellScript = "/usr/local/bin/sass ${SRCROOT}/RPxTracker/Style/default.scss ${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/default.css";
 		};
 		821CD2CAB11661641A0C06D0 /* Copy Pods Resources */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -730,6 +760,21 @@
 			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [[ $? != 0 ]] ; then\n    cat << EOM\nerror: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\nEOM\n    exit 1\nfi\n";
 			showEnvVarsInLog = 0;
 		};
+		CD19D1E180EDF0D833F05F27 /* Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Copy Pods Resources";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-RPxTrackerUITests/Pods-RPxTrackerUITests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
 		DB5F39A4BFD5AFC39B0B81FD /* Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
@@ -743,6 +788,21 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-RPxTracker/Pods-RPxTracker-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F62C672D59F5C373FFD32DDE /* Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Check Pods Manifest.lock";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [[ $? != 0 ]] ; then\n    cat << EOM\nerror: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\nEOM\n    exit 1\nfi\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -782,11 +842,11 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		7C35ABE41BB681CF007F136A /* Sources */ = {
+		7C5014601BEE9EE1007FE5B7 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7C35ABED1BB681CF007F136A /* RPxTrackerUITests.swift in Sources */,
+				7C5014671BEE9EE2007FE5B7 /* RPxTrackerUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -819,10 +879,10 @@
 			target = 7C35ABC61BB681CF007F136A /* RPxTracker */;
 			targetProxy = 7C35ABDE1BB681CF007F136A /* PBXContainerItemProxy */;
 		};
-		7C35ABEA1BB681CF007F136A /* PBXTargetDependency */ = {
+		7C50146A1BEE9EE2007FE5B7 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 7C35ABC61BB681CF007F136A /* RPxTracker */;
-			targetProxy = 7C35ABE91BB681CF007F136A /* PBXContainerItemProxy */;
+			targetProxy = 7C5014691BEE9EE2007FE5B7 /* PBXContainerItemProxy */;
 		};
 		7C98F71E1BB9347A0010F40F /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
@@ -1008,26 +1068,28 @@
 			};
 			name = Release;
 		};
-		7C35ABF81BB681CF007F136A /* Debug */ = {
+		7C50146C1BEE9EE2007FE5B7 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 7C557B931BB8BF5100532428 /* Pods-RPxTrackerUITests.debug.xcconfig */;
 			buildSettings = {
 				INFOPLIST_FILE = RPxTrackerUITests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.1;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxTrackerUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.auction.RPxTrackerUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_TARGET_NAME = RPxTracker;
 				USES_XCTRUNNER = YES;
 			};
 			name = Debug;
 		};
-		7C35ABF91BB681CF007F136A /* Release */ = {
+		7C50146D1BEE9EE2007FE5B7 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 7C557B941BB8BF5100532428 /* Pods-RPxTrackerUITests.release.xcconfig */;
 			buildSettings = {
 				INFOPLIST_FILE = RPxTrackerUITests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.1;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxTrackerUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.auction.RPxTrackerUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				TEST_TARGET_NAME = RPxTracker;
 				USES_XCTRUNNER = YES;
@@ -1137,11 +1199,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		7C35ABF71BB681CF007F136A /* Build configuration list for PBXNativeTarget "RPxTrackerUITests" */ = {
+		7C50146B1BEE9EE2007FE5B7 /* Build configuration list for PBXNativeTarget "RPxTrackerUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				7C35ABF81BB681CF007F136A /* Debug */,
-				7C35ABF91BB681CF007F136A /* Release */,
+				7C50146C1BEE9EE2007FE5B7 /* Debug */,
+				7C50146D1BEE9EE2007FE5B7 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
