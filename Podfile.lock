@@ -52,7 +52,6 @@ PODS:
     - ReactiveCocoa/Core
     - Result (~> 0.6-beta.4)
   - Result (0.6.0-beta.6)
-  - Reveal-iOS-SDK (1.5.1)
   - Rex (0.9.0-alpha.3):
     - ReactiveCocoa (= 4.0.0-alpha-3)
   - SDWebImage (3.7.3):
@@ -82,7 +81,6 @@ DEPENDENCIES:
   - pop
   - RDHCollectionViewGridLayout
   - ReactiveCocoa (~> 4.0.0-alpha-3)
-  - Reveal-iOS-SDK
   - Rex (~> 0.9-alpha-3)
   - SDWebImage
   - TLIndexPathTools
@@ -119,7 +117,6 @@ SPEC CHECKSUMS:
   RDHCollectionViewGridLayout: 9a0a574d47335101a417acee7ab9cb030373641b
   ReactiveCocoa: f03dcfd385b0e4ee5b7a323f5e0b146a498e12d3
   Result: dc390d0b58f9ec43fcd536f1ebdd130803cc6cbc
-  Reveal-iOS-SDK: c9c55cad2729c85f6ced415f1b21857c9a2d8ef9
   Rex: f218c1d83c6f8fca31a780b9ee958c1186f50015
   SDWebImage: 1d2b1a1efda1ade1b00b6f8498865f8ddedc8a84
   TLIndexPathTools: 569dfaa167ed1a409f6ffed9e50393d1ba3cf9f2

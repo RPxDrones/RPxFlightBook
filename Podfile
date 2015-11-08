@@ -32,8 +32,6 @@ target 'RPxTracker' do
   pod 'Lookback', :configurations => ['Debug']
   pod 'LookbackSafe', :configurations => ['Release']
 
-  pod 'Reveal-iOS-SDK', :configurations => ['Debug']
-
   # Presentation
   pod 'COSTouchVisualizer'
 end
