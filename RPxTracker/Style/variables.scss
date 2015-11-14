@@ -63,16 +63,18 @@ $tabbar-text-size:                      $font-size-extrasmall;
 
 /* Table views */
 
-//$table-text-color:                      $gray-dark;
-//$table-text-font:                       $font-family-base;
-//$table-text-size:                       $font-size-base;
-//$table-heading-text-color:              $white;
-//$table-heading-text-size:               $font-size-small;
-//$table-heading-bg-color:                $blue-semidark;
-//
-//
-///* Collection views */
-//
+$table-cell-bg:                         $blue-main;
+$table-cell-odd-bg:                     $blue-main;
+$table-text-color:                      $white;
+$table-text-font:                       $font-family-base;
+$table-text-size:                       $font-size-base;
+$table-heading-text-color:              $white;
+$table-heading-text-size:               $font-size-small;
+$table-heading-bg-color:                $blue-grey;
+
+
+/* Collection views */
+
 //$collection-background-color:           $gray-superlight;
 //$collection-cell-border-width:          0px;
 //$collection-cell-border-color:          $gray;
