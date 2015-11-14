@@ -41,9 +41,9 @@ class RPxFlightTrackerViewController: UIViewController {
         self.saveLogRecord.rex_pressed.value = CocoaAction(self.viewModel.storeAction, input: Void())
     }
 
-    override func didReceiveMemoryWarning() {
-        super.didReceiveMemoryWarning()
-        // Dispose of any resources that can be recreated.
+    override func preferredStatusBarStyle() -> UIStatusBarStyle {
+        return .LightContent;
     }
+
 }
 
