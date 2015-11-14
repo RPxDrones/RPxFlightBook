@@ -36,7 +36,10 @@ class RPxFlightLogViewModel {
 
         var action = EditAction(enabledIf: enabled) {
             _ in
-            return SignalProducer.empty.on(event: { print($0) }).delay(2.0, onScheduler: ReactiveCocoa.QueueScheduler.mainQueueScheduler).on(event: { print($0) })
+            return SignalProducer.empty
+            .on(event: { print($0) })
+            .delay(2.0, onScheduler: ReactiveCocoa.QueueScheduler.mainQueueScheduler)
+            .on(event: { print($0) })
         }
 
         return action
