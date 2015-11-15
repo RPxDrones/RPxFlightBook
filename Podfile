@@ -7,8 +7,7 @@ target 'RPxTracker' do
   pod 'Masonry'
   pod 'CocoaLumberjack/Swift'
   pod 'BlocksKit', :git => "https://github.com/anton-matosov/BlocksKit.git", :branch => 'next'
-# pod 'BlocksKit', :path => "/Users/amatosov.ctr/Develop/BlocksKit"
-  pod 'MagicalRecord/CocoaLumberjack', :git => "https://github.com/magicalpanda/MagicalRecord.git"
+
   pod 'ReactiveCocoa', "~> 4.0.0-alpha-3"
   pod 'Rex', "~> 0.9-alpha-3" # RAC 4 alpha 1
   pod 'TLIndexPathTools'
@@ -20,7 +19,8 @@ target 'RPxTracker' do
   pod 'Typhoon'
   # pod 'PixateFreestyle', :path => "/Users/amatosov.ctr/Develop/pixate-freestyle-ios"
   pod 'PixateFreestyle', :git => "https://github.com/anton-matosov/pixate-freestyle-ios.git", :branch => 'master'
-  
+  pod 'MagicalRecord', :git => "https://github.com/anton-matosov/MagicalRecord.git", :branch => 'shorthand-private-swift'
+
   pod 'SDWebImage'
   # https://github.com/tranngoclinh88/CKNetworkImageComponent-SDWebImage
 

@@ -43,6 +43,8 @@ PODS:
     - PDKTZipArchive
   - LookbackSafe (1.1.2):
     - PDKTZipArchive
+  - MagicalRecord (2.3.0):
+    - MagicalRecord/CocoaLumberjack (= 2.3.0)
   - MagicalRecord/CocoaLumberjack (2.3.0):
     - CocoaLumberjack (~> 2.0)
     - MagicalRecord/Core
@@ -93,7 +95,8 @@ DEPENDENCIES:
   - LinqToObjectiveC
   - Lookback
   - LookbackSafe
-  - MagicalRecord/CocoaLumberjack (from `https://github.com/magicalpanda/MagicalRecord.git`)
+  - MagicalRecord (from `https://github.com/anton-matosov/MagicalRecord.git`, branch
+    `shorthand-private-swift`)
   - Masonry
   - OCMock
   - PixateFreestyle (from `https://github.com/anton-matosov/pixate-freestyle-ios.git`,
@@ -112,7 +115,8 @@ EXTERNAL SOURCES:
     :branch: next
     :git: https://github.com/anton-matosov/BlocksKit.git
   MagicalRecord:
-    :git: https://github.com/magicalpanda/MagicalRecord.git
+    :branch: shorthand-private-swift
+    :git: https://github.com/anton-matosov/MagicalRecord.git
   PixateFreestyle:
     :branch: master
     :git: https://github.com/anton-matosov/pixate-freestyle-ios.git
@@ -122,8 +126,8 @@ CHECKOUT OPTIONS:
     :commit: 024bfdafd7d379a3cb432b2a738adca9f23f19ff
     :git: https://github.com/anton-matosov/BlocksKit.git
   MagicalRecord:
-    :commit: 946d862cdf3665da52ce14a98c0bfba425bc09fb
-    :git: https://github.com/magicalpanda/MagicalRecord.git
+    :commit: 50948858dbe23b1f2a031651bafab4c60cda6da3
+    :git: https://github.com/anton-matosov/MagicalRecord.git
   PixateFreestyle:
     :commit: e7b1b29cc21993239a06fd0de8c9bef0d009f0d2
     :git: https://github.com/anton-matosov/pixate-freestyle-ios.git
@@ -140,7 +144,7 @@ SPEC CHECKSUMS:
   LinqToObjectiveC: 768f98c62d5b57cb6bdb7ab869e33d0a7a2da29c
   Lookback: f0d902c52e719c8cbb1ffea2c8095a4c5360b42d
   LookbackSafe: 601491317d61d006b27592fd9c91b3c81b578813
-  MagicalRecord: 8c7ac51bdd4fc1eb645b1dfd1cea8f929ac6768d
+  MagicalRecord: a29f08ef7700c697e718a2cfbf0e1cdff72322bf
   Masonry: ff105a956abcd19a618b2028b121cb638d7a8e2f
   OCMock: 4c2925291f80407c3738dd1db14d21d0cc278864
   PDKTZipArchive: 81c4824eb5587131e422fc58b92c043c4aa96466
