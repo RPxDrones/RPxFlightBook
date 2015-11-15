@@ -37,7 +37,11 @@ PODS:
   - Masonry (0.6.3)
   - OCMock (3.1.5)
   - PDKTZipArchive (0.3.5)
-  - PixateFreestyle (2.1.4)
+  - PixateFreestyle (2.1.4):
+    - PixateFreestyle/All (= 2.1.4)
+  - PixateFreestyle/All (2.1.4):
+    - PixateFreestyle/MAFuture
+  - PixateFreestyle/MAFuture (2.1.4)
   - pop (1.0.8)
   - RDHCollectionViewGridLayout (1.2.2)
   - ReactiveCocoa (4.0.0-alpha-3):
@@ -77,7 +81,8 @@ DEPENDENCIES:
   - MagicalRecord
   - Masonry
   - OCMock
-  - PixateFreestyle
+  - PixateFreestyle (from `https://github.com/anton-matosov/pixate-freestyle-ios.git`,
+    branch `master`)
   - pop
   - RDHCollectionViewGridLayout
   - ReactiveCocoa (~> 4.0.0-alpha-3)
@@ -91,11 +96,17 @@ EXTERNAL SOURCES:
   BlocksKit:
     :branch: next
     :git: https://github.com/anton-matosov/BlocksKit.git
+  PixateFreestyle:
+    :branch: master
+    :git: https://github.com/anton-matosov/pixate-freestyle-ios.git
 
 CHECKOUT OPTIONS:
   BlocksKit:
     :commit: 024bfdafd7d379a3cb432b2a738adca9f23f19ff
     :git: https://github.com/anton-matosov/BlocksKit.git
+  PixateFreestyle:
+    :commit: 62c74b2318fb61456370760a538407eb742cfd12
+    :git: https://github.com/anton-matosov/pixate-freestyle-ios.git
 
 SPEC CHECKSUMS:
   AsyncDisplayKit: 5c8f38225f7478e39c48196cec0dd0d2ac3455ed
@@ -112,7 +123,7 @@ SPEC CHECKSUMS:
   Masonry: ff105a956abcd19a618b2028b121cb638d7a8e2f
   OCMock: 4c2925291f80407c3738dd1db14d21d0cc278864
   PDKTZipArchive: 81c4824eb5587131e422fc58b92c043c4aa96466
-  PixateFreestyle: 46d97070c7d647519dc367c70cbe84c189e07ca9
+  PixateFreestyle: 99b54e1068df9337ebc0055dc6d8d44c55e288e6
   pop: bb773ae2c791ca2629de13b347e7a8b450fa6a57
   RDHCollectionViewGridLayout: 9a0a574d47335101a417acee7ab9cb030373641b
   ReactiveCocoa: f03dcfd385b0e4ee5b7a323f5e0b146a498e12d3

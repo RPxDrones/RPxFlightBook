@@ -5,6 +5,7 @@
 
 import Foundation
 import UIKit
+import PixateFreestyle
 
 // Override point for customization after application launch.
 PixateFreestyle.initializePixateFreestyle()
