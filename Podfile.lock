@@ -21,6 +21,16 @@ PODS:
   - BlocksKit/UIKit (2.2.5):
     - BlocksKit/Core
     - BlocksKit/DynamicDelegate
+  - CocoaLumberjack (2.2.0):
+    - CocoaLumberjack/Default (= 2.2.0)
+    - CocoaLumberjack/Extensions (= 2.2.0)
+  - CocoaLumberjack/Core (2.2.0)
+  - CocoaLumberjack/Default (2.2.0):
+    - CocoaLumberjack/Core
+  - CocoaLumberjack/Extensions (2.2.0):
+    - CocoaLumberjack/Default
+  - CocoaLumberjack/Swift (2.2.0):
+    - CocoaLumberjack/Extensions
   - COSTouchVisualizer (1.0.6)
   - Expecta (1.0.3)
   - FBDigitalFont (0.0.4)
@@ -33,15 +43,19 @@ PODS:
     - PDKTZipArchive
   - LookbackSafe (1.1.2):
     - PDKTZipArchive
-  - MagicalRecord (2.3.0)
+  - MagicalRecord/CocoaLumberjack (2.3.0):
+    - CocoaLumberjack (~> 2.0)
+    - MagicalRecord/Core
+  - MagicalRecord/Core (2.3.0)
   - Masonry (0.6.3)
   - OCMock (3.1.5)
   - PDKTZipArchive (0.3.5)
-  - PixateFreestyle (2.1.4):
-    - PixateFreestyle/All (= 2.1.4)
-  - PixateFreestyle/All (2.1.4):
+  - PixateFreestyle (2.1.5):
+    - PixateFreestyle/All (= 2.1.5)
+  - PixateFreestyle/All (2.1.5):
+    - CocoaLumberjack (~> 2.2.0)
     - PixateFreestyle/MAFuture
-  - PixateFreestyle/MAFuture (2.1.4)
+  - PixateFreestyle/MAFuture (2.1.5)
   - pop (1.0.8)
   - RDHCollectionViewGridLayout (1.2.2)
   - ReactiveCocoa (4.0.0-alpha-3):
@@ -70,6 +84,7 @@ PODS:
 DEPENDENCIES:
   - AsyncDisplayKit
   - BlocksKit (from `https://github.com/anton-matosov/BlocksKit.git`, branch `next`)
+  - CocoaLumberjack/Swift
   - COSTouchVisualizer
   - Expecta
   - FBDigitalFont (~> 0.0.4)
@@ -78,7 +93,7 @@ DEPENDENCIES:
   - LinqToObjectiveC
   - Lookback
   - LookbackSafe
-  - MagicalRecord
+  - MagicalRecord/CocoaLumberjack (from `https://github.com/magicalpanda/MagicalRecord.git`)
   - Masonry
   - OCMock
   - PixateFreestyle (from `https://github.com/anton-matosov/pixate-freestyle-ios.git`,
@@ -96,22 +111,27 @@ EXTERNAL SOURCES:
   BlocksKit:
     :branch: next
     :git: https://github.com/anton-matosov/BlocksKit.git
+  MagicalRecord:
+    :git: https://github.com/magicalpanda/MagicalRecord.git
   PixateFreestyle:
     :branch: master
     :git: https://github.com/anton-matosov/pixate-freestyle-ios.git
-    :submodules: true
 
 CHECKOUT OPTIONS:
   BlocksKit:
     :commit: 024bfdafd7d379a3cb432b2a738adca9f23f19ff
     :git: https://github.com/anton-matosov/BlocksKit.git
+  MagicalRecord:
+    :commit: 946d862cdf3665da52ce14a98c0bfba425bc09fb
+    :git: https://github.com/magicalpanda/MagicalRecord.git
   PixateFreestyle:
-    :commit: c844761d3e7cb0b1af2e6b7fbfe1a04938c89ce4
+    :commit: e7b1b29cc21993239a06fd0de8c9bef0d009f0d2
     :git: https://github.com/anton-matosov/pixate-freestyle-ios.git
 
 SPEC CHECKSUMS:
   AsyncDisplayKit: 5c8f38225f7478e39c48196cec0dd0d2ac3455ed
   BlocksKit: 12a7974b6b58ecb620b4306f6e9a1842a6245265
+  CocoaLumberjack: 17fe8581f84914d5d7e6360f7c70022b173c3ae0
   COSTouchVisualizer: a398089327a6c02897823614d7447ccc97198997
   Expecta: 9d1bff6c8b0eeee73a166a2ee898892478927a15
   FBDigitalFont: 20a6c7d54b1302aa77facca9cd6be2bc4e3342d4
@@ -120,11 +140,11 @@ SPEC CHECKSUMS:
   LinqToObjectiveC: 768f98c62d5b57cb6bdb7ab869e33d0a7a2da29c
   Lookback: f0d902c52e719c8cbb1ffea2c8095a4c5360b42d
   LookbackSafe: 601491317d61d006b27592fd9c91b3c81b578813
-  MagicalRecord: 89eb7d7ead39fb37f01c3d010665ee94d17f8dba
+  MagicalRecord: 8c7ac51bdd4fc1eb645b1dfd1cea8f929ac6768d
   Masonry: ff105a956abcd19a618b2028b121cb638d7a8e2f
   OCMock: 4c2925291f80407c3738dd1db14d21d0cc278864
   PDKTZipArchive: 81c4824eb5587131e422fc58b92c043c4aa96466
-  PixateFreestyle: 44e0cc3daf1a5c5df233dbe506c5aacaebdc385a
+  PixateFreestyle: 0a5024cee44e4eeea18814add18ba4b618891865
   pop: bb773ae2c791ca2629de13b347e7a8b450fa6a57
   RDHCollectionViewGridLayout: 9a0a574d47335101a417acee7ab9cb030373641b
   ReactiveCocoa: f03dcfd385b0e4ee5b7a323f5e0b146a498e12d3
