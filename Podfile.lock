@@ -99,13 +99,14 @@ EXTERNAL SOURCES:
   PixateFreestyle:
     :branch: master
     :git: https://github.com/anton-matosov/pixate-freestyle-ios.git
+    :submodules: true
 
 CHECKOUT OPTIONS:
   BlocksKit:
     :commit: 024bfdafd7d379a3cb432b2a738adca9f23f19ff
     :git: https://github.com/anton-matosov/BlocksKit.git
   PixateFreestyle:
-    :commit: 62c74b2318fb61456370760a538407eb742cfd12
+    :commit: c844761d3e7cb0b1af2e6b7fbfe1a04938c89ce4
     :git: https://github.com/anton-matosov/pixate-freestyle-ios.git
 
 SPEC CHECKSUMS:
@@ -123,7 +124,7 @@ SPEC CHECKSUMS:
   Masonry: ff105a956abcd19a618b2028b121cb638d7a8e2f
   OCMock: 4c2925291f80407c3738dd1db14d21d0cc278864
   PDKTZipArchive: 81c4824eb5587131e422fc58b92c043c4aa96466
-  PixateFreestyle: 99b54e1068df9337ebc0055dc6d8d44c55e288e6
+  PixateFreestyle: 44e0cc3daf1a5c5df233dbe506c5aacaebdc385a
   pop: bb773ae2c791ca2629de13b347e7a8b450fa6a57
   RDHCollectionViewGridLayout: 9a0a574d47335101a417acee7ab9cb030373641b
   ReactiveCocoa: f03dcfd385b0e4ee5b7a323f5e0b146a498e12d3

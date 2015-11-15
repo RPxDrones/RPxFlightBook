@@ -17,8 +17,8 @@ target 'RPxTracker' do
   pod 'HTPressableButton'
   pod 'LinqToObjectiveC'
   pod 'Typhoon'
-  # pod 'PixateFreestyle', :path => "/Users/amatosov.ctr/Develop/pixate-freestyle-ios"
-  pod 'PixateFreestyle', :git => "https://github.com/anton-matosov/pixate-freestyle-ios.git", :branch => 'master'
+  # pod 'PixateFreestyle', :path => "/Users/amatosov.ctr/Develop/pixate-freestyle-ios-clean"
+  pod 'PixateFreestyle', :git => "https://github.com/anton-matosov/pixate-freestyle-ios.git", :branch => 'master', :submodules => true
 
   pod 'SDWebImage'
   # https://github.com/tranngoclinh88/CKNetworkImageComponent-SDWebImage
