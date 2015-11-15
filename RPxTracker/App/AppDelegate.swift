@@ -18,10 +18,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         Lookback.setupWithAppToken("G9bxjqRtxzebdAMtB")
         Lookback.sharedLookback().shakeToRecord = true
         Lookback.sharedLookback().feedbackBubbleVisible = false
-
-        // UITableView doesn't reset its own background color, so keep it clear
-        UITableView.appearance().backgroundColor = UIColor.clearColor()
-
+        
 //        UISegmentedControl.appearance().setTitleTextAttributes([NSForegroundColorAttributeName: UIColor.whiteColor()], forState:.Selected);
 
         return true

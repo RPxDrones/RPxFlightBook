@@ -63,14 +63,15 @@ $tabbar-text-size:                      $font-size-extrasmall;
 
 /* Table views */
 
-$table-cell-bg:                         $blue-main;
-$table-cell-odd-bg:                     $blue-main;
+$table-bg:                              $app-bg;
+$table-cell-bg:                         $app-bg;
+$table-cell-odd-bg:                     $app-bg;
 $table-text-color:                      $white;
 $table-text-font:                       $font-family-base;
 $table-text-size:                       $font-size-base;
 $table-heading-text-color:              $white;
 $table-heading-text-size:               $font-size-small;
-$table-heading-bg-color:                $blue-grey;
+$table-heading-bg-color:                $app-bg;
 
 
 /* Collection views */

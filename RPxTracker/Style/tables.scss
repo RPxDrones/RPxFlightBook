@@ -4,15 +4,19 @@
  */
 
 
+table-view {
+    background-color: $table-bg;
+}
+
+table-view-cell {
+    background-color: $table-cell-bg;
+}
+
 .table-cell text-label {
     color: $table-text-color;
     font-family: $table-text-font;
     font-size: $table-text-size;
     font-weight: light;
-}
-
-.table-cell {
-    background-color: $table-cell-bg;
 }
 
 .table-cell:nth-child(odd) {
