@@ -52,12 +52,12 @@ PODS:
   - Masonry (0.6.3)
   - OCMock (3.2)
   - PDKTZipArchive (0.3.5)
-  - PixateFreestyle (2.1.5):
-    - PixateFreestyle/All (= 2.1.5)
-  - PixateFreestyle/All (2.1.5):
+  - PixateFreestyle (2.1.6):
+    - PixateFreestyle/All (= 2.1.6)
+  - PixateFreestyle/All (2.1.6):
     - CocoaLumberjack (~> 2.2.0)
     - PixateFreestyle/MAFuture
-  - PixateFreestyle/MAFuture (2.1.5)
+  - PixateFreestyle/MAFuture (2.1.6)
   - pop (1.0.8)
   - RDHCollectionViewGridLayout (1.2.2)
   - ReactiveCocoa (4.0.0-alpha-3):
@@ -129,7 +129,7 @@ CHECKOUT OPTIONS:
     :commit: 50948858dbe23b1f2a031651bafab4c60cda6da3
     :git: https://github.com/anton-matosov/MagicalRecord.git
   PixateFreestyle:
-    :commit: e7b1b29cc21993239a06fd0de8c9bef0d009f0d2
+    :commit: 603e86008361083ae167b8e6192d004fedb4aa0b
     :git: https://github.com/anton-matosov/pixate-freestyle-ios.git
 
 SPEC CHECKSUMS:
@@ -148,7 +148,7 @@ SPEC CHECKSUMS:
   Masonry: ff105a956abcd19a618b2028b121cb638d7a8e2f
   OCMock: 28def049ef47f996b515a8eeea958be7ccab2dbb
   PDKTZipArchive: 81c4824eb5587131e422fc58b92c043c4aa96466
-  PixateFreestyle: 0a5024cee44e4eeea18814add18ba4b618891865
+  PixateFreestyle: 54978187e5efff56946d6e6f4b0c716263f5706d
   pop: bb773ae2c791ca2629de13b347e7a8b450fa6a57
   RDHCollectionViewGridLayout: 9a0a574d47335101a417acee7ab9cb030373641b
   ReactiveCocoa: f03dcfd385b0e4ee5b7a323f5e0b146a498e12d3
