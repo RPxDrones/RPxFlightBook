@@ -7,7 +7,7 @@
 /* Containers */
 
 .container {
-    border: 1px solid $gray-light;
+    background-color: $app-bg;
 }
 
 .horizontal-line {
@@ -15,7 +15,9 @@
     height: 1;
 }
 
-
+.label {
+    color: $text-main-color;
+}
 
 /* Navigation Bar */
 

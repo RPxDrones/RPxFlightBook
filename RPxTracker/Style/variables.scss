@@ -24,6 +24,8 @@ $red:               #D70000;
 /* Theme */
 
 $app-bg:                                $blue-main;
+$app-tint:                              $blue-tint;
+$text-main-color:                       $white;
 $icon-bg:                               transparent; /* Note: optimize by setting to your preferred color - either here, or in more specific contexts where you use icons */
 
 
@@ -32,6 +34,7 @@ $icon-bg:                               transparent; /* Note: optimize by settin
 $font-family-base:                      'SF-UI-Text';
 $font-size-base:                        16pt;
 $font-size-superlarge:                  22pt;
+$font-size-extralarge:                  24pt;
 $font-size-large:                       18pt;
 $font-size-small:                       14pt;
 $font-size-supersmall:                  12pt;
@@ -76,62 +79,62 @@ $table-heading-bg-color:                $app-bg;
 
 /* Collection views */
 
-//$collection-background-color:           $gray-superlight;
-//$collection-cell-border-width:          0px;
-//$collection-cell-border-color:          $gray;
-//$collection-cell-border-radius:         5pt;
-//$collection-cell-box-shadow-color:      $gray-light;
-//$collection-cell-background-color:      $white;
-//
-//
-///* Forms */
-//
-//$input-bg:                              transparent;
-//$input-border-color:                    $gray-dark;
-//$input-border-color-active:             $gray-dark;
-//$input-text-color:                      $gray;
-//$input-text-color-active:               $gray-dark;
-//$input-text-font:                       $font-family-base;
-//$input-text-size:                       $font-size-base;
-//$input-text-size-large:                 $font-size-large;
-//$input-text-size-small:                 $font-size-small;
-//
-//$input-state-success-border:            $green;
-//$input-state-warning-border:            $yellow;
-//$input-state-error-border:              $red;
-//
-//$text-view-bg-color:                    $gray-superlight;
-//$text-view-border-color:                $gray-superlight;
-//
-//$slider-bg:                             $blue;
-//$slider-border:                         $gray-dark;
-//$slider-track-min-bg:                   $blue;
-//$slider-track-max-bg:                   $gray-light;
-//
-//$switch-thumb-bg:                       $blue;
-//$switch-thumb-border-color:             $white;
-//$switch-on-bg:                          $gray-dark;
-//$switch-off-bg:                         $gray-dark;
-//
-//$segmented-control-bg:                  $blue;
-//$segmented-control-border-radius:       5pt;
-//$segmented-control-text-font:           $font-family-base;
-//$segmented-control-text-size:           $font-size-base;
-//$segmented-control-text-color:          $blue;
-//$segmented-control-text-color-selected: $white;
-//
-//
-///* Buttons */
-//
-//$button-bg-color:                       $blue;
-//$button-bg-color-highlighted:           darken($blue, 20%);
-//$button-text-color:                     $white;
-//$button-text-color-highlighted:         darken($button-text-color, 50%);
-//$button-text-font:                      $font-family-base;
-//$button-border-radius:                  3pt;
-//$button-text-size:                      $font-size-base;
-//$button-text-size-large:                $font-size-superlarge;
-//$button-text-size-small:                $font-size-small;
+$collection-background-color:           $gray-superlight;
+$collection-cell-border-width:          0px;
+$collection-cell-border-color:          $gray;
+$collection-cell-border-radius:         5pt;
+$collection-cell-box-shadow-color:      $gray-light;
+$collection-cell-background-color:      $white;
+
+
+/* Forms */
+
+$input-bg:                              transparent;
+$input-border-color:                    $gray-dark;
+$input-border-color-active:             $gray-dark;
+$input-text-color:                      $gray;
+$input-text-color-active:               $gray-dark;
+$input-text-font:                       $font-family-base;
+$input-text-size:                       $font-size-base;
+$input-text-size-large:                 $font-size-large;
+$input-text-size-small:                 $font-size-small;
+
+$input-state-success-border:            $green;
+$input-state-warning-border:            $yellow;
+$input-state-error-border:              $red;
+
+$text-view-bg-color:                    $gray-superlight;
+$text-view-border-color:                $gray-superlight;
+
+$slider-bg:                             $blue-tint;
+$slider-border:                         $gray-dark;
+$slider-track-min-bg:                   $blue-tint;
+$slider-track-max-bg:                   $gray-light;
+
+$switch-thumb-bg:                       $blue-tint;
+$switch-thumb-border-color:             $white;
+$switch-on-bg:                          $gray-dark;
+$switch-off-bg:                         $gray-dark;
+
+$segmented-control-bg:                  $blue-tint;
+$segmented-control-border-radius:       3pt;
+$segmented-control-text-font:           $font-family-base;
+$segmented-control-text-size:           $font-size-small;
+$segmented-control-text-color:          $blue-tint;
+$segmented-control-text-color-selected: $white;
+
+
+/* Buttons */
+
+$button-bg-color:                       $blue-main;
+$button-bg-color-highlighted:           darken($blue-main, 20%);
+$button-text-color:                     $white;
+$button-text-color-highlighted:         darken($button-text-color, 50%);
+$button-text-font:                      $font-family-base;
+$button-border-radius:                  2pt;
+$button-text-size:                      $font-size-base;
+$button-text-size-large:                $font-size-extralarge;
+$button-text-size-small:                $font-size-small;
 
 
 

@@ -9,8 +9,8 @@
     background-color: $button-bg-color;
     font-family: $button-text-font;
     font-size: $button-text-size;
-    text-transform: uppercase;
-    title-edge-top-inset: 1pt;
+ //   text-transform: uppercase;
+//    title-edge-top-inset: 1pt;
 }
 
 .button:highlighted {
@@ -20,10 +20,15 @@
 
 .button.large {
     font-size: $button-text-size-large;
-    title-edge-top-inset: 2pt;
+    //title-edge-top-inset: 2pt;
 }
 
 .button.small {
     font-size: $button-text-size-small;
-    title-edge-top-inset: 2pt;
+    //title-edge-top-inset: 2pt;
 }
+
+//.button.picker {
+//    title-alignment: bottom;
+//    title-edge-bottom-inset: 10pt;
+//}
