@@ -58,3 +58,5 @@ atlassian-ide-plugin.xml
 
 RPxTracker/Assets.xcassets/AppIcon.appiconset
 .idea/runConfigurations
+report.xml
+fastlane/test_output
