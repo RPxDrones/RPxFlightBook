@@ -6,5 +6,5 @@
 ###################### Automatically generated ######################
 # Feel free to remove the following line if you use fastlane (which you should)
 
-app_identifier "org.rpxcopter.RPxTracker" # The bundle identifier of your app
-username "admin@deviost.com" # your Apple ID user
+app_identifier "org.rpxcopter.RPxFlightBook" # The bundle identifier of your app
+username "anton.matosov@gmail.com" # your Apple ID user

@@ -31,7 +31,7 @@ platform :ios do
 
   desc "Runs all the tests"
   lane :test do
-    scan(scheme: "RPxTracker", destination: 'platform=iOS Simulator,name=iPad 2,OS=9.1')
+    scan(scheme: "RPxFlightBook", destination: 'platform=iOS Simulator,name=iPad 2,OS=9.1')
     # snapshot
   end
 
@@ -39,7 +39,7 @@ platform :ios do
   desc "This will also make sure the profile is up to date"
   lane :beta do
     sigh
-    gym(scheme: "RPxTracker") # Build your app - more options available
+    gym(scheme: "RPxFlightBook") # Build your app - more options available
     pilot
 
     # sh "your_script.sh"
@@ -50,7 +50,7 @@ platform :ios do
   lane :deploy do
     snapshot
     sigh
-    gym(scheme: "RPxTracker") # Build your app - more options available
+    gym(scheme: "RPxFlightBook") # Build your app - more options available
     deliver(force: true)
     # frameit
   end
