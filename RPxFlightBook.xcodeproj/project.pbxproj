@@ -14,7 +14,6 @@
 		7C5013FB1BEC64BC007FE5B7 /* Rex.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C5013FA1BEC64BC007FE5B7 /* Rex.framework */; settings = {ATTRIBUTES = (Required, ); }; };
 		7C5014361BEC941A007FE5B7 /* BlocksKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C5014351BEC941A007FE5B7 /* BlocksKit.framework */; };
 		7C50144D1BEDF883007FE5B7 /* Masonry.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C50144C1BEDF883007FE5B7 /* Masonry.framework */; };
-		7C5014671BEE9EE2007FE5B7 /* RPxTrackerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C5014661BEE9EE2007FE5B7 /* RPxTrackerUITests.swift */; };
 		7C5DB9811BC0AB8800FF394F /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942F2900DE5CDBB4787271 /* main.swift */; };
 		7C98F7151BB9347A0010F40F /* UIToolKit.h in Headers */ = {isa = PBXBuildFile; fileRef = 7C98F7141BB9347A0010F40F /* UIToolKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		7C98F71C1BB9347A0010F40F /* UIToolKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C98F7121BB9347A0010F40F /* UIToolKit.framework */; };
@@ -139,17 +138,13 @@
 		7C35ABD31BB681CF007F136A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		7C35ABDD1BB681CF007F136A /* RPxFlightBook.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RPxFlightBook.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C35ABE11BB681CF007F136A /* RPxTrackerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RPxTrackerTests.swift; sourceTree = "<group>"; };
-		7C35ABE31BB681CF007F136A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7C35ABE31BB681CF007F136A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.info; path = Info.plist; sourceTree = "<group>"; };
 		7C35ABEC1BB681CF007F136A /* RPxTrackerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RPxTrackerUITests.swift; sourceTree = "<group>"; };
-		7C35ABEE1BB681CF007F136A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7C35ABEE1BB681CF007F136A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.info; path = Info.plist; sourceTree = "<group>"; };
 		7C5013FA1BEC64BC007FE5B7 /* Rex.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Rex.framework; path = "Pods/../build/Debug-iphoneos/Rex.framework"; sourceTree = "<group>"; };
 		7C5014351BEC941A007FE5B7 /* BlocksKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BlocksKit.framework; path = "Pods/../build/Debug-iphoneos/BlocksKit.framework"; sourceTree = "<group>"; };
 		7C50144C1BEDF883007FE5B7 /* Masonry.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Masonry.framework; path = "Pods/../build/Debug-iphoneos/Masonry.framework"; sourceTree = "<group>"; };
-		7C5014581BEE9B67007FE5B7 /* RPxTrackerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RPxTrackerUITests.swift; sourceTree = "<group>"; };
-		7C50145A1BEE9B67007FE5B7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		7C5014641BEE9EE1007FE5B7 /* RPxFlightBook.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RPxFlightBook.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		7C5014661BEE9EE2007FE5B7 /* RPxTrackerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RPxTrackerUITests.swift; sourceTree = "<group>"; };
-		7C5014681BEE9EE2007FE5B7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		7C557B8F1BB8BF5100532428 /* Pods-RPxTracker.debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Pods-RPxTracker.debug.xcconfig"; path = "Pods/Target Support Files/Pods-RPxTracker/Pods-RPxTracker.debug.xcconfig"; sourceTree = "<group>"; };
 		7C557B901BB8BF5100532428 /* Pods-RPxTracker.release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Pods-RPxTracker.release.xcconfig"; path = "Pods/Target Support Files/Pods-RPxTracker/Pods-RPxTracker.release.xcconfig"; sourceTree = "<group>"; };
 		7C557B911BB8BF5100532428 /* Pods-RPxTrackerTests.debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Pods-RPxTrackerTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-RPxTrackerTests/Pods-RPxTrackerTests.debug.xcconfig"; sourceTree = "<group>"; };
@@ -158,15 +153,15 @@
 		7C557B941BB8BF5100532428 /* Pods-RPxTrackerUITests.release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Pods-RPxTrackerUITests.release.xcconfig"; path = "Pods/Target Support Files/Pods-RPxTrackerUITests/Pods-RPxTrackerUITests.release.xcconfig"; sourceTree = "<group>"; };
 		7C557B951BB8BF8600532428 /* Pods.debug.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Pods.debug.xcconfig; path = "Pods/Target Support Files/Pods/Pods.debug.xcconfig"; sourceTree = "<group>"; };
 		7C557B961BB8BF8600532428 /* Pods.release.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Pods.release.xcconfig; path = "Pods/Target Support Files/Pods/Pods.release.xcconfig"; sourceTree = "<group>"; };
-		7C5DB96F1BC0A8E800FF394F /* base.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = base.scss; sourceTree = "<group>"; };
-		7C5DB9701BC0A8E800FF394F /* buttons.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = buttons.scss; sourceTree = "<group>"; };
-		7C5DB9711BC0A8E800FF394F /* collections.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = collections.scss; sourceTree = "<group>"; };
-		7C5DB9721BC0A8E800FF394F /* default.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = default.scss; sourceTree = "<group>"; };
-		7C5DB9731BC0A8E800FF394F /* forms.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = forms.scss; sourceTree = "<group>"; };
-		7C5DB9741BC0A8E800FF394F /* icons.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = icons.scss; sourceTree = "<group>"; };
-		7C5DB9751BC0A8E800FF394F /* tables.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = tables.scss; sourceTree = "<group>"; };
-		7C5DB9761BC0A8E800FF394F /* type.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = type.scss; sourceTree = "<group>"; };
-		7C5DB9771BC0A8E800FF394F /* variables.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = variables.scss; sourceTree = "<group>"; };
+		7C5DB96F1BC0A8E800FF394F /* base.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = base.scss; sourceTree = "<group>"; };
+		7C5DB9701BC0A8E800FF394F /* buttons.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = buttons.scss; sourceTree = "<group>"; };
+		7C5DB9711BC0A8E800FF394F /* collections.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = collections.scss; sourceTree = "<group>"; };
+		7C5DB9721BC0A8E800FF394F /* default.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = default.scss; sourceTree = "<group>"; };
+		7C5DB9731BC0A8E800FF394F /* forms.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = forms.scss; sourceTree = "<group>"; };
+		7C5DB9741BC0A8E800FF394F /* icons.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = icons.scss; sourceTree = "<group>"; };
+		7C5DB9751BC0A8E800FF394F /* tables.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = tables.scss; sourceTree = "<group>"; };
+		7C5DB9761BC0A8E800FF394F /* type.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = type.scss; sourceTree = "<group>"; };
+		7C5DB9771BC0A8E800FF394F /* variables.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = variables.scss; sourceTree = "<group>"; };
 		7C98F7121BB9347A0010F40F /* UIToolKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = UIToolKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C98F7141BB9347A0010F40F /* UIToolKit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIToolKit.h; sourceTree = "<group>"; };
 		7C98F7161BB9347A0010F40F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -198,13 +193,13 @@
 		A094287BE28397148E58BB1F /* _RPxBattery.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = _RPxBattery.swift; sourceTree = "<group>"; };
 		A09428C8391CBFDE9BC519C9 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A09429D6D780594A2993CC3E /* RPxStopwatchViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxStopwatchViewModel.swift; sourceTree = "<group>"; };
-		A09429E21A5DD0E45CC09E08 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = RPxTracker/Base.lproj/LaunchScreen.storyboard; sourceTree = SOURCE_ROOT; };
+		A09429E21A5DD0E45CC09E08 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = RPxFlightBook/Base.lproj/LaunchScreen.storyboard; sourceTree = SOURCE_ROOT; };
 		A0942A012FA41BE8CC6D8D7E /* RPXFlightLogViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPXFlightLogViewModel.swift; sourceTree = "<group>"; };
 		A0942B30E5E278F67B58C710 /* RPxRCModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxRCModel.swift; sourceTree = "<group>"; };
 		A0942BC1F415EA578B0244CE /* RPxBatteryViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxBatteryViewModel.swift; sourceTree = "<group>"; };
 		A0942C47467A3E847B72BB05 /* RPxFlightTrackerViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxFlightTrackerViewController.swift; sourceTree = "<group>"; };
 		A0942CB2167CC1FCB329E307 /* RPxTracker-Bridging-Header.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "RPxTracker-Bridging-Header.h"; sourceTree = "<group>"; };
-		A0942D8D9EAB057541F82921 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = RPxTracker/Base.lproj/Main.storyboard; sourceTree = SOURCE_ROOT; };
+		A0942D8D9EAB057541F82921 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = RPxFlightBook/Base.lproj/Main.storyboard; sourceTree = SOURCE_ROOT; };
 		A0942D99D7989DF6D8E37C98 /* RPxFlightLogRecord.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxFlightLogRecord.swift; sourceTree = "<group>"; };
 		A0942E4B5406C53A3E5471C2 /* RPxStopwatch.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxStopwatch.swift; sourceTree = "<group>"; };
 		A0942F2900DE5CDBB4787271 /* main.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
@@ -295,13 +290,11 @@
 		7C35ABBE1BB681CF007F136A = {
 			isa = PBXGroup;
 			children = (
-				7C35ABC91BB681CF007F136A /* RPxTracker */,
-				7C35ABE01BB681CF007F136A /* RPxTrackerTests */,
-				7C35ABEB1BB681CF007F136A /* RPxTrackerUITests */,
+				7C35ABC91BB681CF007F136A /* RPxFlightBook */,
+				7C35ABE01BB681CF007F136A /* RPxFlightBookTests */,
+				7C35ABEB1BB681CF007F136A /* RPxFlightBookUITests */,
 				7C98F7131BB9347A0010F40F /* UIToolKit */,
 				7C98F7211BB9347A0010F40F /* UIToolKitTests */,
-				7C5014571BEE9B67007FE5B7 /* RPxTrackerUITests */,
-				7C5014651BEE9EE2007FE5B7 /* RPxTrackerUITests */,
 				7CB9046E1C13997600C259E1 /* UtilsKit */,
 				7CB9047C1C13997600C259E1 /* UtilsKitTests */,
 				7C35ABC81BB681CF007F136A /* Products */,
@@ -324,7 +317,7 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		7C35ABC91BB681CF007F136A /* RPxTracker */ = {
+		7C35ABC91BB681CF007F136A /* RPxFlightBook */ = {
 			isa = PBXGroup;
 			children = (
 				A0942E5100D5ED7579575854 /* App */,
@@ -334,43 +327,25 @@
 				A094231D8D2FF96AF873C276 /* View */,
 				A09428EB73FC3AE253FB1A81 /* ViewModel */,
 			);
-			path = RPxTracker;
+			path = RPxFlightBook;
 			sourceTree = "<group>";
 		};
-		7C35ABE01BB681CF007F136A /* RPxTrackerTests */ = {
+		7C35ABE01BB681CF007F136A /* RPxFlightBookTests */ = {
 			isa = PBXGroup;
 			children = (
 				7C35ABE11BB681CF007F136A /* RPxTrackerTests.swift */,
 				7C35ABE31BB681CF007F136A /* Info.plist */,
 			);
-			path = RPxTrackerTests;
+			path = RPxFlightBookTests;
 			sourceTree = "<group>";
 		};
-		7C35ABEB1BB681CF007F136A /* RPxTrackerUITests */ = {
+		7C35ABEB1BB681CF007F136A /* RPxFlightBookUITests */ = {
 			isa = PBXGroup;
 			children = (
 				7C35ABEC1BB681CF007F136A /* RPxTrackerUITests.swift */,
 				7C35ABEE1BB681CF007F136A /* Info.plist */,
 			);
-			path = RPxTrackerUITests;
-			sourceTree = "<group>";
-		};
-		7C5014571BEE9B67007FE5B7 /* RPxTrackerUITests */ = {
-			isa = PBXGroup;
-			children = (
-				7C5014581BEE9B67007FE5B7 /* RPxTrackerUITests.swift */,
-				7C50145A1BEE9B67007FE5B7 /* Info.plist */,
-			);
-			path = RPxTrackerUITests;
-			sourceTree = "<group>";
-		};
-		7C5014651BEE9EE2007FE5B7 /* RPxTrackerUITests */ = {
-			isa = PBXGroup;
-			children = (
-				7C5014661BEE9EE2007FE5B7 /* RPxTrackerUITests.swift */,
-				7C5014681BEE9EE2007FE5B7 /* Info.plist */,
-			);
-			path = RPxTrackerUITests;
+			path = RPxFlightBookUITests;
 			sourceTree = "<group>";
 		};
 		7C98F7131BB9347A0010F40F /* UIToolKit */ = {
@@ -988,7 +963,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7C5014671BEE9EE2007FE5B7 /* RPxTrackerUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

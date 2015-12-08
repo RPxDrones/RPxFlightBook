@@ -2,7 +2,7 @@
 <Workspace
    version = "1.0">
    <FileRef
-      location = "group:/Users/amatosov.ctr/Develop/XCopter/RPxTracker/RPxFlightBook.xcodeproj">
+      location = "group:RPxFlightBook.xcodeproj">
    </FileRef>
    <FileRef
       location = "group:Pods/Pods.xcodeproj">
