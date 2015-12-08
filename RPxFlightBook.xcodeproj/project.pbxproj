@@ -62,14 +62,14 @@
 			containerPortal = 7C35ABBF1BB681CF007F136A /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 7C35ABC61BB681CF007F136A;
-			remoteInfo = RPxTracker;
+			remoteInfo = RPxFlightBook;
 		};
 		7C5014691BEE9EE2007FE5B7 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 7C35ABBF1BB681CF007F136A /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 7C35ABC61BB681CF007F136A;
-			remoteInfo = RPxTracker;
+			remoteInfo = RPxFlightBook;
 		};
 		7C98F71D1BB9347A0010F40F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -83,7 +83,7 @@
 			containerPortal = 7C35ABBF1BB681CF007F136A /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 7C35ABC61BB681CF007F136A;
-			remoteInfo = RPxTracker;
+			remoteInfo = RPxFlightBook;
 		};
 		7C98F7251BB9347A0010F40F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -104,7 +104,7 @@
 			containerPortal = 7C35ABBF1BB681CF007F136A /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 7C35ABC61BB681CF007F136A;
-			remoteInfo = RPxTracker;
+			remoteInfo = RPxFlightBook;
 		};
 		7CB904801C13997600C259E1 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -529,7 +529,7 @@
 				7CB904811C13997600C259E1 /* PBXTargetDependency */,
 			);
 			name = RPxFlightBook;
-			productName = RPxTracker;
+			productName = RPxFlightBook;
 			productReference = 7C35ABC71BB681CF007F136A /* RPxFlightBook.app */;
 			productType = "com.apple.product-type.application";
 		};
@@ -550,7 +550,7 @@
 				7C35ABDF1BB681CF007F136A /* PBXTargetDependency */,
 			);
 			name = RPxFlightBookTests;
-			productName = RPxTrackerTests;
+			productName = RPxFlightBookTests;
 			productReference = 7C35ABDD1BB681CF007F136A /* RPxFlightBook.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
@@ -570,7 +570,7 @@
 				7C50146A1BEE9EE2007FE5B7 /* PBXTargetDependency */,
 			);
 			name = RPxFlightBookUITests;
-			productName = RPxTrackerUITests;
+			productName = RPxFlightBookUITests;
 			productReference = 7C5014641BEE9EE1007FE5B7 /* RPxFlightBook.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
@@ -841,7 +841,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "PATH=/usr/local/bin:$PATH\n\nsass ${SRCROOT}/RPxTracker/Style/default.scss ${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/default.css";
+			shellScript = "PATH=/usr/local/bin:$PATH\n\nsass ${SRCROOT}/RPxFlightBook/Style/default.scss ${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/default.css";
 		};
 		821CD2CAB11661641A0C06D0 /* Copy Pods Resources */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -1194,9 +1194,9 @@
 			baseConfigurationReference = 7C22DBF21C16C3EA006F7A9F /* Pods-RPxFlightBookTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
-				INFOPLIST_FILE = RPxTrackerTests/Info.plist;
+				INFOPLIST_FILE = RPxFlightBookTests/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxTrackerTests;
+				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxFlightBookTests;
 				PRODUCT_NAME = RPxFlightBook;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RPxFlightBook.app/RPxFlightBook";
 			};
@@ -1207,9 +1207,9 @@
 			baseConfigurationReference = 7C22DBF31C16C3EA006F7A9F /* Pods-RPxFlightBookTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
-				INFOPLIST_FILE = RPxTrackerTests/Info.plist;
+				INFOPLIST_FILE = RPxFlightBookTests/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxTrackerTests;
+				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxFlightBookTests;
 				PRODUCT_NAME = RPxFlightBook;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RPxFlightBook.app/RPxFlightBook";
 			};
@@ -1219,12 +1219,12 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 7C22DBF41C16C3EA006F7A9F /* Pods-RPxFlightBookUITests.debug.xcconfig */;
 			buildSettings = {
-				INFOPLIST_FILE = RPxTrackerUITests/Info.plist;
+				INFOPLIST_FILE = RPxFlightBookUITests/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 9.1;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.auction.RPxTrackerUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.auction.RPxFlightBookUITests;
 				PRODUCT_NAME = RPxFlightBook;
-				TEST_TARGET_NAME = RPxTracker;
+				TEST_TARGET_NAME = RPxFlightBook;
 				USES_XCTRUNNER = YES;
 			};
 			name = Debug;
@@ -1233,12 +1233,12 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 7C22DBF51C16C3EA006F7A9F /* Pods-RPxFlightBookUITests.release.xcconfig */;
 			buildSettings = {
-				INFOPLIST_FILE = RPxTrackerUITests/Info.plist;
+				INFOPLIST_FILE = RPxFlightBookUITests/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 9.1;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = com.auction.RPxTrackerUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.auction.RPxFlightBookUITests;
 				PRODUCT_NAME = RPxFlightBook;
-				TEST_TARGET_NAME = RPxTracker;
+				TEST_TARGET_NAME = RPxFlightBook;
 				USES_XCTRUNNER = YES;
 			};
 			name = Release;

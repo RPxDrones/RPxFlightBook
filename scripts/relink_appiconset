@@ -3,10 +3,10 @@
 set -x
 
 # Dev config
-# SRCROOT=$HOME/Develop/XCopter/RPxTracker
+# SRCROOT=$HOME/Develop/XCopter/RPxFlightBook
 # CONFIGURATION=Debug
 
-assetsPath=$SRCROOT/RPxTracker/Assets.xcassets
+assetsPath=$SRCROOT/RPxFlightBook/Assets.xcassets
 
 linkPath="$assetsPath/AppIcon.appiconset"
 
