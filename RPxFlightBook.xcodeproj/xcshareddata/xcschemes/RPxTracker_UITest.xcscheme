@@ -14,9 +14,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "7C35ABC61BB681CF007F136A"
-               BuildableName = "RPxTracker.app"
-               BlueprintName = "RPxTracker"
-               ReferencedContainer = "container:RPxTracker.xcodeproj">
+               BuildableName = "RPxFlightBook.app"
+               BlueprintName = "RPxFlightBook"
+               ReferencedContainer = "container:RPxFlightBook.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -31,30 +31,20 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "7C35ABDC1BB681CF007F136A"
-               BuildableName = "RPxTrackerTests.xctest"
-               BlueprintName = "RPxTrackerTests"
-               ReferencedContainer = "container:RPxTracker.xcodeproj">
+               BlueprintIdentifier = "7C5014631BEE9EE1007FE5B7"
+               BuildableName = "RPxFlightBook.xctest"
+               BlueprintName = "RPxFlightBookUITests"
+               ReferencedContainer = "container:RPxFlightBook.xcodeproj">
             </BuildableReference>
          </TestableReference>
          <TestableReference
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "7C98F71A1BB9347A0010F40F"
-               BuildableName = "UIToolKitTests.xctest"
-               BlueprintName = "UIToolKitTests"
-               ReferencedContainer = "container:RPxTracker.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
-         <TestableReference
-            skipped = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "7CB904531C137EBA00C259E1"
+               BlueprintIdentifier = "7CB904751C13997600C259E1"
                BuildableName = "UtilsKitTests.xctest"
                BlueprintName = "UtilsKitTests"
-               ReferencedContainer = "container:RPxTracker.xcodeproj">
+               ReferencedContainer = "container:RPxFlightBook.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -62,9 +52,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "7C35ABC61BB681CF007F136A"
-            BuildableName = "RPxTracker.app"
-            BlueprintName = "RPxTracker"
-            ReferencedContainer = "container:RPxTracker.xcodeproj">
+            BuildableName = "RPxFlightBook.app"
+            BlueprintName = "RPxFlightBook"
+            ReferencedContainer = "container:RPxFlightBook.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
       <AdditionalOptions>
@@ -85,9 +75,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "7C35ABC61BB681CF007F136A"
-            BuildableName = "RPxTracker.app"
-            BlueprintName = "RPxTracker"
-            ReferencedContainer = "container:RPxTracker.xcodeproj">
+            BuildableName = "RPxFlightBook.app"
+            BlueprintName = "RPxFlightBook"
+            ReferencedContainer = "container:RPxFlightBook.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <AdditionalOptions>
@@ -103,9 +93,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "7C35ABC61BB681CF007F136A"
-            BuildableName = "RPxTracker.app"
-            BlueprintName = "RPxTracker"
-            ReferencedContainer = "container:RPxTracker.xcodeproj">
+            BuildableName = "RPxFlightBook.app"
+            BlueprintName = "RPxFlightBook"
+            ReferencedContainer = "container:RPxFlightBook.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
    </ProfileAction>
