@@ -3,7 +3,7 @@ platform :ios, '9.0'
 inhibit_all_warnings!
 use_frameworks!
 
-target 'RPxTracker' do
+target 'RPxFlightBook' do
   pod 'Masonry'
   pod 'CocoaLumberjack/Swift'
   pod 'BlocksKit', :git => "https://github.com/anton-matosov/BlocksKit.git", :branch => 'next'
@@ -39,12 +39,12 @@ target 'RPxTracker' do
 end
 
 
-target 'RPxTrackerTests' do
+target 'RPxFlightBookTests' do
     pod 'OCMock'
     pod 'Expecta'
 end
 
-target 'RPxTrackerUITests' do
+target 'RPxFlightBookUITests' do
     pod 'OCMock'
     pod 'Expecta'
 end
