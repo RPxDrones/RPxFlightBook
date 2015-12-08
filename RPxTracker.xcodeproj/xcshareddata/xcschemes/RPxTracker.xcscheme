@@ -47,6 +47,16 @@
                ReferencedContainer = "container:RPxTracker.xcodeproj">
             </BuildableReference>
          </TestableReference>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "7CB904531C137EBA00C259E1"
+               BuildableName = "UtilsKitTests.xctest"
+               BlueprintName = "UtilsKitTests"
+               ReferencedContainer = "container:RPxTracker.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
       <MacroExpansion>
          <BuildableReference
