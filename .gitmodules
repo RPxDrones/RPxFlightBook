@@ -1,3 +1,7 @@
 [submodule "RPxModules/Graphics"]
 	path = RPxModules/Graphics
 	url = https://github.com/RPxCopter/RPxModule-Graphics.git
+[submodule "LibPods/StylingKit"]
+	path = LibPods/StylingKit
+	url = https://github.com/StylingKit/StylingKit.git
+	branch = master

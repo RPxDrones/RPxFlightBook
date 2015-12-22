@@ -106,7 +106,7 @@ DEPENDENCIES:
   - ReactiveCocoa (~> 4.0.0-alpha-3)
   - Rex (~> 0.9-alpha-3)
   - SDWebImage
-  - StylingKit (from `/Users/amatosov.ctr/Develop/StylingKit`)
+  - StylingKit (from `./LibPods/StylingKit`)
   - TLIndexPathTools
   - Tweaks
   - Typhoon
@@ -119,7 +119,7 @@ EXTERNAL SOURCES:
     :branch: shorthand-private-swift
     :git: https://github.com/anton-matosov/MagicalRecord.git
   StylingKit:
-    :path: "/Users/amatosov.ctr/Develop/StylingKit"
+    :path: "./LibPods/StylingKit"
 
 CHECKOUT OPTIONS:
   BlocksKit:
@@ -151,7 +151,7 @@ SPEC CHECKSUMS:
   Result: dc390d0b58f9ec43fcd536f1ebdd130803cc6cbc
   Rex: f218c1d83c6f8fca31a780b9ee958c1186f50015
   SDWebImage: 1d2b1a1efda1ade1b00b6f8498865f8ddedc8a84
-  StylingKit: 8d7a419696074cef2378c771ebc3617ea32d7dae
+  StylingKit: 54c1dee67a6f67dbc2c9603686b443371644c6de
   TLIndexPathTools: 569dfaa167ed1a409f6ffed9e50393d1ba3cf9f2
   Tweaks: 524fa47636cce3bf3a4d9156e980f10ae9480e81
   Typhoon: 382b918b31d5d19a82922448af65f01f08102dc6
