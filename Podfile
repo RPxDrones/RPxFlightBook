@@ -17,8 +17,8 @@ target 'RPxFlightBook' do
   pod 'HTPressableButton'
   pod 'LinqToObjectiveC'
   pod 'Typhoon'
-  # pod 'PixateFreestyle', :path => "/Users/amatosov.ctr/Develop/pixate-freestyle-ios"
-  pod 'PixateFreestyle', :git => "https://github.com/anton-matosov/pixate-freestyle-ios.git", :branch => 'master'
+  pod 'StylingKit', :path => "~/Develop/StylingKit"
+  # pod 'StylingKit', :git => "https://github.com/StylingKit/StylingKit.git", :branch => 'master'
   pod 'MagicalRecord', :git => "https://github.com/anton-matosov/MagicalRecord.git", :branch => 'shorthand-private-swift'
 
   pod 'SDWebImage'

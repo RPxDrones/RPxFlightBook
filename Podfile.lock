@@ -52,12 +52,6 @@ PODS:
   - Masonry (0.6.3)
   - OCMock (3.2)
   - PDKTZipArchive (0.3.5)
-  - PixateFreestyle (2.1.6):
-    - PixateFreestyle/All (= 2.1.6)
-  - PixateFreestyle/All (2.1.6):
-    - CocoaLumberjack (~> 2.2.0)
-    - PixateFreestyle/MAFuture
-  - PixateFreestyle/MAFuture (2.1.6)
   - pop (1.0.8)
   - RDHCollectionViewGridLayout (1.2.2)
   - ReactiveCocoa (4.0.0-alpha-3):
@@ -77,6 +71,14 @@ PODS:
   - SDWebImage (3.7.3):
     - SDWebImage/Core (= 3.7.3)
   - SDWebImage/Core (3.7.3)
+  - StylingKit (0.1.1):
+    - StylingKit/All (= 0.1.1)
+  - StylingKit/All (0.1.1):
+    - StylingKit/Freestyle
+  - StylingKit/Freestyle (0.1.1):
+    - CocoaLumberjack (~> 2.2.0)
+    - StylingKit/MAFuture
+  - StylingKit/MAFuture (0.1.1)
   - TLIndexPathTools (0.4.1)
   - Tweaks (2.0.0)
   - Typhoon (3.4.3):
@@ -99,13 +101,12 @@ DEPENDENCIES:
     `shorthand-private-swift`)
   - Masonry
   - OCMock
-  - PixateFreestyle (from `https://github.com/anton-matosov/pixate-freestyle-ios.git`,
-    branch `master`)
   - pop
   - RDHCollectionViewGridLayout
   - ReactiveCocoa (~> 4.0.0-alpha-3)
   - Rex (~> 0.9-alpha-3)
   - SDWebImage
+  - StylingKit (from `/Users/amatosov.ctr/Develop/StylingKit`)
   - TLIndexPathTools
   - Tweaks
   - Typhoon
@@ -117,9 +118,8 @@ EXTERNAL SOURCES:
   MagicalRecord:
     :branch: shorthand-private-swift
     :git: https://github.com/anton-matosov/MagicalRecord.git
-  PixateFreestyle:
-    :branch: master
-    :git: https://github.com/anton-matosov/pixate-freestyle-ios.git
+  StylingKit:
+    :path: "/Users/amatosov.ctr/Develop/StylingKit"
 
 CHECKOUT OPTIONS:
   BlocksKit:
@@ -128,9 +128,6 @@ CHECKOUT OPTIONS:
   MagicalRecord:
     :commit: 50948858dbe23b1f2a031651bafab4c60cda6da3
     :git: https://github.com/anton-matosov/MagicalRecord.git
-  PixateFreestyle:
-    :commit: 603e86008361083ae167b8e6192d004fedb4aa0b
-    :git: https://github.com/anton-matosov/pixate-freestyle-ios.git
 
 SPEC CHECKSUMS:
   AsyncDisplayKit: 7bf2b3fa444284f80fd0c1e36655e324549f79d2
@@ -148,13 +145,13 @@ SPEC CHECKSUMS:
   Masonry: ff105a956abcd19a618b2028b121cb638d7a8e2f
   OCMock: 28def049ef47f996b515a8eeea958be7ccab2dbb
   PDKTZipArchive: 81c4824eb5587131e422fc58b92c043c4aa96466
-  PixateFreestyle: 54978187e5efff56946d6e6f4b0c716263f5706d
   pop: bb773ae2c791ca2629de13b347e7a8b450fa6a57
   RDHCollectionViewGridLayout: 9a0a574d47335101a417acee7ab9cb030373641b
   ReactiveCocoa: f03dcfd385b0e4ee5b7a323f5e0b146a498e12d3
   Result: dc390d0b58f9ec43fcd536f1ebdd130803cc6cbc
   Rex: f218c1d83c6f8fca31a780b9ee958c1186f50015
   SDWebImage: 1d2b1a1efda1ade1b00b6f8498865f8ddedc8a84
+  StylingKit: 8d7a419696074cef2378c771ebc3617ea32d7dae
   TLIndexPathTools: 569dfaa167ed1a409f6ffed9e50393d1ba3cf9f2
   Tweaks: 524fa47636cce3bf3a4d9156e980f10ae9480e81
   Typhoon: 382b918b31d5d19a82922448af65f01f08102dc6
