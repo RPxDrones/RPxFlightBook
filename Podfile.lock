@@ -103,8 +103,8 @@ DEPENDENCIES:
   - OCMock
   - pop
   - RDHCollectionViewGridLayout
-  - ReactiveCocoa (~> 4.0.0-alpha-3)
-  - Rex (~> 0.9-alpha-3)
+  - ReactiveCocoa (~> 4.0.0-RC.1)
+  - Rex (~> 0.9-RC.1)
   - SDWebImage
   - StylingKit (from `./LibPods/StylingKit`)
   - TLIndexPathTools

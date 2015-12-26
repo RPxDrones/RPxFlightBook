@@ -8,8 +8,8 @@ target 'RPxFlightBook' do
   pod 'CocoaLumberjack/Swift'
   pod 'BlocksKit', :git => "https://github.com/anton-matosov/BlocksKit.git", :branch => 'next'
 
-  pod 'ReactiveCocoa', "~> 4.0.0-alpha-3"
-  pod 'Rex', "~> 0.9-alpha-3" # RAC 4 alpha 1
+  pod 'ReactiveCocoa', "~> 4.0.0-RC.1"
+  pod 'Rex', "~> 0.9-RC.1" # for RAC 4 RC.1
   pod 'TLIndexPathTools'
   pod 'RDHCollectionViewGridLayout'
 
@@ -39,11 +39,24 @@ end
 
 
 target 'RPxFlightBookTests' do
-    pod 'OCMock'
-    pod 'Expecta'
+  pod 'OCMock'
+  pod 'Expecta'
 end
 
 target 'RPxFlightBookUITests' do
-    pod 'OCMock'
-    pod 'Expecta'
+  pod 'OCMock'
+  pod 'Expecta'
+end
+
+post_install do |installer|
+  plist_buddy = "/usr/libexec/PlistBuddy"
+  installer.pods_project.targets.each do |target|
+    plist = "Pods/Target Support Files/#{target}/Info.plist"
+    original_version = `#{plist_buddy} -c "Print CFBundleShortVersionString" "#{plist}"`.strip
+    changed_version = original_version[/(\d+\.){1,2}(\d+)?/]
+    unless original_version == changed_version
+      puts "Fix version of Pod \"#{target}\": #{original_version} => #{changed_version}"
+      `#{plist_buddy} -c "Set CFBundleShortVersionString #{changed_version}" "#{plist}"`
+    end
+  end
 end
