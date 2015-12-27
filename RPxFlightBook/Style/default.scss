@@ -2,6 +2,14 @@
  *
  */
 
+freestyle-config {
+  parse-error-destination: console;
+  //cache-styles: auto;
+  cache-styles: minimize-styling;
+  image-cache-count: 100;
+  image-cache-size: 20971520; // 20MB
+}
+
 /* Variables */
 @import 'variables';
 
