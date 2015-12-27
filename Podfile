@@ -38,6 +38,9 @@ target 'RPxFlightBook' do
 
   pod 'Fabric'
   pod 'Crashlytics'
+  pod 'Optimizely-iOS-SDK'
+  pod 'mopub-ios-sdk'
+  pod 'Google-Mobile-Ads-SDK', '~> 7.0'
 end
 
 
