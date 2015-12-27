@@ -40,6 +40,7 @@ $font-size-small:                       14pt;
 $font-size-supersmall:                  12pt;
 $font-size-extrasmall:                  10pt;
 $heading-font-family:                   $font-family-base;
+$font-family-mono:                      'Courier New';
 
 
 /* Navigation bar */
@@ -79,12 +80,12 @@ $table-heading-bg-color:                $app-bg;
 
 /* Collection views */
 
-$collection-background-color:           $gray-superlight;
+$collection-background-color:           $app-bg;
 $collection-cell-border-width:          0px;
 $collection-cell-border-color:          $gray;
-$collection-cell-border-radius:         5pt;
+$collection-cell-border-radius:         0pt;
 $collection-cell-box-shadow-color:      $gray-light;
-$collection-cell-background-color:      $white;
+$collection-cell-background-color:      $app-bg;
 
 
 /* Forms */

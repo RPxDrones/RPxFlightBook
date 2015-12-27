@@ -32,7 +32,6 @@
 		A0942048853D15322A86081B /* RPxBattery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942FB00431931A2D24CA7B /* RPxBattery.swift */; };
 		A094225A7CE8C591B21B77D7 /* _RPxFlightLogRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09424627119FCAD2A524F96 /* _RPxFlightLogRecord.swift */; };
 		A0942261BC70B552DA63B824 /* AutolayoutContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942FA4CD666CA7A5622339 /* AutolayoutContainerView.swift */; };
-		A09422CA856D263231DB2853 /* SecondViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942496119B01617DBF6FA3 /* SecondViewController.swift */; };
 		A09422F954F0A32A675CBD94 /* RPxRCModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942B30E5E278F67B58C710 /* RPxRCModel.swift */; };
 		A09423201FA5E737EA44138C /* RPXFlightLogViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942A012FA41BE8CC6D8D7E /* RPXFlightLogViewModel.swift */; };
 		A094239C8136DD9DB45C46BE /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A0942C48CF7CF380ACBFE9C8 /* Main.storyboard */; };
@@ -51,6 +50,7 @@
 		A0942E9C19FFE5CAFD1A4FD8 /* RPxStopwatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942E4B5406C53A3E5471C2 /* RPxStopwatch.swift */; };
 		A0942EAE3D5519430D8C51A5 /* RPxStopwatchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09429D6D780594A2993CC3E /* RPxStopwatchViewModel.swift */; };
 		A0942F9AF2BA6BE3D64DF42A /* RPxFormatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942788B822F26C19CE02A5 /* RPxFormatters.swift */; };
+		A0942FBFD8C32240161C733D /* RPxFlightBookViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09428E5520CB6E38331396B /* RPxFlightBookViewController.swift */; };
 		B5E08FBDB7A1119377267CBC /* Pods_RPxFlightBookUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FA6FA050C92F0C287E24C79C /* Pods_RPxFlightBookUITests.framework */; };
 		CD598F193B7637F3A4695719 /* Pods_RPxFlightBookTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3E80B596D0CDEC335360B718 /* Pods_RPxFlightBookTests.framework */; };
 /* End PBXBuildFile section */
@@ -182,14 +182,15 @@
 		A094241EBA6BFFFF82B89644 /* RPxRCModelViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxRCModelViewModel.swift; sourceTree = "<group>"; };
 		A09424627119FCAD2A524F96 /* _RPxFlightLogRecord.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = _RPxFlightLogRecord.swift; sourceTree = "<group>"; };
 		A094247AF23E4F184CBB90EE /* UIView+Inspectables.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UIView+Inspectables.swift"; sourceTree = "<group>"; };
-		A0942496119B01617DBF6FA3 /* SecondViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SecondViewController.swift; sourceTree = "<group>"; };
 		A094249929F510D5B4C95815 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.info; path = Info.plist; sourceTree = "<group>"; };
 		A09424CACC029B0AC61628E5 /* RPxFlightBookModel.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = RPxFlightBookModel.xcdatamodel; sourceTree = "<group>"; };
 		A0942697AC36077067AEBF5F /* RPxFlightLogEntryViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxFlightLogEntryViewModel.swift; sourceTree = "<group>"; };
 		A0942788B822F26C19CE02A5 /* RPxFormatters.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxFormatters.swift; sourceTree = "<group>"; };
 		A094287BE28397148E58BB1F /* _RPxBattery.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = _RPxBattery.swift; sourceTree = "<group>"; };
 		A09428C8391CBFDE9BC519C9 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A09428E5520CB6E38331396B /* RPxFlightBookViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxFlightBookViewController.swift; sourceTree = "<group>"; };
 		A09429D6D780594A2993CC3E /* RPxStopwatchViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxStopwatchViewModel.swift; sourceTree = "<group>"; };
+		A09429E066ABEC061A8DAA83 /* custom.scss */ = {isa = PBXFileReference; lastKnownFileType = file.scss; path = custom.scss; sourceTree = "<group>"; };
 		A09429E21A5DD0E45CC09E08 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = RPxFlightBook/Base.lproj/LaunchScreen.storyboard; sourceTree = SOURCE_ROOT; };
 		A0942A012FA41BE8CC6D8D7E /* RPXFlightLogViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPXFlightLogViewModel.swift; sourceTree = "<group>"; };
 		A0942B30E5E278F67B58C710 /* RPxRCModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxRCModel.swift; sourceTree = "<group>"; };
@@ -391,8 +392,8 @@
 			children = (
 				A0942187246A61E8C22CD859 /* LaunchScreen.storyboard */,
 				A0942C48CF7CF380ACBFE9C8 /* Main.storyboard */,
-				A0942496119B01617DBF6FA3 /* SecondViewController.swift */,
 				A0942C47467A3E847B72BB05 /* RPxFlightTrackerViewController.swift */,
+				A09428E5520CB6E38331396B /* RPxFlightBookViewController.swift */,
 			);
 			path = View;
 			sourceTree = "<group>";
@@ -444,6 +445,7 @@
 				7C5DB9751BC0A8E800FF394F /* tables.scss */,
 				7C5DB9761BC0A8E800FF394F /* type.scss */,
 				7C5DB9771BC0A8E800FF394F /* variables.scss */,
+				A09429E066ABEC061A8DAA83 /* custom.scss */,
 			);
 			path = Style;
 			sourceTree = "<group>";
@@ -952,9 +954,9 @@
 				A09425BA4EE48CC26B1E1ACB /* RPxFlightLogEntryViewModel.swift in Sources */,
 				A0942EAE3D5519430D8C51A5 /* RPxStopwatchViewModel.swift in Sources */,
 				A09423201FA5E737EA44138C /* RPXFlightLogViewModel.swift in Sources */,
-				A09422CA856D263231DB2853 /* SecondViewController.swift in Sources */,
 				A0942DCB4C8845F66840EF26 /* RPxFlightTrackerViewController.swift in Sources */,
 				A0942605A451207784823684 /* AppDelegate.swift in Sources */,
+				A0942FBFD8C32240161C733D /* RPxFlightBookViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
