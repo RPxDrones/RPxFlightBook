@@ -10,6 +10,15 @@ import UIToolKit
 
 class RPxFlightBookViewController: UICollectionViewController {
 
+    private lazy var flightBook = RPxFlightLog()
+
+    override func viewWillAppear(animated: Bool) {
+        super.viewWillAppear(animated)
+
+        self.flightBook.doNothing();
+    }
+
+
     override func preferredStatusBarStyle() -> UIStatusBarStyle {
         return .LightContent;
     }

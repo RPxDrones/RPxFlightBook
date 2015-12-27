@@ -6,16 +6,23 @@ import MagicalRecord
 public class RPxRCModel: _RPxRCModel {
     var image: UIImage? {
         get {
-            return UIImage(data:self.imageData!)
+            if let data = self.imageData {
+                return UIImage(data: data)
+            }
+            return nil
         }
         set {
-            self.imageData = UIImagePNGRepresentation(image!)
+            if let newImage = newValue {
+                self.imageData = UIImagePNGRepresentation(newImage)
+            } else {
+                self.imageData = nil
+            }
         }
     }
 
     static func createSampleModelInContext(context: NSManagedObjectContext) -> RPxRCModel {
-        let rcModel = RPxRCModel(managedObjectContext:context)
-        rcModel.image = UIImage(named:"CopterSample")
+        let rcModel = RPxRCModel(managedObjectContext: context)
+        rcModel.image = UIImage(named: "CopterSample")
         rcModel.name = "Sample rcModel"
         return rcModel
     }

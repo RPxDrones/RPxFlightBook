@@ -7,21 +7,27 @@ import Foundation
 import MagicalRecord
 import ReactiveCocoa
 
-class RPxFlightLog {
+class RPxFlightLog : NSObject {
 
     var records = MutableProperty<[RPxFlightLogRecord]>([RPxFlightLogRecord]())
 
-    init() {
-//        NSNotificationCenter.defaultCenter().rac_addObserverForName(NSManagedObjectContextObjectsDidChangeNotification, object: NSManagedObjectContext.MR_defaultContext()).takeUntil(self.rac_willDeallocSignal()).subscribeNext({
-//            (notification: NSNotification) in
-//            self.fetchAllRecords()
-//        })
+    override init() {
+        super.init()
+
+        NSNotificationCenter.defaultCenter().rac_addObserverForName(NSManagedObjectContextObjectsDidChangeNotification,
+                object: NSManagedObjectContext.MR_defaultContext())
+        .takeUntil(self.rac_willDeallocSignal())
+        .subscribeNext {
+            _ in
+            self.fetchAllRecords()
+        }
 
         MagicalRecord.saveWithBlock() { localContext in
             self.pupulateTestDataInContext(localContext)
         }
 
         self.fetchAllRecords()
+
     }
 
     func fetchAllRecords() {
@@ -41,6 +47,9 @@ class RPxFlightLog {
             record.startTime = NSDate()
             record.duration = 500.1234
         }
+    }
+
+    func doNothing() {
     }
 
     func deleteAllRecords() {

@@ -6,10 +6,17 @@ import MagicalRecord
 public class RPxBattery: _RPxBattery {
     var image: UIImage? {
         get {
-            return UIImage(data:self.imageData!)
+            if let data = self.imageData {
+                return UIImage(data: data)
+            }
+            return nil
         }
         set {
-            self.imageData = UIImagePNGRepresentation(image!)
+            if let newImage = newValue {
+                self.imageData = UIImagePNGRepresentation(newImage)
+            } else {
+                self.imageData = nil
+            }
         }
     }
 
