@@ -35,6 +35,9 @@ target 'RPxFlightBook' do
 
   # Presentation
   pod 'COSTouchVisualizer'
+
+  pod 'Fabric'
+  pod 'Crashlytics'
 end
 
 

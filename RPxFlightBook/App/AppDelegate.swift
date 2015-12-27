@@ -5,6 +5,9 @@
 
 import UIKit
 import MagicalRecord
+import Fabric
+import Crashlytics
+
 
 @UIApplicationMain
 
@@ -14,14 +17,20 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
 
     func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject:AnyObject]?) -> Bool {
+        Fabric.with([Crashlytics.self]) // start crash tracking at first instance
+
         print("Home director: {}", NSHomeDirectory())
         MagicalRecord.setupCoreDataStackWithAutoMigratingSqliteStoreNamed("RPxTrackerModel")
 
         Lookback.setupWithAppToken("G9bxjqRtxzebdAMtB")
         Lookback.sharedLookback().shakeToRecord = true
         Lookback.sharedLookback().feedbackBubbleVisible = false
-        
+
 //        UISegmentedControl.appearance().setTitleTextAttributes([NSForegroundColorAttributeName: UIColor.whiteColor()], forState:.Selected);
+
+//        dispatch_after(dispatch_time(DISPATCH_TIME_NOW, Int64(3 * Double(NSEC_PER_SEC))), dispatch_get_main_queue()) {
+//            Crashlytics.sharedInstance().crash()
+//        }
 
         return true
     }
