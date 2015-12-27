@@ -60,3 +60,4 @@ RPxFlightBook/Assets.xcassets/AppIcon.appiconset
 .idea/runConfigurations
 report.xml
 fastlane/test_output
+*.sublime-workspace
