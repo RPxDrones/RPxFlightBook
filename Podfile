@@ -43,7 +43,6 @@ target 'RPxFlightBook' do
   pod 'Google-Mobile-Ads-SDK', '~> 7.0'
 end
 
-
 target 'RPxFlightBookTests' do
   pod 'OCMock'
   pod 'Expecta'
