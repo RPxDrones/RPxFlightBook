@@ -28,6 +28,7 @@ target 'RPxFlightBook' do
   pod 'Tweaks'
   pod 'KVOController'
   pod 'AsyncDisplayKit'
+  pod 'Parse'
 
   # Screen recording
   pod 'Lookback', :configurations => ['Debug']
