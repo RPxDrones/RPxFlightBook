@@ -23,6 +23,7 @@
 		7C98F7341BB934980010F40F /* NibDesignable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C98F7311BB934980010F40F /* NibDesignable.swift */; };
 		7C98F7371BB934C30010F40F /* UIView+RPxAnimations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C98F7361BB934C30010F40F /* UIView+RPxAnimations.swift */; };
 		7C98F7391BB934D50010F40F /* UIView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C98F7381BB934D50010F40F /* UIView.swift */; };
+		7C9F21001C4DE0D1007E1532 /* RPxFlightBookUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C35ABEC1BB681CF007F136A /* RPxFlightBookUITests.swift */; };
 		7CB904701C13997600C259E1 /* UtilsKit.h in Headers */ = {isa = PBXBuildFile; fileRef = 7CB9046F1C13997600C259E1 /* UtilsKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		7CB904771C13997600C259E1 /* UtilsKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7CB9046D1C13997600C259E1 /* UtilsKit.framework */; };
 		7CB9047E1C13997600C259E1 /* UtilsKitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CB9047D1C13997600C259E1 /* UtilsKitTests.swift */; };
@@ -980,6 +981,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7C9F21001C4DE0D1007E1532 /* RPxFlightBookUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
