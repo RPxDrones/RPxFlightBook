@@ -62,4 +62,7 @@ post_install do |installer|
       `#{plist_buddy} -c "Set CFBundleShortVersionString #{changed_version}" "#{plist}"`
     end
   end
+
+  require 'fileutils'
+  FileUtils.cp_r("Pods/Target Support Files/Pods-RPxFlightBook/Pods-RPxFlightBook-acknowledgements.plist", 'RPxFlightBook/App/Settings.bundle/Pods-Acknowledgements.plist', :remove_destination => true)
 end
