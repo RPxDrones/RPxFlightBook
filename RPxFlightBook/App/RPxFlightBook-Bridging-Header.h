@@ -3,9 +3,9 @@
 //  Copyright © 2015 RPxCopter Team. All rights reserved.
 //
 
-#ifndef RPxTracker_Bridging_Header_h
-#define RPxTracker_Bridging_Header_h
+#ifndef RPxFlightBook_Bridging_Header_h
+#define RPxFlightBook_Bridging_Header_h
 
 #import <Lookback/Lookback.h>
 
-#endif /* RPxTracker_Bridging_Header_h */
+#endif /* RPxFlightBook_Bridging_Header_h */

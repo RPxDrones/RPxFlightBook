@@ -3,4 +3,4 @@
 DIR=$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )
 ROOT=$DIR/..
 
-$DIR/mogenerator --swift --model $ROOT/RPxTracker/Model/CoreData/RPxTrackerModel.xcdatamodeld --machine-dir $ROOT/RPxTracker/Model/CoreData/Generated --human-dir $ROOT/RPxTracker/Model/CoreData
+$DIR/mogenerator --swift --model $ROOT/RPxFlightBook/Model/CoreData/RPxFlightBookModel.xcdatamodeld --machine-dir $ROOT/RPxFlightBook/Model/CoreData/Generated --human-dir $ROOT/RPxFlightBook/Model/CoreData

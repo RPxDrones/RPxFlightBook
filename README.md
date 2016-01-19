@@ -1,4 +1,4 @@
 
 # RPxFlightBook
 
-[![Build status](https://travis-ci.org/RPxDrones/RPxTracker.svg?branch=master)](https://travis-ci.org/RPxDrones/RPxTracker)
+[![Build status](https://travis-ci.org/RPxDrones/RPxFlightBook.svg?branch=master)](https://travis-ci.org/RPxDrones/RPxFlightBook)

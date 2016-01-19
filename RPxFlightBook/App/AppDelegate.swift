@@ -26,7 +26,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         StylingKit.sharedKit().startStyling();
 
         print("Home director: {}", NSHomeDirectory())
-        MagicalRecord.setupCoreDataStackWithAutoMigratingSqliteStoreNamed("RPxTrackerModel")
+        MagicalRecord.setupCoreDataStackWithAutoMigratingSqliteStoreNamed("RPxFlightBookModel")
 
         Lookback.setupWithAppToken("G9bxjqRtxzebdAMtB")
         Lookback.sharedLookback().shakeToRecord = true

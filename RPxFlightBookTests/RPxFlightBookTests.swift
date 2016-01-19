@@ -4,9 +4,9 @@
 //
 
 import XCTest
-@testable import RPxTracker
+@testable import RPxFlightBook
 
-class RPxTrackerTests: XCTestCase {
+class RPxFlightBookTests: XCTestCase {
     
     override func setUp() {
         super.setUp()
