@@ -47,7 +47,7 @@ platform :ios do
 
   desc "Runs all the tests"
   lane :tests do
-    scan(scheme: "RPxFlightBook", destination: 'platform=iOS Simulator,name=iPad 2,OS=9.2')
+    scan(scheme: "RPxFlightBook", device: 'iPhone 6s (9.2)')
     # snapshot
   end
 
