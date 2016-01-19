@@ -8,6 +8,7 @@ import MagicalRecord
 import Fabric
 import Crashlytics
 import mopub_ios_sdk
+import StylingKit
 
 @UIApplicationMain
 
@@ -21,6 +22,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         Fabric.with([Crashlytics.self]) // start crash tracking at first instance
 #endif
         Fabric.with([MoPub.self])
+
+        StylingKit.sharedKit().startStyling();
 
         print("Home director: {}", NSHomeDirectory())
         MagicalRecord.setupCoreDataStackWithAutoMigratingSqliteStoreNamed("RPxTrackerModel")
