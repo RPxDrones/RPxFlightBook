@@ -18,7 +18,10 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
 
     func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject:AnyObject]?) -> Bool {
-        Fabric.with([Crashlytics.self, Optimizely.self, MoPub.self]) // start crash tracking at first instance
+#if !DEBUG
+        Fabric.with([Crashlytics.self]) // start crash tracking at first instance
+#endif
+        Fabric.with([Optimizely.self, MoPub.self])
         Optimizely.startOptimizelyWithAPIToken("AANKWwcBhn1mpWna4_1u04Oh_DUGqMBp~4360412859", launchOptions:launchOptions)
 
         print("Home director: {}", NSHomeDirectory())
