@@ -7,5 +7,5 @@
 	branch = develop
 [submodule "LibPods/StylingKitThemes"]
 	path = LibPods/StylingKitThemes
-	url = git@github.com:StylingKit/StylingKitThemes.git
+	url = https://github.com/StylingKit/StylingKitThemes.git
 	branch = master
