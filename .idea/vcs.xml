@@ -3,6 +3,7 @@
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/LibPods/StylingKit" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/LibPods/StylingKitThemes" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/RPxModules/Graphics" vcs="Git" />
   </component>
 </project>

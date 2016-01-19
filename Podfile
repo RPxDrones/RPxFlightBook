@@ -14,10 +14,8 @@ target 'RPxFlightBook' do
   pod 'RDHCollectionViewGridLayout'
 
   pod 'FBDigitalFont', '~> 0.0.4' # for digital stopwatch
-  pod 'HTPressableButton'
-  pod 'LinqToObjectiveC'
-  pod 'Typhoon'
-  pod 'StylingKit', :path => "./LibPods/StylingKit"
+  pod 'StylingKit', :git => "./LibPods/StylingKit"
+  pod 'StylingKitThemes', :git => "./LibPods/StylingKitThemes"
   pod 'MagicalRecord', :git => "https://github.com/anton-matosov/MagicalRecord.git", :branch => 'shorthand-private-swift'
 
   pod 'SDWebImage'
@@ -26,8 +24,6 @@ target 'RPxFlightBook' do
   # Facebook kits
   pod 'pop'
   pod 'Tweaks'
-  pod 'KVOController'
-  pod 'AsyncDisplayKit'
   pod 'Parse'
 
   # Screen recording
@@ -39,9 +35,10 @@ target 'RPxFlightBook' do
 
   pod 'Fabric'
   pod 'Crashlytics'
-  pod 'Optimizely-iOS-SDK'
   pod 'mopub-ios-sdk'
   pod 'Google-Mobile-Ads-SDK', '~> 7.0'
+
+  pod 'VTAcknowledgementsViewController'
 end
 
 target 'RPxFlightBookTests' do
