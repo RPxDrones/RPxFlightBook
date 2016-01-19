@@ -17,8 +17,17 @@ brew update
 
 echo "Updating tools"
 
-brew_install ruby # must have for El Capitan
+which ruby
+ruby --version
 
+if [[ $TRAVIS != true && $BITRISE != true ]]; then
+	brew_install "homebrew/versions/ruby22" # must have for El Capitan
+	brew switch ruby 2.2.4 # the latest version compatible with cocoapods 0.38.2 and 0.39.0 (latest to date)
+
+	echo "Ruby version after update"
+	which ruby
+	ruby --version
+fi
 # using custom build from https://github.com/anton-matosov/mogenerator
 #brew install mogenerator 
 
