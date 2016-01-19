@@ -10,9 +10,7 @@ import ReactiveCocoa
 extension UIView {
     /// Wraps and negates view's `hidden` value in a bindable property.
     public var rex_visible: MutableProperty<Bool> {
-        return rex_valueProperty(&visible,
-                { [weak self] in !(self?.hidden ?? false) },
-                { [weak self] in self?.hidden = !$0 })
+        return associatedProperty(self, key: &visible, initial: { !$0.hidden }, setter: { $0.hidden = !$1 })
     }
 }
 
