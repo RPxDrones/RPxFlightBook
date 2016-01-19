@@ -16,22 +16,38 @@ update_fastlane
 
 # This is the minimum version number required.
 # Update this, if you use features of a newer version
-fastlane_version "1.41.1"
+fastlane_version "1.51.0"
 
 default_platform :ios
 
+RELEASE_VERSION = "1.0.0"
 
 platform :ios do
   before_all do
-    # ENV["SLACK_URL"] = "https://hooks.slack.com/services/..."
-    cocoapods
+    ENV["SLACK_URL"] = "https://hooks.slack.com/services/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"
+    ENV["SLACK_CHANNEL"] = "#code"
     
-    # increment_build_number
+    build_number = number_of_commits.to_s
+    branch = git_branch
+    branch = branch.sub(/origin\//, '')
+
+    if branch != "develop" && branch != "master" && !branch.start_with?("release/")
+      build_number << "-" << branch
+    end
+
+    build_version = "#{RELEASE_VERSION} (#{build_number})"
+
+    ENV["BUILD_NUMBER"] = build_number
+    ENV["RELEASE_VERSION"] = RELEASE_VERSION
+    ENV["BUILD_FULL_VERSION"] = build_version
+    File.open(".build_version", 'w') { |file| file.write(build_version) }
+
+    cocoapods
   end
 
   desc "Runs all the tests"
-  lane :test do
-    scan(scheme: "RPxFlightBook", destination: 'platform=iOS Simulator,name=iPad 2,OS=9.1')
+  lane :tests do
+    scan(scheme: "RPxFlightBook", destination: 'platform=iOS Simulator,name=iPad 2,OS=9.2')
     # snapshot
   end
 
@@ -41,9 +57,6 @@ platform :ios do
     sigh
     gym(scheme: "RPxFlightBook") # Build your app - more options available
     pilot
-
-    # sh "your_script.sh"
-    # You can also use other beta testing services here
   end
 
   desc "Deploy a new version to the App Store"
@@ -55,21 +68,41 @@ platform :ios do
     # frameit
   end
 
-  # You can define as many lanes as you want
+  desc "Lane for develop branch builds"
+  lane :develop do
+    tests
+  end
+
+  desc "Lane for master branch builds"
+  lane :master do
+    tests
+  end
+
+  desc "Lane for release branch builds"
+  lane :release do
+    tests
+  end
 
   after_all do |lane|
-    # This block is called, only if the executed lane was successful
-    
-    # slack(
-    #   message: "Successfully deployed new App Update."
-    # )
+    if ENV["SLACK_URL"] && ENV["ENABLE_SLACK_NOTIFICATIONS"]
+      build_version = ENV["BUILD_FULL_VERSION"]
+      slack(
+        channel: ENV["SLACK_CHANNEL"],
+        message: "Successful integration. Build: #{build_version}",
+        success: true,
+      )
+    end
   end
 
   error do |lane, exception|
-    # slack(
-    #   message: exception.message,
-    #   success: false
-    # )
+    if ENV["SLACK_URL"] && ENV["ENABLE_SLACK_NOTIFICATIONS"]
+      build_version = ENV["BUILD_FULL_VERSION"]
+      slack(
+        channel: ENV["SLACK_CHANNEL"],
+        message: "Integration failed: #{exception.to_s}. Build: #{build_version}",
+        success: false
+      )
+    end
   end
 end
 
