@@ -7,7 +7,6 @@ import UIKit
 import MagicalRecord
 import Fabric
 import Crashlytics
-import Optimizely
 import mopub_ios_sdk
 
 @UIApplicationMain
@@ -21,8 +20,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 #if !DEBUG
         Fabric.with([Crashlytics.self]) // start crash tracking at first instance
 #endif
-        Fabric.with([Optimizely.self, MoPub.self])
-        Optimizely.startOptimizelyWithAPIToken("AANKWwcBhn1mpWna4_1u04Oh_DUGqMBp~4360412859", launchOptions:launchOptions)
+        Fabric.with([MoPub.self])
 
         print("Home director: {}", NSHomeDirectory())
         MagicalRecord.setupCoreDataStackWithAutoMigratingSqliteStoreNamed("RPxTrackerModel")
