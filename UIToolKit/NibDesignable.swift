@@ -9,7 +9,7 @@ import UIKit
 public class NibDesignable: UIView {
 
     // MARK: - Initializer
-    override init(frame: CGRect) {
+    public override init(frame: CGRect) {
         super.init(frame: frame)
         self.setupNib()
     }
@@ -30,6 +30,13 @@ public class NibDesignable: UIView {
         view.frame = self.bounds
         view.autoresizingMask = [.FlexibleWidth, .FlexibleHeight]
         self.addSubview(view)
+
+        self.initView()
+    }
+
+    // Override point for superclasses
+    internal func initView() {
+
     }
 
     /**

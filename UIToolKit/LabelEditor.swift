@@ -52,8 +52,8 @@ public class LabelEditor: NibDesignable, UITextFieldDelegate {
 //        return self.label
 //    }
 
-    public required init?(coder aDecoder: NSCoder) {
-        super.init(coder: aDecoder)
+    internal override func initView() {
+        super.initView()
 
         self.textInput.delegate = self
         self.textInput.font = self.label.font
