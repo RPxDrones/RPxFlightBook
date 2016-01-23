@@ -37,11 +37,14 @@ fi
 #    exit $?
 #fi
 
-gem install cocoapods
+gem install cocoapods --version 0.39.0
 
 brew_install libxml2 # required by storyboardlint
 gem install storyboardlint
+
+gem install match
 gem install fastlane
+fastlane enable_crash_reporting
 
 gem install sass
 
