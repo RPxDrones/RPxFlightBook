@@ -45,5 +45,8 @@ class RPxFlightTimerViewController: UIViewController {
         return .LightContent;
     }
 
+    override func touchesBegan(touches: Set<UITouch>, withEvent event: UIEvent?) {
+        self.view.endEditing(true)
+    }
 }
 
