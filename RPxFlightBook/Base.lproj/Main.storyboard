@@ -280,7 +280,7 @@
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="1000" horizontalCompressionResistancePriority="1000" text="Summary" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OuX-Yu-3vL">
-                                                    <rect key="frame" x="16" y="14" width="389.5" height="19.5"/>
+                                                    <rect key="frame" x="16" y="14" width="389" height="19.5"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="16"/>
                                                     <nil key="highlightedColor"/>
                                                     <userDefinedRuntimeAttributes>
@@ -321,7 +321,7 @@
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="OXG-xX-bDc" customClass="LabelEditor" customModule="UIToolKit">
-                                                    <rect key="frame" x="451" y="8" width="124.5" height="30"/>
+                                                    <rect key="frame" x="451" y="9" width="124.5" height="30"/>
                                                     <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
                                                     <constraints>
                                                         <constraint firstAttribute="height" constant="30" id="KTc-8g-1PV"/>
@@ -334,7 +334,7 @@
                                                     </userDefinedRuntimeAttributes>
                                                 </view>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="1000" horizontalCompressionResistancePriority="1000" text="Flight field" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lEp-89-7dK">
-                                                    <rect key="frame" x="16" y="14.5" width="415.5" height="19.5"/>
+                                                    <rect key="frame" x="16" y="14" width="415" height="19.5"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="16"/>
                                                     <nil key="highlightedColor"/>
                                                     <userDefinedRuntimeAttributes>
@@ -514,7 +514,7 @@
                 </tableViewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="Vbp-ym-Ipi" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1458" y="-234.5"/>
+            <point key="canvasLocation" x="2270" y="-235"/>
         </scene>
         <!--Flight Book-->
         <scene sceneID="XqK-ek-Ow9">
@@ -523,15 +523,15 @@
                     <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" id="cXg-fj-CZ8">
                         <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="0ye-W8-SzU">
+                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="20" minimumInteritemSpacing="20" id="0ye-W8-SzU">
                             <size key="itemSize" width="320" height="234"/>
                             <size key="headerReferenceSize" width="0.0" height="0.0"/>
                             <size key="footerReferenceSize" width="0.0" height="0.0"/>
                             <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
                         </collectionViewFlowLayout>
                         <cells>
-                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="cell" id="c61-Ft-u2L">
-                                <rect key="frame" x="140" y="0.0" width="320" height="234"/>
+                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="cell" id="c61-Ft-u2L" customClass="RPxFlightBookCell" customModule="RPxFlightBook" customModuleProvider="target">
+                                <rect key="frame" x="140" y="64" width="320" height="234"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
                                     <rect key="frame" x="0.0" y="0.0" width="320" height="234"/>
@@ -556,7 +556,7 @@
                                                 <constraint firstAttribute="height" constant="80" id="qNW-4X-9wv"/>
                                             </constraints>
                                             <userDefinedRuntimeAttributes>
-                                                <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="top-gradient"/>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="gradient top"/>
                                             </userDefinedRuntimeAttributes>
                                         </view>
                                         <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="QPS-Lu-ePu" userLabel="bottom-gradient">
@@ -566,7 +566,7 @@
                                                 <constraint firstAttribute="height" constant="80" id="XWM-n1-iLk"/>
                                             </constraints>
                                             <userDefinedRuntimeAttributes>
-                                                <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="bottom-gradient"/>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="gradient bottom"/>
                                             </userDefinedRuntimeAttributes>
                                         </view>
                                         <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="3J6-0B-TXY" userLabel="v-separator">
@@ -584,6 +584,26 @@
                                             <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
                                             <constraints>
                                                 <constraint firstAttribute="height" constant="1" id="cHR-7N-Tfd"/>
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="h-line"/>
+                                            </userDefinedRuntimeAttributes>
+                                        </view>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="U7W-JL-AkQ" userLabel="h-separator">
+                                            <rect key="frame" x="0.0" y="233" width="320" height="1"/>
+                                            <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="1" id="sKM-VX-GCV"/>
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="h-line"/>
+                                            </userDefinedRuntimeAttributes>
+                                        </view>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ffX-OG-V62" userLabel="h-separator">
+                                            <rect key="frame" x="0.0" y="0.0" width="320" height="1"/>
+                                            <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="1" id="ahY-m5-NY8"/>
                                             </constraints>
                                             <userDefinedRuntimeAttributes>
                                                 <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="h-line"/>
@@ -613,7 +633,7 @@
                                             <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
                                             <nil key="highlightedColor"/>
                                             <userDefinedRuntimeAttributes>
-                                                <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="h4"/>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="h4 text-right"/>
                                             </userDefinedRuntimeAttributes>
                                         </label>
                                         <button opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="1000" verticalHuggingPriority="1000" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="C6n-Xy-ySD">
@@ -622,6 +642,9 @@
                                             <userDefinedRuntimeAttributes>
                                                 <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="button favorite"/>
                                             </userDefinedRuntimeAttributes>
+                                            <connections>
+                                                <action selector="favoriteTapped:" destination="c61-Ft-u2L" eventType="touchUpInside" id="RSi-QR-Ojz"/>
+                                            </connections>
                                         </button>
                                         <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="enF-jg-ydC">
                                             <rect key="frame" x="94" y="172" width="42" height="20.5"/>
@@ -700,6 +723,7 @@
                                 </view>
                                 <constraints>
                                     <constraint firstItem="LOA-xy-1yz" firstAttribute="leading" secondItem="c61-Ft-u2L" secondAttribute="leading" constant="10" id="0lU-zt-F6i"/>
+                                    <constraint firstItem="U7W-JL-AkQ" firstAttribute="leading" secondItem="c61-Ft-u2L" secondAttribute="leading" id="2dg-vG-42B"/>
                                     <constraint firstItem="NkA-dB-r5f" firstAttribute="top" secondItem="yFp-BU-1nC" secondAttribute="bottom" constant="8" id="50A-Yg-RQz"/>
                                     <constraint firstItem="3J6-0B-TXY" firstAttribute="leading" secondItem="J5I-YP-9jA" secondAttribute="trailing" id="81L-9z-ezn"/>
                                     <constraint firstItem="rPI-kc-RZQ" firstAttribute="top" secondItem="LOA-xy-1yz" secondAttribute="bottom" constant="8" id="9QJ-wg-qGk"/>
@@ -709,6 +733,7 @@
                                     <constraint firstAttribute="trailingMargin" secondItem="D6K-F7-wIx" secondAttribute="trailing" constant="16" id="Cx8-zd-3ux"/>
                                     <constraint firstItem="D6K-F7-wIx" firstAttribute="leading" secondItem="STu-Rb-v9e" secondAttribute="trailing" constant="8" id="FVC-VM-vPY"/>
                                     <constraint firstItem="J5I-YP-9jA" firstAttribute="leading" secondItem="c61-Ft-u2L" secondAttribute="leading" id="G9k-ef-TwC"/>
+                                    <constraint firstAttribute="trailing" secondItem="U7W-JL-AkQ" secondAttribute="trailing" id="H4H-cg-KDk"/>
                                     <constraint firstItem="3J6-0B-TXY" firstAttribute="leading" secondItem="LOA-xy-1yz" secondAttribute="trailing" constant="10" id="HFH-2A-XDt"/>
                                     <constraint firstItem="J5I-YP-9jA" firstAttribute="top" secondItem="c61-Ft-u2L" secondAttribute="top" id="Hls-XG-Unl"/>
                                     <constraint firstItem="qNs-1E-Dwf" firstAttribute="leading" secondItem="c61-Ft-u2L" secondAttribute="leading" id="IUG-DE-PNc"/>
@@ -728,8 +753,11 @@
                                     <constraint firstItem="STu-Rb-v9e" firstAttribute="baseline" secondItem="D6K-F7-wIx" secondAttribute="baseline" id="b0G-i4-JVw"/>
                                     <constraint firstItem="rPI-kc-RZQ" firstAttribute="top" secondItem="mjR-kd-ClO" secondAttribute="bottom" constant="1" id="b3B-OW-7Jp"/>
                                     <constraint firstItem="C6n-Xy-ySD" firstAttribute="top" secondItem="c61-Ft-u2L" secondAttribute="top" constant="10" id="bqY-At-cFI"/>
+                                    <constraint firstAttribute="bottom" secondItem="U7W-JL-AkQ" secondAttribute="bottom" id="c7G-0O-rQ3"/>
                                     <constraint firstItem="pG4-hJ-gSN" firstAttribute="baseline" secondItem="zOd-tZ-kEm" secondAttribute="baseline" id="cCc-zt-Lzn"/>
                                     <constraint firstItem="zOd-tZ-kEm" firstAttribute="leading" secondItem="NkA-dB-r5f" secondAttribute="trailing" constant="8" id="cL0-Qm-N00"/>
+                                    <constraint firstItem="ffX-OG-V62" firstAttribute="leading" secondItem="c61-Ft-u2L" secondAttribute="leading" id="cpA-sB-SIk"/>
+                                    <constraint firstItem="ffX-OG-V62" firstAttribute="top" secondItem="c61-Ft-u2L" secondAttribute="top" id="do9-a7-rDe"/>
                                     <constraint firstAttribute="trailing" secondItem="QPS-Lu-ePu" secondAttribute="trailing" id="jmX-wW-ydT"/>
                                     <constraint firstAttribute="trailing" secondItem="qNs-1E-Dwf" secondAttribute="trailing" id="jvY-MH-toR"/>
                                     <constraint firstAttribute="trailing" secondItem="QvZ-FR-PnN" secondAttribute="trailing" constant="10" id="jzd-XX-XjV"/>
@@ -741,12 +769,28 @@
                                     <constraint firstItem="nPo-JE-izl" firstAttribute="leading" secondItem="c61-Ft-u2L" secondAttribute="leading" constant="10" id="prb-CW-wwb"/>
                                     <constraint firstItem="C6n-Xy-ySD" firstAttribute="leading" secondItem="nPo-JE-izl" secondAttribute="trailing" constant="10" id="qon-g9-4NW"/>
                                     <constraint firstItem="STu-Rb-v9e" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="enF-jg-ydC" secondAttribute="trailing" constant="10" id="rEc-Fp-pRq"/>
+                                    <constraint firstAttribute="trailing" secondItem="ffX-OG-V62" secondAttribute="trailing" id="t7N-R5-5ao"/>
                                     <constraint firstItem="rPI-kc-RZQ" firstAttribute="top" secondItem="QvZ-FR-PnN" secondAttribute="bottom" constant="8" id="tfJ-U8-g6Z"/>
                                     <constraint firstItem="nPo-JE-izl" firstAttribute="top" secondItem="c61-Ft-u2L" secondAttribute="top" constant="10" id="vb5-Ab-zOL"/>
                                     <constraint firstItem="QPS-Lu-ePu" firstAttribute="top" relation="greaterThanOrEqual" secondItem="nPo-JE-izl" secondAttribute="bottom" constant="10" id="w8r-x3-NO7"/>
                                     <constraint firstItem="yFp-BU-1nC" firstAttribute="baseline" secondItem="enF-jg-ydC" secondAttribute="baseline" id="wZK-6O-KvK"/>
                                     <constraint firstItem="mjR-kd-ClO" firstAttribute="leading" secondItem="J5I-YP-9jA" secondAttribute="trailing" id="zUH-Ke-Ufy"/>
                                 </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="collection-view-cell"/>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <outlet property="batteryImageView" destination="mjR-kd-ClO" id="6o8-Et-OAV"/>
+                                    <outlet property="batteryName" destination="QvZ-FR-PnN" id="xOT-pa-7aX"/>
+                                    <outlet property="copterImageView" destination="J5I-YP-9jA" id="lJ5-Q7-OVW"/>
+                                    <outlet property="copterName" destination="LOA-xy-1yz" id="f1o-qa-Ofw"/>
+                                    <outlet property="crashedValue" destination="i58-ki-jkF" id="g82-Gs-qjI"/>
+                                    <outlet property="dateValue" destination="zOd-tZ-kEm" id="aXa-kZ-9KP"/>
+                                    <outlet property="durationValue" destination="enF-jg-ydC" id="coB-zX-TLK"/>
+                                    <outlet property="favorite" destination="C6n-Xy-ySD" id="ICI-ts-RHR"/>
+                                    <outlet property="title" destination="nPo-JE-izl" id="jUB-HX-qSb"/>
+                                    <outlet property="windValue" destination="D6K-F7-wIx" id="mSj-og-sD7"/>
+                                </connections>
                             </collectionViewCell>
                         </cells>
                         <userDefinedRuntimeAttributes>
@@ -757,12 +801,15 @@
                             <outlet property="delegate" destination="Es4-nS-IpL" id="mSK-eK-8Ek"/>
                         </connections>
                     </collectionView>
-                    <tabBarItem key="tabBarItem" title="Flight Book" image="iconFlightLog" id="5YE-Hz-soL"/>
+                    <navigationItem key="navigationItem" title="Flight Book" id="xe4-Y4-yI2"/>
                     <simulatedTabBarMetrics key="simulatedBottomBarMetrics"/>
+                    <connections>
+                        <outlet property="flowLayout" destination="0ye-W8-SzU" id="7P4-Us-Mxp"/>
+                    </connections>
                 </collectionViewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="QkM-XC-ZET" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="759" y="334"/>
+            <point key="canvasLocation" x="1571" y="312"/>
         </scene>
         <!--Tab Bar Controller-->
         <scene sceneID="yl2-sM-qoP">
@@ -778,12 +825,35 @@
                     </tabBar>
                     <connections>
                         <segue destination="9pv-A4-QxB" kind="relationship" relationship="viewControllers" id="u7Y-xg-7CH"/>
-                        <segue destination="Es4-nS-IpL" kind="relationship" relationship="viewControllers" id="FdM-3a-hNi"/>
+                        <segue destination="6da-me-VUK" kind="relationship" relationship="viewControllers" id="FdM-3a-hNi"/>
                     </connections>
                 </tabBarController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="HuB-VB-40B" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="0.0" y="0.0"/>
+        </scene>
+        <!--Flight Book-->
+        <scene sceneID="NZu-6x-PE3">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="6da-me-VUK" customClass="NavigationController" customModule="UIToolKit" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Flight Book" image="iconFlightLog" id="5YE-Hz-soL"/>
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="0T9-af-rmp">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <toolbar key="toolbar" opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="zJi-gL-jBp">
+                        <rect key="frame" x="0.0" y="556" width="600" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </toolbar>
+                    <connections>
+                        <segue destination="Es4-nS-IpL" kind="relationship" relationship="rootViewController" id="bsC-g6-j98"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="y4L-gk-vFC" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="759" y="312"/>
         </scene>
     </scenes>
     <resources>

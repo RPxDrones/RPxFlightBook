@@ -66,3 +66,10 @@ tab-bar tab-bar-item:selected {
 status-bar {
     style: light
 }
+
+.gradient.top {
+    background-color: linear-gradient(to bottom, rgba(32, 32, 32, 0.9), rgba(32, 32, 32, 0));
+}
+.gradient.bottom {
+    background-color: linear-gradient(to top, rgba(32, 32, 32, 0.9), rgba(32, 32, 32, 0));
+}

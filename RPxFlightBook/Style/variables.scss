@@ -63,7 +63,7 @@ $navbar-text-color:                     $white;
 $navbar-text-font:                      $font-family-base;
 $navbar-title-text-weight:              bold;
 $navbar-text-weight:                    light;
-$navbar-text-size:                      17pt;
+$navbar-text-size:                      $font-size-base;
 $navbar-bar-button-font:                $font-family-base;
 $navbar-bar-button-color:               $white;
 
@@ -93,7 +93,7 @@ $table-heading-bg-color:                $app-bg;
 
 /* Collection views */
 
-$collection-background-color:           $app-bg;
+$collection-background-color:           $blue-grey;
 $collection-cell-border-width:          0px;
 $collection-cell-border-color:          $gray;
 $collection-cell-border-radius:         0pt;
