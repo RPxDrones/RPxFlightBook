@@ -10,9 +10,14 @@
     background-color: $app-bg;
 }
 
-.horizontal-line {
+.h-line {
     background-color: $gray-light;
     height: 1;
+}
+
+.v-line {
+    background-color: $gray-light;
+    width: 1;
 }
 
 .label {

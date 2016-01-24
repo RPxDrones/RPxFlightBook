@@ -32,15 +32,28 @@ $icon-bg:                               transparent; /* Note: optimize by settin
 /* Typography */
 
 $font-family-base:                      'SF-UI-Text';
-$font-size-base:                        16pt;
-$font-size-superlarge:                  22pt;
-$font-size-extralarge:                  24pt;
-$font-size-large:                       18pt;
-$font-size-small:                       14pt;
-$font-size-supersmall:                  12pt;
-$font-size-extrasmall:                  10pt;
-$heading-font-family:                   $font-family-base;
 $font-family-mono:                      'Courier New';
+
+// Base 16pt, ModularScale: 1.25
+$font-size-extralarge:                  31.25pt;
+$font-size-superlarge:                  25pt;
+$font-size-large:                       20pt;
+$font-size-base:                        16pt;
+$font-size-small:                       12.8pt;
+$font-size-supersmall:                  10.24pt;
+$font-size-extrasmall:                  8.192pt;
+
+// Base 16pt, ModularScale: 1.125
+// $font-size-extralarge:                  22.781pt;
+// $font-size-superlarge:                  20.25pt;
+// $font-size-large:                       18pt;
+// $font-size-base:                        16pt;
+// $font-size-small:                       14.222pt;
+// $font-size-supersmall:                  12.642pt;
+// $font-size-extrasmall:                  11.237pt;
+
+$heading-font-family:                   $font-family-base;
+$heading-font-weight:                   normal;
 
 
 /* Navigation bar */

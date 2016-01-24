@@ -2,7 +2,9 @@
  *
  */
 
-freestyle-config {
+stylingkit-config {
+  enabled: true;
+
   parse-error-destination: console;
   //cache-styles: auto;
   cache-styles: minimize-styling;
