@@ -309,6 +309,9 @@
                                                 <constraint firstItem="OuX-Yu-3vL" firstAttribute="leading" secondItem="Mjl-D0-Utc" secondAttribute="leading" constant="16" id="xat-Oa-hPE"/>
                                             </constraints>
                                         </tableViewCellContentView>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="table-view-cell"/>
+                                        </userDefinedRuntimeAttributes>
                                     </tableViewCell>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="uov-AN-fDY">
                                         <rect key="frame" x="0.0" y="48" width="600" height="48"/>
@@ -347,6 +350,9 @@
                                                 <constraint firstItem="lEp-89-7dK" firstAttribute="centerY" secondItem="cj0-RY-3li" secondAttribute="centerY" id="ZbV-tL-Oug"/>
                                             </constraints>
                                         </tableViewCellContentView>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="table-view-cell"/>
+                                        </userDefinedRuntimeAttributes>
                                     </tableViewCell>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="gdl-gs-hLI">
                                         <rect key="frame" x="0.0" y="96" width="600" height="48"/>
@@ -384,6 +390,9 @@
                                                 <constraint firstItem="uuV-Ia-gIu" firstAttribute="leading" secondItem="ChZ-OI-ysH" secondAttribute="leading" constant="16" id="i6z-re-CuR"/>
                                             </constraints>
                                         </tableViewCellContentView>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="table-view-cell"/>
+                                        </userDefinedRuntimeAttributes>
                                     </tableViewCell>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="tdF-Xa-wYr">
                                         <rect key="frame" x="0.0" y="144" width="600" height="48"/>
@@ -419,6 +428,9 @@
                                                 <constraint firstAttribute="trailing" secondItem="lQm-xb-zWD" secondAttribute="trailing" constant="16" id="w1c-g1-BeA"/>
                                             </constraints>
                                         </tableViewCellContentView>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="table-view-cell"/>
+                                        </userDefinedRuntimeAttributes>
                                     </tableViewCell>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="zgb-Q0-x5A">
                                         <rect key="frame" x="0.0" y="192" width="600" height="48"/>
@@ -449,6 +461,9 @@
                                                 <constraint firstItem="AyU-i5-xhC" firstAttribute="centerY" secondItem="txM-Bw-cvc" secondAttribute="centerY" id="xeC-QE-U33"/>
                                             </constraints>
                                         </tableViewCellContentView>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="table-view-cell"/>
+                                        </userDefinedRuntimeAttributes>
                                     </tableViewCell>
                                     <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="ZYi-At-Yau">
                                         <rect key="frame" x="0.0" y="240" width="600" height="48"/>
@@ -479,6 +494,9 @@
                                                 <constraint firstItem="EgY-wn-qwv" firstAttribute="centerY" secondItem="xo0-o0-5mG" secondAttribute="centerY" id="lmu-az-3bL"/>
                                             </constraints>
                                         </tableViewCellContentView>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="table-view-cell"/>
+                                        </userDefinedRuntimeAttributes>
                                     </tableViewCell>
                                 </cells>
                             </tableViewSection>
