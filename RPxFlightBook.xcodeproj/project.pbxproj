@@ -36,6 +36,7 @@
 		A0942038ACD57CF854255FFB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A0942BC1694B05DE4D2227AB /* Main.storyboard */; };
 		A0942048853D15322A86081B /* RPxBattery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942FB00431931A2D24CA7B /* RPxBattery.swift */; };
 		A09421018454D9187EACD1B2 /* RPxFlightBookViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094259A2F3239DAA2B283E5 /* RPxFlightBookViewController.swift */; };
+		A094214F3A57A70CCA53F277 /* GlassView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942A51D9F66D68337A8327 /* GlassView.swift */; };
 		A094221AB16AE4450CF936BC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A09429ECFEC3790D3DFBA7D6 /* LaunchScreen.storyboard */; };
 		A094225A7CE8C591B21B77D7 /* _RPxFlightLogRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09424627119FCAD2A524F96 /* _RPxFlightLogRecord.swift */; };
 		A0942261BC70B552DA63B824 /* AutolayoutContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942FA4CD666CA7A5622339 /* AutolayoutContainerView.swift */; };
@@ -54,6 +55,7 @@
 		A0942C5B18191E7C995444F3 /* UIView+Inspectables.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094247AF23E4F184CBB90EE /* UIView+Inspectables.swift */; };
 		A0942D62BD9AFD06E7232870 /* _RPxBattery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094287BE28397148E58BB1F /* _RPxBattery.swift */; };
 		A0942DABEA56568949DAD193 /* _RPxRCModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942FEE791C96F65A302F0F /* _RPxRCModel.swift */; };
+		A0942E477FB3F53377DAEBF8 /* GlassViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09427D09B1F5845715B4CC2 /* GlassViewController.swift */; };
 		A0942E89427AA03DB592749D /* RPxFlightLogRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942D99D7989DF6D8E37C98 /* RPxFlightLogRecord.swift */; };
 		A0942E9C19FFE5CAFD1A4FD8 /* RPxStopwatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942E4B5406C53A3E5471C2 /* RPxStopwatch.swift */; };
 		A0942EAE3D5519430D8C51A5 /* RPxStopwatchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09429D6D780594A2993CC3E /* RPxStopwatchViewModel.swift */; };
@@ -200,12 +202,14 @@
 		A09425FA70B33D77F4029F5F /* AppDelegate-PushNotifications.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "AppDelegate-PushNotifications.swift"; sourceTree = "<group>"; };
 		A0942697AC36077067AEBF5F /* RPxFlightLogEntryViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxFlightLogEntryViewModel.swift; sourceTree = "<group>"; };
 		A0942788B822F26C19CE02A5 /* RPxFormatters.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxFormatters.swift; sourceTree = "<group>"; };
+		A09427D09B1F5845715B4CC2 /* GlassViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlassViewController.swift; sourceTree = "<group>"; };
 		A094285572E614D8061327C8 /* RPxFlightBookCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxFlightBookCell.swift; sourceTree = "<group>"; };
 		A094287BE28397148E58BB1F /* _RPxBattery.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = _RPxBattery.swift; sourceTree = "<group>"; };
 		A09428C8391CBFDE9BC519C9 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A09429D6D780594A2993CC3E /* RPxStopwatchViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxStopwatchViewModel.swift; sourceTree = "<group>"; };
 		A09429E066ABEC061A8DAA83 /* custom.scss */ = {isa = PBXFileReference; lastKnownFileType = file.scss; path = custom.scss; sourceTree = "<group>"; };
 		A0942A012FA41BE8CC6D8D7E /* RPXFlightLogViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPXFlightLogViewModel.swift; sourceTree = "<group>"; };
+		A0942A51D9F66D68337A8327 /* GlassView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlassView.swift; sourceTree = "<group>"; };
 		A0942B30E5E278F67B58C710 /* RPxRCModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxRCModel.swift; sourceTree = "<group>"; };
 		A0942BC1F415EA578B0244CE /* RPxBatteryViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxBatteryViewModel.swift; sourceTree = "<group>"; };
 		A0942C0DEE82FE4A5DE37BFE /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = RPxFlightBook/Base.lproj/Main.storyboard; sourceTree = SOURCE_ROOT; };
@@ -371,6 +375,8 @@
 				A0942C6881B3CE230F68F798 /* AlertView.swift */,
 				A0942025FC04F2EB2AD50B4E /* AlertWindow.swift */,
 				A0942233B6D6E405D2A10E57 /* NavigationController.swift */,
+				A0942A51D9F66D68337A8327 /* GlassView.swift */,
+				A09427D09B1F5845715B4CC2 /* GlassViewController.swift */,
 			);
 			path = UIToolKit;
 			sourceTree = "<group>";
@@ -1011,6 +1017,8 @@
 				7C8547F31C5575F8006C800B /* AlertView.swift in Sources */,
 				A0942C5B18191E7C995444F3 /* UIView+Inspectables.swift in Sources */,
 				A0942B6498775F18F4716367 /* NavigationController.swift in Sources */,
+				A094214F3A57A70CCA53F277 /* GlassView.swift in Sources */,
+				A0942E477FB3F53377DAEBF8 /* GlassViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

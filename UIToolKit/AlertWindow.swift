@@ -22,7 +22,7 @@ internal class AlertWindow: UIWindow {
         self.autoresizesSubviews = true
         self.opaque = false
 
-        self.rootViewController = UIViewController()
+        self.rootViewController = GlassViewController()
         self.hidden = false
     }
 
@@ -38,11 +38,9 @@ internal class AlertWindow: UIWindow {
                 completion: nil)
     }
 
-    override internal func hitTest(point: CGPoint, withEvent event: UIEvent?) -> UIView?
-    {
+    override internal func hitTest(point: CGPoint, withEvent event: UIEvent?) -> UIView? {
         var result = super.hitTest(point, withEvent: event)
-        if result == self
-        {
+        if result == self {
             result = nil
         }
         return result

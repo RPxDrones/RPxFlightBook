@@ -15,5 +15,9 @@ public class AlertView {
         AlertWindow.sharedInstance.present(self)
     }
 
-    internal let controller = UIAlertController()
+    internal let controller: UIAlertController = {
+        let controller = UIAlertController(title: "Title", message: "Message", preferredStyle: .Alert)
+        controller.addAction(UIAlertAction(title: "OK", style: .Default, handler: nil))
+        return controller
+    }()
 }
