@@ -18,7 +18,7 @@ PODS:
   - BlocksKit/UIKit (2.2.5):
     - BlocksKit/Core
     - BlocksKit/DynamicDelegate
-  - Bolts/Tasks (1.5.1)
+  - Bolts/Tasks (1.6.0)
   - CocoaLumberjack (2.2.0):
     - CocoaLumberjack/Default (= 2.2.0)
     - CocoaLumberjack/Extensions (= 2.2.0)
@@ -30,10 +30,10 @@ PODS:
   - CocoaLumberjack/Swift (2.2.0):
     - CocoaLumberjack/Extensions
   - COSTouchVisualizer (1.0.6)
-  - Crashlytics (3.4.1):
-    - Fabric (~> 1.6.0)
+  - Crashlytics (3.6.0):
+    - Fabric (~> 1.6.3)
   - Expecta (1.0.5)
-  - Fabric (1.6.1)
+  - Fabric (1.6.4)
   - FBDigitalFont (0.0.4)
   - Google-Mobile-Ads-SDK (7.6.0)
   - Lookback (1.1.4):
@@ -50,8 +50,8 @@ PODS:
   - mopub-ios-sdk (4.3.0):
     - mopub-ios-sdk/MoPubSDK (= 4.3.0)
   - mopub-ios-sdk/MoPubSDK (4.3.0)
-  - OCMock (3.2)
-  - Parse (1.11.0):
+  - OCMock (3.2.2)
+  - Parse (1.12.0):
     - Bolts/Tasks (~> 1.5)
   - PDKTZipArchive (0.3.5)
   - pop (1.0.8)
@@ -70,18 +70,19 @@ PODS:
   - Result (1.0.1)
   - Rex (0.9.0-alpha.4):
     - ReactiveCocoa (= 4.0.0-RC.1)
-  - SDWebImage (3.7.3):
-    - SDWebImage/Core (= 3.7.3)
-  - SDWebImage/Core (3.7.3)
-  - StylingKit (0.3.0):
-    - StylingKit/Main (= 0.3.0)
-  - StylingKit/Freestyle (0.3.0)
-  - StylingKit/Main (0.3.0):
+  - SDWebImage (3.7.5):
+    - SDWebImage/Core (= 3.7.5)
+  - SDWebImage/Core (3.7.5)
+  - StylingKit (0.4.0):
+    - StylingKit/Main (= 0.4.0)
+  - StylingKit/Freestyle (0.4.0)
+  - StylingKit/Main (0.4.0):
     - StylingKit/Freestyle
-  - StylingKitThemes (0.1.0):
-    - StylingKitThemes/Core (= 0.1.0)
-  - StylingKitThemes/Core (0.1.0)
+  - StylingKitThemes (0.1.1):
+    - StylingKitThemes/Core (= 0.1.1)
+  - StylingKitThemes/Core (0.1.1)
   - TLIndexPathTools (0.4.2)
+  - TPKeyboardAvoiding (1.2.11)
   - Tweaks (2.0.0)
   - VTAcknowledgementsViewController (0.17)
 
@@ -110,6 +111,7 @@ DEPENDENCIES:
   - StylingKit (from `./LibPods/StylingKit`)
   - StylingKitThemes (from `./LibPods/StylingKitThemes`)
   - TLIndexPathTools
+  - TPKeyboardAvoiding
   - Tweaks
   - VTAcknowledgementsViewController
 
@@ -133,20 +135,20 @@ CHECKOUT OPTIONS:
     :commit: 50948858dbe23b1f2a031651bafab4c60cda6da3
     :git: https://github.com/anton-matosov/MagicalRecord.git
   StylingKit:
-    :commit: ccb1e278f0decfa1159c5af46996411db8bddbe2
+    :commit: 5958e7eb320db2fd7e27a3982923e1781218722b
     :git: "./LibPods/StylingKit"
   StylingKitThemes:
-    :commit: 8efda6d7e69ed23ac6841f64f5c70142e1ef9fc2
+    :commit: 0f59f14ec19ef86245005af12aea0c9975eff388
     :git: "./LibPods/StylingKitThemes"
 
 SPEC CHECKSUMS:
   BlocksKit: 12a7974b6b58ecb620b4306f6e9a1842a6245265
-  Bolts: a12663244b1d3351c738882e71902fc74db54f64
+  Bolts: f52a250053bb517ca874523c3913776359ab3def
   CocoaLumberjack: 17fe8581f84914d5d7e6360f7c70022b173c3ae0
   COSTouchVisualizer: a398089327a6c02897823614d7447ccc97198997
-  Crashlytics: 41574a245bc6ae10c55d57f385ebd2004e5bee05
+  Crashlytics: e4e8d02914f2608fbc7bf42b1a7af838b0db67a2
   Expecta: e1c022fcd33910b6be89c291d2775b3fe27a89fe
-  Fabric: bf0ceb04e7c924090efc5f8c55e4fbcca189e0a0
+  Fabric: ed41fd62173c6bdea24ab02c9d7707161eabb750
   FBDigitalFont: 20a6c7d54b1302aa77facca9cd6be2bc4e3342d4
   Google-Mobile-Ads-SDK: 0290020329c61183c4685304264b73382bc49fb4
   Lookback: 9ab9027ff246d2dc5ce34be483f70e4a6718280b
@@ -154,18 +156,19 @@ SPEC CHECKSUMS:
   MagicalRecord: a29f08ef7700c697e718a2cfbf0e1cdff72322bf
   Masonry: 281802d04d787ea2973179ee8bcb50500579ede2
   mopub-ios-sdk: ef4aa305367b11c3bb465e9771e6622175049b03
-  OCMock: 28def049ef47f996b515a8eeea958be7ccab2dbb
-  Parse: 886af46a0a677402f6374bb97ac212e795f70afe
+  OCMock: 18c9b7e67d4c2770e95bb77a9cc1ae0c91fe3835
+  Parse: de2c52a9a1421b91ae7594ab8ce191afd184f19b
   PDKTZipArchive: 81c4824eb5587131e422fc58b92c043c4aa96466
   pop: bb773ae2c791ca2629de13b347e7a8b450fa6a57
   RDHCollectionViewGridLayout: 9a0a574d47335101a417acee7ab9cb030373641b
   ReactiveCocoa: 2b0f654beb7642b82cfd3fdb845205ae9889422c
   Result: caef80340451e1f07492fa1e89117f83613bce24
   Rex: c943bffc79db4a1df7edd00d3a0987abb4c941de
-  SDWebImage: 1d2b1a1efda1ade1b00b6f8498865f8ddedc8a84
-  StylingKit: fd7d1e424d2a258a953eadeac8682b126e6af49d
-  StylingKitThemes: 0774b5f1a6f31a526229e25b4c5eaaf5d8d32952
+  SDWebImage: 69c6303e3348fba97e03f65d65d4fbc26740f461
+  StylingKit: 27251582281026038d4170cda4ddbdbaeb054a91
+  StylingKitThemes: 3e48902420e1ef2cddd8b7deafcc0235a872de8e
   TLIndexPathTools: 4be862af907e9fcd5d3fd07fb62739173868b9dc
+  TPKeyboardAvoiding: e5ce146b313de063957bfa75a13f1e9b0ff18ab7
   Tweaks: 524fa47636cce3bf3a4d9156e980f10ae9480e81
   VTAcknowledgementsViewController: 6056f5f5e5ed995bbf0581bed6ddd29355ca9a80
 
