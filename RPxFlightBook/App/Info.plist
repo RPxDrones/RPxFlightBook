@@ -23,7 +23,7 @@
 	<key>Fabric</key>
 	<dict>
 		<key>APIKey</key>
-		<string>51db3113a7b45b06d4dbbf1271e4cc96a3c800c6</string>
+		<string>$(FABRIC_KEY)</string>
 		<key>Kits</key>
 		<array>
 			<dict>

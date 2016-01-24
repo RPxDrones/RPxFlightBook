@@ -1,0 +1,17 @@
+#! /bin/sh
+
+set -x
+
+FABRIC_KEY="debug-build"
+
+if [[ "${CONFIGURATION}" == "Release" ]]; then
+	FABRIC_KEY=51db3113a7b45b06d4dbbf1271e4cc96a3c800c6
+	FABRIC_SECRET=bd96d8c8d12aa9106edbed4b616e8aa39e2fccd1400e7b4b072c791a4f140784
+fi
+
+if [[ -n "${FABRIC_SECRET}" ]]; then
+	"${PODS_ROOT}/Fabric/run" ${FABRIC_KEY} ${FABRIC_SECRET}
+fi
+
+PLIST_BUDDY="/usr/libexec/PlistBuddy"
+${PLIST_BUDDY} -c "set Fabric:APIKey ${FABRIC_KEY}" "${TARGET_BUILD_DIR}/${INFOPLIST_PATH}"
