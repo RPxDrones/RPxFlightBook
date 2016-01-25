@@ -32,3 +32,20 @@
 //    title-alignment: bottom;
 //    title-edge-bottom-inset: 10pt;
 //}
+
+.tool-button {
+    text: "";
+    color: transparent;
+    background-color: transparent;
+    -ios-tint-color: transparent;
+
+    size: 44px 44px;
+}
+
+.tool-button.favicon {
+    background-image: url(Favicon_empty.svg);
+}
+
+.tool-button.favicon:selected {
+    background-image: url(Favicon_filled.svg);
+}

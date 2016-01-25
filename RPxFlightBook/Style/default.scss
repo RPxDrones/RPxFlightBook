@@ -7,8 +7,8 @@ stylingkit-config {
 
   parse-error-destination: console;
   //cache-styles: auto;
-  cache-styles: minimize-styling;
-  image-cache-count: 100;
+  cache-styles: auto; // minimize-styling cache-cells cache-images;
+  image-cache-count: 400;
   image-cache-size: 20971520; // 20MB
 }
 
