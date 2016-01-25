@@ -18,12 +18,7 @@ class RPxFlightBookViewController: UICollectionViewController {
 
         self.flightBook.doNothing();
 
-        let originalSize = self.flowLayout.itemSize
-        let bottomHeight = originalSize.height - (originalSize.width / 2) // very cell specific
-
         self.flowLayout.itemSize.width = self.view.frame.width;
-//        self.flowLayout.itemSize.height = self.flowLayout.itemSize.width / 2 + bottomHeight;
-
         self.flowLayout.estimatedItemSize = self.flowLayout.itemSize
     }
 
