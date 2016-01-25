@@ -15,6 +15,8 @@
 		7C50144D1BEDF883007FE5B7 /* Masonry.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C50144C1BEDF883007FE5B7 /* Masonry.framework */; };
 		7C8547F31C5575F8006C800B /* AlertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942C6881B3CE230F68F798 /* AlertView.swift */; };
 		7C8547F41C5575FC006C800B /* AlertWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942025FC04F2EB2AD50B4E /* AlertWindow.swift */; };
+		7C8548111C558542006C800B /* Favicon_filled.svg in Resources */ = {isa = PBXBuildFile; fileRef = 7C8548101C558542006C800B /* Favicon_filled.svg */; };
+		7C8548131C558556006C800B /* Favicon_empty.svg in Resources */ = {isa = PBXBuildFile; fileRef = 7C8548121C558556006C800B /* Favicon_empty.svg */; };
 		7C98F7151BB9347A0010F40F /* UIToolKit.h in Headers */ = {isa = PBXBuildFile; fileRef = 7C98F7141BB9347A0010F40F /* UIToolKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		7C98F71C1BB9347A0010F40F /* UIToolKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C98F7121BB9347A0010F40F /* UIToolKit.framework */; };
 		7C98F7231BB9347A0010F40F /* UIToolKitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C98F7221BB9347A0010F40F /* UIToolKitTests.swift */; };
@@ -168,6 +170,8 @@
 		7C5DB9751BC0A8E800FF394F /* tables.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = tables.scss; sourceTree = "<group>"; };
 		7C5DB9761BC0A8E800FF394F /* type.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = type.scss; sourceTree = "<group>"; };
 		7C5DB9771BC0A8E800FF394F /* variables.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = variables.scss; sourceTree = "<group>"; };
+		7C8548101C558542006C800B /* Favicon_filled.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = Favicon_filled.svg; sourceTree = "<group>"; };
+		7C8548121C558556006C800B /* Favicon_empty.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = Favicon_empty.svg; sourceTree = "<group>"; };
 		7C98F7121BB9347A0010F40F /* UIToolKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = UIToolKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C98F7141BB9347A0010F40F /* UIToolKit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIToolKit.h; sourceTree = "<group>"; };
 		7C98F7161BB9347A0010F40F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -360,6 +364,15 @@
 			path = RPxFlightBookUITests;
 			sourceTree = "<group>";
 		};
+		7C85480F1C558542006C800B /* Icons */ = {
+			isa = PBXGroup;
+			children = (
+				7C8548121C558556006C800B /* Favicon_empty.svg */,
+				7C8548101C558542006C800B /* Favicon_filled.svg */,
+			);
+			path = Icons;
+			sourceTree = "<group>";
+		};
 		7C98F7131BB9347A0010F40F /* UIToolKit */ = {
 			isa = PBXGroup;
 			children = (
@@ -459,6 +472,7 @@
 		A09429AA7C6E2B3A04C1B7E9 /* Style */ = {
 			isa = PBXGroup;
 			children = (
+				7C85480F1C558542006C800B /* Icons */,
 				7C5DB96F1BC0A8E800FF394F /* base.scss */,
 				7C5DB9701BC0A8E800FF394F /* buttons.scss */,
 				7C5DB9711BC0A8E800FF394F /* collections.scss */,
@@ -742,6 +756,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7C8548111C558542006C800B /* Favicon_filled.svg in Resources */,
+				7C8548131C558556006C800B /* Favicon_empty.svg in Resources */,
 				7C35ABD41BB681CF007F136A /* Assets.xcassets in Resources */,
 				A09420204D8F271824C1C1CD /* Settings.bundle in Resources */,
 				A094221AB16AE4450CF936BC /* LaunchScreen.storyboard in Resources */,
