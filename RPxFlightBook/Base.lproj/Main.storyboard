@@ -549,6 +549,16 @@
                                                 <constraint firstAttribute="width" secondItem="mjR-kd-ClO" secondAttribute="height" multiplier="1:1" id="2ej-nA-efF"/>
                                             </constraints>
                                         </imageView>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="3J6-0B-TXY" userLabel="v-separator">
+                                            <rect key="frame" x="160" y="15" width="1" height="130"/>
+                                            <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                            <constraints>
+                                                <constraint firstAttribute="width" constant="1" id="fVN-K2-FWX"/>
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="v-line"/>
+                                            </userDefinedRuntimeAttributes>
+                                        </view>
                                         <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qNs-1E-Dwf" userLabel="top-gradient">
                                             <rect key="frame" x="0.0" y="0.0" width="320" height="80"/>
                                             <color key="backgroundColor" white="0.36065995065789475" alpha="0.39461043074324326" colorSpace="calibratedWhite"/>
@@ -567,16 +577,6 @@
                                             </constraints>
                                             <userDefinedRuntimeAttributes>
                                                 <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="gradient bottom"/>
-                                            </userDefinedRuntimeAttributes>
-                                        </view>
-                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="3J6-0B-TXY" userLabel="v-separator">
-                                            <rect key="frame" x="160" y="15" width="1" height="130"/>
-                                            <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
-                                            <constraints>
-                                                <constraint firstAttribute="width" constant="1" id="fVN-K2-FWX"/>
-                                            </constraints>
-                                            <userDefinedRuntimeAttributes>
-                                                <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="v-line"/>
                                             </userDefinedRuntimeAttributes>
                                         </view>
                                         <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="rPI-kc-RZQ" userLabel="h-separator">
