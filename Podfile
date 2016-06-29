@@ -32,7 +32,6 @@ target 'RPxFlightBook' do
 
   # Google frameworks
   pod 'Firebase'
-  pod 'Google/Analytics'
   pod 'Google-Mobile-Ads-SDK', '~> 7.0'
 
   pod 'Fabric'
