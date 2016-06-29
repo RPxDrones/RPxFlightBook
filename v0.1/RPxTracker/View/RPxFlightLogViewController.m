@@ -2,7 +2,7 @@
 //  RPxFlightLogViewController.m
 //  RPxTracker
 //
-//  Created by Anton Matosov [CTR] on 6/9/15.
+//  Created by Anton Matosov on 6/9/15.
 //  Copyright (c) 2015 RPxCopter Team. All rights reserved.
 //
 

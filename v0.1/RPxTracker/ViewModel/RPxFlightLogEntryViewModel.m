@@ -1,5 +1,5 @@
 //
-// Created by Anton Matosov [CTR] on 5/31/15.
+// Created by Anton Matosov on 5/31/15.
 // Copyright (c) 2015 RPxCopter Team. All rights reserved.
 //
 
