@@ -25,7 +25,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
         StylingKit.sharedKit().startStyling();
 
-        print("Home director: {}", NSHomeDirectory())
+        print("Home director: {}", NSHomeDirectory(), terminator: "")
         MagicalRecord.setupCoreDataStackWithAutoMigratingSqliteStoreNamed("RPxFlightBookModel")
 
         Lookback.setupWithAppToken("G9bxjqRtxzebdAMtB")

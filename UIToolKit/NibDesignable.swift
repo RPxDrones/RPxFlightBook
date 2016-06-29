@@ -42,7 +42,7 @@ public class NibDesignable: UIView {
     /**
         Called to load the nib in setupNib().
 
-        :returns: UIView instance loaded from a nib file.
+        - returns: UIView instance loaded from a nib file.
     */
     public func loadNib() -> UIView {
         let bundle = NSBundle(forClass: self.dynamicType)
@@ -54,7 +54,7 @@ public class NibDesignable: UIView {
     /**
         Called in the default implementation of loadNib(). Default is class name.
 
-        :returns: Name of a single view nib file.
+        - returns: Name of a single view nib file.
     */
     public func nibName() -> String {
         return self.dynamicType.description().componentsSeparatedByString(".").last!
