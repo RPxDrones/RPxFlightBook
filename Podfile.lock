@@ -56,20 +56,6 @@ PODS:
   - PDKTZipArchive (0.3.5)
   - pop (1.0.8)
   - RDHCollectionViewGridLayout (1.2.2)
-  - ReactiveCocoa (4.0.0-RC.1):
-    - ReactiveCocoa/UI (= 4.0.0-RC.1)
-    - Result (~> 1.0)
-  - ReactiveCocoa/Core (4.0.0-RC.1):
-    - ReactiveCocoa/no-arc
-    - Result (~> 1.0)
-  - ReactiveCocoa/no-arc (4.0.0-RC.1):
-    - Result (~> 1.0)
-  - ReactiveCocoa/UI (4.0.0-RC.1):
-    - ReactiveCocoa/Core
-    - Result (~> 1.0)
-  - Result (1.0.1)
-  - Rex (0.9.0-alpha.4):
-    - ReactiveCocoa (= 4.0.0-RC.1)
   - SDWebImage (3.7.5):
     - SDWebImage/Core (= 3.7.5)
   - SDWebImage/Core (3.7.5)
@@ -105,8 +91,6 @@ DEPENDENCIES:
   - Parse
   - pop
   - RDHCollectionViewGridLayout
-  - ReactiveCocoa (~> 4.0.0-RC.1)
-  - Rex (~> 0.9-RC.1)
   - SDWebImage
   - StylingKit (from `./LibPods/StylingKit`)
   - StylingKitThemes (from `./LibPods/StylingKitThemes`)
@@ -161,9 +145,6 @@ SPEC CHECKSUMS:
   PDKTZipArchive: 81c4824eb5587131e422fc58b92c043c4aa96466
   pop: bb773ae2c791ca2629de13b347e7a8b450fa6a57
   RDHCollectionViewGridLayout: 9a0a574d47335101a417acee7ab9cb030373641b
-  ReactiveCocoa: 2b0f654beb7642b82cfd3fdb845205ae9889422c
-  Result: caef80340451e1f07492fa1e89117f83613bce24
-  Rex: c943bffc79db4a1df7edd00d3a0987abb4c941de
   SDWebImage: 69c6303e3348fba97e03f65d65d4fbc26740f461
   StylingKit: 27251582281026038d4170cda4ddbdbaeb054a91
   StylingKitThemes: 3e48902420e1ef2cddd8b7deafcc0235a872de8e

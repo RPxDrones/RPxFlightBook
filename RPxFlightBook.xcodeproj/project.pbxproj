@@ -8,9 +8,14 @@
 
 /* Begin PBXBuildFile section */
 		4DBC27FFD36B9650EAEFEF8D /* Pods_RPxFlightBook.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5AA14BB05F521C8158483F67 /* Pods_RPxFlightBook.framework */; };
+		7C2CD3F61D23AA20006BCD79 /* ReactiveCocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C2CD3F31D23AA1F006BCD79 /* ReactiveCocoa.framework */; };
+		7C2CD3F71D23AA20006BCD79 /* ReactiveCocoa.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7C2CD3F31D23AA1F006BCD79 /* ReactiveCocoa.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7C2CD3F81D23AA20006BCD79 /* Result.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C2CD3F41D23AA1F006BCD79 /* Result.framework */; };
+		7C2CD3F91D23AA20006BCD79 /* Result.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7C2CD3F41D23AA1F006BCD79 /* Result.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7C2CD3FA1D23AA20006BCD79 /* Rex.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C2CD3F51D23AA20006BCD79 /* Rex.framework */; };
+		7C2CD3FB1D23AA20006BCD79 /* Rex.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7C2CD3F51D23AA20006BCD79 /* Rex.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		7C35ABD41BB681CF007F136A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C35ABD31BB681CF007F136A /* Assets.xcassets */; };
 		7C35ABE21BB681CF007F136A /* RPxFlightBookTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C35ABE11BB681CF007F136A /* RPxFlightBookTests.swift */; };
-		7C5013FB1BEC64BC007FE5B7 /* Rex.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C5013FA1BEC64BC007FE5B7 /* Rex.framework */; settings = {ATTRIBUTES = (Required, ); }; };
 		7C5014361BEC941A007FE5B7 /* BlocksKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C5014351BEC941A007FE5B7 /* BlocksKit.framework */; };
 		7C50144D1BEDF883007FE5B7 /* Masonry.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C50144C1BEDF883007FE5B7 /* Masonry.framework */; };
 		7C8547F31C5575F8006C800B /* AlertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942C6881B3CE230F68F798 /* AlertView.swift */; };
@@ -133,7 +138,10 @@
 			dstSubfolderSpec = 10;
 			files = (
 				7C98F7281BB9347B0010F40F /* UIToolKit.framework in Embed Frameworks */,
+				7C2CD3F71D23AA20006BCD79 /* ReactiveCocoa.framework in Embed Frameworks */,
 				7CB904831C13997600C259E1 /* UtilsKit.framework in Embed Frameworks */,
+				7C2CD3FB1D23AA20006BCD79 /* Rex.framework in Embed Frameworks */,
+				7C2CD3F91D23AA20006BCD79 /* Result.framework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -150,6 +158,9 @@
 		7C22DBF31C16C3EA006F7A9F /* Pods-RPxFlightBookTests.release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Pods-RPxFlightBookTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-RPxFlightBookTests/Pods-RPxFlightBookTests.release.xcconfig"; sourceTree = "<group>"; };
 		7C22DBF41C16C3EA006F7A9F /* Pods-RPxFlightBookUITests.debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Pods-RPxFlightBookUITests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-RPxFlightBookUITests/Pods-RPxFlightBookUITests.debug.xcconfig"; sourceTree = "<group>"; };
 		7C22DBF51C16C3EA006F7A9F /* Pods-RPxFlightBookUITests.release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Pods-RPxFlightBookUITests.release.xcconfig"; path = "Pods/Target Support Files/Pods-RPxFlightBookUITests/Pods-RPxFlightBookUITests.release.xcconfig"; sourceTree = "<group>"; };
+		7C2CD3F31D23AA1F006BCD79 /* ReactiveCocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ReactiveCocoa.framework; path = Carthage/Build/iOS/ReactiveCocoa.framework; sourceTree = "<group>"; };
+		7C2CD3F41D23AA1F006BCD79 /* Result.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Result.framework; path = Carthage/Build/iOS/Result.framework; sourceTree = "<group>"; };
+		7C2CD3F51D23AA20006BCD79 /* Rex.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Rex.framework; path = Carthage/Build/iOS/Rex.framework; sourceTree = "<group>"; };
 		7C35ABC71BB681CF007F136A /* RPxFlightBook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RPxFlightBook.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C35ABD31BB681CF007F136A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		7C35ABDD1BB681CF007F136A /* RPxFlightBook.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RPxFlightBook.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -157,7 +168,6 @@
 		7C35ABE31BB681CF007F136A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.info; path = Info.plist; sourceTree = "<group>"; };
 		7C35ABEC1BB681CF007F136A /* RPxFlightBookUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RPxFlightBookUITests.swift; sourceTree = "<group>"; };
 		7C35ABEE1BB681CF007F136A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.info; path = Info.plist; sourceTree = "<group>"; };
-		7C5013FA1BEC64BC007FE5B7 /* Rex.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Rex.framework; path = "Pods/../build/Debug-iphoneos/Rex.framework"; sourceTree = "<group>"; };
 		7C5014351BEC941A007FE5B7 /* BlocksKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BlocksKit.framework; path = "Pods/../build/Debug-iphoneos/BlocksKit.framework"; sourceTree = "<group>"; };
 		7C50144C1BEDF883007FE5B7 /* Masonry.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Masonry.framework; path = "Pods/../build/Debug-iphoneos/Masonry.framework"; sourceTree = "<group>"; };
 		7C5014641BEE9EE1007FE5B7 /* RPxFlightBook.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RPxFlightBook.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -235,7 +245,10 @@
 			files = (
 				7CB904821C13997600C259E1 /* UtilsKit.framework in Frameworks */,
 				7C98F7271BB9347A0010F40F /* UIToolKit.framework in Frameworks */,
+				7C2CD3F81D23AA20006BCD79 /* Result.framework in Frameworks */,
 				4DBC27FFD36B9650EAEFEF8D /* Pods_RPxFlightBook.framework in Frameworks */,
+				7C2CD3FA1D23AA20006BCD79 /* Rex.framework in Frameworks */,
+				7C2CD3F61D23AA20006BCD79 /* ReactiveCocoa.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -261,7 +274,6 @@
 			files = (
 				7C50144D1BEDF883007FE5B7 /* Masonry.framework in Frameworks */,
 				7C5014361BEC941A007FE5B7 /* BlocksKit.framework in Frameworks */,
-				7C5013FB1BEC64BC007FE5B7 /* Rex.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -514,9 +526,11 @@
 		F685E89893EACA15FF563047 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				7C2CD3F31D23AA1F006BCD79 /* ReactiveCocoa.framework */,
+				7C2CD3F41D23AA1F006BCD79 /* Result.framework */,
+				7C2CD3F51D23AA20006BCD79 /* Rex.framework */,
 				7C50144C1BEDF883007FE5B7 /* Masonry.framework */,
 				7C5014351BEC941A007FE5B7 /* BlocksKit.framework */,
-				7C5013FA1BEC64BC007FE5B7 /* Rex.framework */,
 				7CC237E41BB935EC00520199 /* Pods.framework */,
 				49C2C9ECFBF8E61335B11928 /* Pods.framework */,
 				5AA14BB05F521C8158483F67 /* Pods_RPxFlightBook.framework */,
@@ -558,6 +572,7 @@
 				7C35ABC51BB681CF007F136A /* Resources */,
 				821CD2CAB11661641A0C06D0 /* Copy Pods Resources */,
 				7C5DB9871BC1D19E00FF394F /* Compile default.css */,
+				7C2CD3FC1D23AA3E006BCD79 /* Carthage workaround */,
 				7C35ABC41BB681CF007F136A /* Frameworks */,
 				DB5F39A4BFD5AFC39B0B81FD /* Embed Pods Frameworks */,
 				7C4C9E641BB932E6008D1E64 /* Embed Frameworks */,
@@ -857,6 +872,23 @@
 			shellPath = /bin/sh;
 			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-RPxFlightBookTests/Pods-RPxFlightBookTests-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
+		};
+		7C2CD3FC1D23AA3E006BCD79 /* Carthage workaround */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/Carthage/Build/iOS/ReactiveCocoa.framework",
+				"$(SRCROOT)/Carthage/Build/iOS/Result.framework",
+				"$(SRCROOT)/Carthage/Build/iOS/Rex.framework",
+			);
+			name = "Carthage workaround";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/usr/local/bin/carthage copy-frameworks";
 		};
 		7C5014501BEE05A3007FE5B7 /* Select AppIcon */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -1221,6 +1253,7 @@
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)/Pods/LookbackSafe/lookback/Safe",
+					"$(PROJECT_DIR)/Carthage/Build/iOS",
 				);
 				INFOPLIST_FILE = RPxFlightBook/App/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
@@ -1239,6 +1272,7 @@
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)/Pods/LookbackSafe/lookback/Safe",
+					"$(PROJECT_DIR)/Carthage/Build/iOS",
 				);
 				INFOPLIST_FILE = RPxFlightBook/App/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
