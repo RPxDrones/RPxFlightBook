@@ -928,7 +928,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "PATH=/usr/local/bin:$PATH\n\nsass ${SRCROOT}/RPxFlightBook/Style/default.scss ${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/default.css";
+			shellScript = "eval \"$(rbenv init -)\"\nPATH=/usr/local/bin:$(gem path sass)/bin:$PATH\n\nsass ${SRCROOT}/RPxFlightBook/Style/default.scss ${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/default.css";
 		};
 		7CA966A01C2F8AE0008DBA93 /* Fabric run */ = {
 			isa = PBXShellScriptBuildPhase;
