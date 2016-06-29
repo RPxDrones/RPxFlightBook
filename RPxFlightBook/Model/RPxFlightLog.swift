@@ -39,8 +39,8 @@ class RPxFlightLog : NSObject {
         let model = RPxRCModel.createSampleModelInContext(localContext)
         let battery = RPxBattery.createSampleBatteryInContext(localContext)
         battery.addModelsObject(model)
-        var i = 7
-        while --i > 0 {
+
+        for _ in 0...7  {
             let record = RPxFlightLogRecord(managedObjectContext:localContext)
             record.battery = battery
             record.model = model

@@ -1,6 +1,7 @@
 import Foundation
 import MagicalRecord
 import ReactiveCocoa
+import Result
 
 class RPxStopwatchViewModel {
     var stopwatch = RPxStopwatch()

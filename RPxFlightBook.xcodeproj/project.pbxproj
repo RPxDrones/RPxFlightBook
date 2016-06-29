@@ -14,6 +14,9 @@
 		7C2CD3F91D23AA20006BCD79 /* Result.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7C2CD3F41D23AA1F006BCD79 /* Result.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		7C2CD3FA1D23AA20006BCD79 /* Rex.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C2CD3F51D23AA20006BCD79 /* Rex.framework */; };
 		7C2CD3FB1D23AA20006BCD79 /* Rex.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7C2CD3F51D23AA20006BCD79 /* Rex.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7C2CD3FD1D23AC5C006BCD79 /* Rex.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C2CD3F51D23AA20006BCD79 /* Rex.framework */; };
+		7C2CD3FE1D23AC7B006BCD79 /* ReactiveCocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C2CD3F31D23AA1F006BCD79 /* ReactiveCocoa.framework */; };
+		7C2CD3FF1D23AC7B006BCD79 /* Result.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C2CD3F41D23AA1F006BCD79 /* Result.framework */; };
 		7C35ABD41BB681CF007F136A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C35ABD31BB681CF007F136A /* Assets.xcassets */; };
 		7C35ABE21BB681CF007F136A /* RPxFlightBookTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C35ABE11BB681CF007F136A /* RPxFlightBookTests.swift */; };
 		7C5014361BEC941A007FE5B7 /* BlocksKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C5014351BEC941A007FE5B7 /* BlocksKit.framework */; };
@@ -274,6 +277,9 @@
 			files = (
 				7C50144D1BEDF883007FE5B7 /* Masonry.framework in Frameworks */,
 				7C5014361BEC941A007FE5B7 /* BlocksKit.framework in Frameworks */,
+				7C2CD3FD1D23AC5C006BCD79 /* Rex.framework in Frameworks */,
+				7C2CD3FE1D23AC7B006BCD79 /* ReactiveCocoa.framework in Frameworks */,
+				7C2CD3FF1D23AC7B006BCD79 /* Result.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1349,6 +1355,7 @@
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)/build/Debug-iphoneos",
+					"$(PROJECT_DIR)/Carthage/Build/iOS",
 				);
 				INFOPLIST_FILE = UIToolKit/Info.plist;
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
@@ -1375,6 +1382,7 @@
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)/build/Debug-iphoneos",
+					"$(PROJECT_DIR)/Carthage/Build/iOS",
 				);
 				INFOPLIST_FILE = UIToolKit/Info.plist;
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
