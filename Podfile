@@ -30,12 +30,14 @@ target 'RPxFlightBook' do
   # Presentation
   pod 'COSTouchVisualizer'
 
+  # Google frameworks
   pod 'Firebase'
+  pod 'Google/Analytics'
+  pod 'Google-Mobile-Ads-SDK', '~> 7.0'
 
   pod 'Fabric'
   pod 'Crashlytics'
   pod 'mopub-ios-sdk'
-  pod 'Google-Mobile-Ads-SDK', '~> 7.0'
 
   pod 'VTAcknowledgementsViewController'
 
