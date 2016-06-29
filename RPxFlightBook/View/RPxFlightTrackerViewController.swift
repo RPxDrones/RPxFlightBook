@@ -32,8 +32,8 @@ class RPxFlightTimerViewController: UIViewController {
         self.pauseTimer.rex_title <~ self.viewModel.pauseResumeTitle
 
         self.startTimer.rex_hidden <~ self.viewModel.hasDataToSave
-        self.topControlsArea.rex_visible <~ self.viewModel.hasDataToSave
-        self.saveLogRecord.rex_visible <~ self.viewModel.hasDataToSave
+        self.topControlsArea.rex_visibleAnimated <~ self.viewModel.hasDataToSave
+        self.saveLogRecord.rex_visibleAnimated <~ self.viewModel.hasDataToSave
 
         self.startTimer.rex_pressed.value = CocoaAction(self.viewModel.startAction, input: Void())
         self.pauseTimer.rex_pressed.value = CocoaAction(self.viewModel.pauseOrResumeAction, input: Void())
