@@ -30,6 +30,8 @@ target 'RPxFlightBook' do
   # Presentation
   pod 'COSTouchVisualizer'
 
+  pod 'Firebase'
+
   pod 'Fabric'
   pod 'Crashlytics'
   pod 'mopub-ios-sdk'

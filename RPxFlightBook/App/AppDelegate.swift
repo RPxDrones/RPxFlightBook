@@ -32,6 +32,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         Lookback.sharedLookback().shakeToRecord = true
         Lookback.sharedLookback().feedbackBubbleVisible = false
 
+        FIRApp.configure()
 //        dispatch_after(dispatch_time(DISPATCH_TIME_NOW, Int64(3 * Double(NSEC_PER_SEC))), dispatch_get_main_queue()) {
 //            Crashlytics.sharedInstance().crash()
 //        }
