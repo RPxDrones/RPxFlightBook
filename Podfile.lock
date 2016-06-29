@@ -18,7 +18,6 @@ PODS:
   - BlocksKit/UIKit (2.2.5):
     - BlocksKit/Core
     - BlocksKit/DynamicDelegate
-  - Bolts/Tasks (1.6.0)
   - CocoaLumberjack (2.2.0):
     - CocoaLumberjack/Default (= 2.2.0)
     - CocoaLumberjack/Extensions (= 2.2.0)
@@ -51,8 +50,6 @@ PODS:
     - mopub-ios-sdk/MoPubSDK (= 4.3.0)
   - mopub-ios-sdk/MoPubSDK (4.3.0)
   - OCMock (3.2.2)
-  - Parse (1.12.0):
-    - Bolts/Tasks (~> 1.5)
   - PDKTZipArchive (0.3.5)
   - pop (1.0.8)
   - RDHCollectionViewGridLayout (1.2.2)
@@ -88,7 +85,6 @@ DEPENDENCIES:
   - Masonry
   - mopub-ios-sdk
   - OCMock
-  - Parse
   - pop
   - RDHCollectionViewGridLayout
   - SDWebImage
@@ -127,7 +123,6 @@ CHECKOUT OPTIONS:
 
 SPEC CHECKSUMS:
   BlocksKit: 12a7974b6b58ecb620b4306f6e9a1842a6245265
-  Bolts: f52a250053bb517ca874523c3913776359ab3def
   CocoaLumberjack: 17fe8581f84914d5d7e6360f7c70022b173c3ae0
   COSTouchVisualizer: a398089327a6c02897823614d7447ccc97198997
   Crashlytics: e4e8d02914f2608fbc7bf42b1a7af838b0db67a2
@@ -141,7 +136,6 @@ SPEC CHECKSUMS:
   Masonry: 281802d04d787ea2973179ee8bcb50500579ede2
   mopub-ios-sdk: ef4aa305367b11c3bb465e9771e6622175049b03
   OCMock: 18c9b7e67d4c2770e95bb77a9cc1ae0c91fe3835
-  Parse: de2c52a9a1421b91ae7594ab8ce191afd184f19b
   PDKTZipArchive: 81c4824eb5587131e422fc58b92c043c4aa96466
   pop: bb773ae2c791ca2629de13b347e7a8b450fa6a57
   RDHCollectionViewGridLayout: 9a0a574d47335101a417acee7ab9cb030373641b

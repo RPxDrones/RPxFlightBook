@@ -22,7 +22,6 @@ target 'RPxFlightBook' do
   # Facebook kits
   pod 'pop'
   pod 'Tweaks'
-  pod 'Parse'
 
   # Screen recording
   pod 'Lookback', :configurations => ['Debug']
