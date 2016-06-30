@@ -31,7 +31,7 @@ class RPxFlightTimerViewController: UIViewController {
         self.timeLabel.rex_text <~ self.viewModel.currentTime
         self.pauseTimer.rex_title <~ self.viewModel.pauseResumeTitle
 
-        self.startTimer.rex_hidden <~ self.viewModel.hasDataToSave
+        self.startTimer.rex_hiddenAnimated <~ self.viewModel.hasDataToSave
         self.topControlsArea.rex_visibleAnimated <~ self.viewModel.hasDataToSave
         self.saveLogRecord.rex_visibleAnimated <~ self.viewModel.hasDataToSave
 

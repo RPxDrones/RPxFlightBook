@@ -14,32 +14,18 @@ extension UIView {
     }
 
     public var rex_visibleAnimated: MutableProperty<Bool> {
-        return associatedProperty(self, key: &visibleAnimated,
-                initial: {
-                    (view) in
-                    !view.hidden
-                },
-                setter: {
-                    (view, visible) in
+        return associatedProperty(self, key: &visibleAnimated, initial: { !$0.hidden }, setter: { $0.rex_setVisibleAnimated($1) })
+    }
 
-                    if (visible) {
-                        view.hidden = false
-                        view.alpha = 0.0
-                    }
+    public var rex_hiddenAnimated: MutableProperty<Bool> {
+        return associatedProperty(self, key: &hiddenAnimated, initial: { $0.hidden }, setter: { $0.rex_setVisibleAnimated(!$1) })
+    }
 
-                    UIView.animateWithDuration(0.3,
-                            delay: 0,
-                            options: .BeginFromCurrentState,
-                            animations: {
-                                view.alpha = visible ? 1.0 : 0.0
-                            },
-                            completion: { (completed) in
-                                if (completed && !visible)
-                                {
-                                    view.hidden = true
-                                }
-                            })
-                })
+    private func rex_setVisibleAnimated(visible : Bool) -> Void {
+        UIView.animateWithDuration(0.3) {
+            self.alpha = visible ? 1.0 : 0.0
+            self.hidden = !visible;
+        }
     }
 }
 
