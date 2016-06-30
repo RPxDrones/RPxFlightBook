@@ -25,6 +25,7 @@ class RPxStopwatchViewModel {
         self.stopped <~ self.stopwatch.stopped
 
         self.pauseResumeTitle <~ self.running.producer.map {
+//            $0 ? "\u{23F8}" : "\u{25B6}"
             $0 ? "Pause" : "Resume"
         }
 
