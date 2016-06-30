@@ -12,6 +12,9 @@
 		7C35ABE21BB681CF007F136A /* RPxFlightBookTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C35ABE11BB681CF007F136A /* RPxFlightBookTests.swift */; };
 		7C5014361BEC941A007FE5B7 /* BlocksKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C5014351BEC941A007FE5B7 /* BlocksKit.framework */; };
 		7C50144D1BEDF883007FE5B7 /* Masonry.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C50144C1BEDF883007FE5B7 /* Masonry.framework */; };
+		7C576F781D25E67000C32614 /* ReactiveCocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C576F771D25E67000C32614 /* ReactiveCocoa.framework */; };
+		7C576F7A1D25E67500C32614 /* Rex.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C576F791D25E67500C32614 /* Rex.framework */; };
+		7C576F7C1D25E67E00C32614 /* CocoaLumberjack.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C576F7B1D25E67E00C32614 /* CocoaLumberjack.framework */; };
 		7C8547F31C5575F8006C800B /* AlertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942C6881B3CE230F68F798 /* AlertView.swift */; };
 		7C8547F41C5575FC006C800B /* AlertWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942025FC04F2EB2AD50B4E /* AlertWindow.swift */; };
 		7C8548111C558542006C800B /* Favicon_filled.svg in Resources */ = {isa = PBXBuildFile; fileRef = 7C8548101C558542006C800B /* Favicon_filled.svg */; };
@@ -160,6 +163,9 @@
 		7C5014351BEC941A007FE5B7 /* BlocksKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BlocksKit.framework; path = "Pods/../build/Debug-iphoneos/BlocksKit.framework"; sourceTree = "<group>"; };
 		7C50144C1BEDF883007FE5B7 /* Masonry.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Masonry.framework; path = "Pods/../build/Debug-iphoneos/Masonry.framework"; sourceTree = "<group>"; };
 		7C5014641BEE9EE1007FE5B7 /* RPxFlightBook.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RPxFlightBook.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7C576F771D25E67000C32614 /* ReactiveCocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ReactiveCocoa.framework; path = "Pods/../build/Debug-iphoneos/ReactiveCocoa.framework"; sourceTree = "<group>"; };
+		7C576F791D25E67500C32614 /* Rex.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Rex.framework; path = "Pods/../build/Debug-iphoneos/Rex.framework"; sourceTree = "<group>"; };
+		7C576F7B1D25E67E00C32614 /* CocoaLumberjack.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CocoaLumberjack.framework; path = "Pods/../build/Debug-iphoneos/CocoaLumberjack.framework"; sourceTree = "<group>"; };
 		7C5DB96F1BC0A8E800FF394F /* base.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = base.scss; sourceTree = "<group>"; };
 		7C5DB9701BC0A8E800FF394F /* buttons.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = buttons.scss; sourceTree = "<group>"; };
 		7C5DB9711BC0A8E800FF394F /* collections.scss */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.scss; path = collections.scss; sourceTree = "<group>"; };
@@ -259,6 +265,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7C576F7C1D25E67E00C32614 /* CocoaLumberjack.framework in Frameworks */,
+				7C576F7A1D25E67500C32614 /* Rex.framework in Frameworks */,
+				7C576F781D25E67000C32614 /* ReactiveCocoa.framework in Frameworks */,
 				7C50144D1BEDF883007FE5B7 /* Masonry.framework in Frameworks */,
 				7C5014361BEC941A007FE5B7 /* BlocksKit.framework in Frameworks */,
 			);
@@ -514,6 +523,9 @@
 		F685E89893EACA15FF563047 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				7C576F7B1D25E67E00C32614 /* CocoaLumberjack.framework */,
+				7C576F791D25E67500C32614 /* Rex.framework */,
+				7C576F771D25E67000C32614 /* ReactiveCocoa.framework */,
 				7C50144C1BEDF883007FE5B7 /* Masonry.framework */,
 				7C5014351BEC941A007FE5B7 /* BlocksKit.framework */,
 				7CC237E41BB935EC00520199 /* Pods.framework */,
