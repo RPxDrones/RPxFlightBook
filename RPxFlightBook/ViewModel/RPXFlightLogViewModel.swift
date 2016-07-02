@@ -12,7 +12,7 @@ class RPxFlightLogViewModel {
     var groupButtonTitle = MutableProperty<NSString>("")
     var deleteAllButtonTitle = MutableProperty<NSString>("")
 
-    private var model = RPxFlightLog()
+    private var model = FlightLogCoreDataStore()
 
     init() {
         self.model.records.producer.start {

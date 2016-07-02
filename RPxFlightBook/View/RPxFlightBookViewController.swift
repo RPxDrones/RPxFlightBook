@@ -10,13 +10,11 @@ import UIToolKit
 
 class RPxFlightBookViewController: UICollectionViewController {
 
-    private lazy var flightBook = RPxFlightLog()
+    private lazy var flightBook = FlightLogCoreDataStore()
     @IBOutlet weak var flowLayout: UICollectionViewFlowLayout!
 
     override func viewWillAppear(animated: Bool) {
         super.viewWillAppear(animated)
-
-        self.flightBook.doNothing();
 
         self.flowLayout.itemSize.width = self.view.frame.width;
         self.flowLayout.estimatedItemSize = self.flowLayout.itemSize

@@ -21,7 +21,7 @@ extension UIView {
         return associatedProperty(self, key: &hiddenAnimated, initial: { $0.hidden }, setter: { $0.rex_setVisibleAnimated(!$1) })
     }
 
-    private func rex_setVisibleAnimated(visible : Bool) -> Void {
+    private func rex_setVisibleAnimated(visible : Bool) {
         UIView.animateWithDuration(0.3) {
             self.alpha = visible ? 1.0 : 0.0
             self.hidden = !visible;
