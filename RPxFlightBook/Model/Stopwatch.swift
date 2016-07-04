@@ -7,7 +7,7 @@ import Foundation
 import BlocksKit
 import ReactiveCocoa
 
-internal struct RPxStopwatch {
+internal struct Stopwatch {
     private(set) internal var startTime = MutableProperty<NSDate?>(nil)
     private(set) internal var timeElapsed = MutableProperty<NSTimeInterval>(0)
     private(set) internal var running = MutableProperty(false)
@@ -19,6 +19,11 @@ internal struct RPxStopwatch {
 
     private var timer: NSTimer? = nil
     private var lastUpdate: NSDate? = nil
+
+    init () {}
+    init (timeElapsed: NSTimeInterval) {
+        self.timeElapsed.value = timeElapsed
+    }
 
     mutating func startOrPause() {
         if (self.running.value) {

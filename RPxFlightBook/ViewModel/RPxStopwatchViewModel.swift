@@ -4,7 +4,7 @@ import ReactiveCocoa
 import Result
 
 class RPxStopwatchViewModel {
-    var stopwatch = RPxStopwatch()
+    var stopwatch = Stopwatch()
 
     typealias ButtonAction = Action<Void, Void, NoError>
 

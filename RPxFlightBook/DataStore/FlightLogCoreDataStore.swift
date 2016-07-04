@@ -9,7 +9,7 @@ import ReactiveCocoa
 
 class FlightLogCoreDataStore: FlightLogDataStore {
 
-    var records = MutableProperty<[RPxFlightLogRecord]>([RPxFlightLogRecord]())
+    var records = MutableProperty([FlightLogRecord]())
 
     init() {
         NSNotificationCenter.defaultCenter().addObserverForName(NSManagedObjectContextObjectsDidChangeNotification,
@@ -31,7 +31,21 @@ class FlightLogCoreDataStore: FlightLogDataStore {
     }
 
     func fetchAllRecords() {
-        self.records.value = RPxFlightLogRecord.MR_findAllSortedBy("startTime", ascending: false) as! [RPxFlightLogRecord]
+        let flightRecordsData = RPxFlightLogRecord.MR_findAllSortedBy("startTime", ascending: false) as! [RPxFlightLogRecord]
+
+        var result = [FlightLogRecord]()
+        for record in flightRecordsData {
+
+            let model = RCModel(name: record.model!.name!, image: record.model!.image)
+            let battery = Battery(name: record.battery!.name!, capacity: record.battery!.capacity!.integerValue, image: record.battery!.image)
+            let logRecord = FlightLogRecord(model: model, battery: battery, stopwatch: Stopwatch());
+
+            logRecord.startTime = record.startTime!;
+            logRecord.duration = record.duration!.doubleValue;
+
+
+            result.append(logRecord)
+        }
     }
 
     func pupulateWithTestData() {

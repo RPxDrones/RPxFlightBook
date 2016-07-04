@@ -7,7 +7,7 @@ import Foundation
 
 class FlightLogRecord: Hashable {
 
-    init(model: RCModel, battery: Battery, stopwatch: RPxStopwatch) {
+    init(model: RCModel, battery: Battery, stopwatch: Stopwatch) {
         self.model = model
         self.battery = battery
         self.startTime = stopwatch.startTime.value!
