@@ -967,7 +967,7 @@
         </scene>
     </scenes>
     <resources>
-        <image name="Battery Palaroid" width="233" height="242"/>
+        <image name="BatteryPlaceholder" width="233" height="242"/>
         <image name="iconFlightLog" width="29" height="31"/>
         <image name="iconStopwatch" width="24" height="31"/>
     </resources>
