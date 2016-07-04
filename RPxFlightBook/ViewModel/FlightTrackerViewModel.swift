@@ -85,11 +85,11 @@ class FlightTrackerViewModel {
             self.stopwatch.pause()
             var stopwatch = self.stopwatch
 
-            let record = FlightLogRecord(model: self.rcModelViewModel!.model!,
+            let record = FlightBookRecord(model: self.rcModelViewModel!.model!,
                     battery: self.batteryViewModel!.battery!,
                     stopwatch: stopwatch)
 
-            return GlobalDataStore.flightLog!.saveRecord(record).on(completed: {
+            return GlobalDataStore.flightBook!.saveRecord(record).on(completed: {
                 self.reset()
             })
         }

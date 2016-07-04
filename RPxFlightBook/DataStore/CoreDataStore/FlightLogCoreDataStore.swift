@@ -8,9 +8,9 @@ import MagicalRecord
 import ReactiveCocoa
 import Result
 
-class FlightLogCoreDataStore: FlightLogDataStore {
+class FlightBookCoreDataStore: FlightBookDataStore {
 
-    var records = MutableProperty([FlightLogRecord]())
+    var records = MutableProperty([FlightBookRecord]())
 
     init() {
         NSNotificationCenter.defaultCenter().addObserverForName(NSManagedObjectContextObjectsDidChangeNotification,
@@ -34,12 +34,12 @@ class FlightLogCoreDataStore: FlightLogDataStore {
     func fetchAllRecords() {
         let flightRecordsData = RPxFlightLogRecord.MR_findAllSortedBy("startTime", ascending: false) as! [RPxFlightLogRecord]
 
-        var result = [FlightLogRecord]()
+        var result = [FlightBookRecord]()
         for record in flightRecordsData {
 
             let model = RCModel(name: record.model!.name!, image: record.model!.image)
             let battery = Battery(name: record.battery!.name!, capacity: record.battery!.capacity!.integerValue, image: record.battery!.image)
-            let logRecord = FlightLogRecord(model: model,
+            let logRecord = FlightBookRecord(model: model,
                     battery: battery,
                     stopwatch: Stopwatch(startTime: record.startTime!, timeElapsed: record.duration!.doubleValue));
 
@@ -51,7 +51,7 @@ class FlightLogCoreDataStore: FlightLogDataStore {
         }
     }
 
-    func saveRecord(record: FlightLogRecord) -> SignalProducer<Void, NoError> {
+    func saveRecord(record: FlightBookRecord) -> SignalProducer<Void, NoError> {
 
         return SignalProducer {
             observer, disposable in

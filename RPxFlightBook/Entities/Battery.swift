@@ -20,7 +20,7 @@ class Battery: Entity, Hashable {
     var purchaseDate: NSDate? = nil
 
     var models: Set<RCModel>?
-    var logRecords: Set<FlightLogRecord>?
+    var logRecords: Set<FlightBookRecord>?
 
     var hashValue: Int {
         // Error: expression was too complex to be solved in reasonable time; consider breaking up the expression into distinct sub-expressions

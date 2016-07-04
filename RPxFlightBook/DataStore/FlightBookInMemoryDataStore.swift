@@ -8,8 +8,8 @@ import Foundation
 import ReactiveCocoa
 import Result
 
-class FlightLogInMemoryDataStore: FlightLogDataStore {
-    var records = MutableProperty([FlightLogRecord]())
+class FlightBookInMemoryDataStore: FlightBookDataStore {
+    var records = MutableProperty([FlightBookRecord]())
 
     init () {
         fetchAllRecords()
@@ -19,7 +19,7 @@ class FlightLogInMemoryDataStore: FlightLogDataStore {
         self.pupulateWithTestData()
     }
 
-    func saveRecord(record: FlightLogRecord) -> SignalProducer<Void, NoError> {
+    func saveRecord(record: FlightBookRecord) -> SignalProducer<Void, NoError> {
 
         return SignalProducer {
             observer, _ in

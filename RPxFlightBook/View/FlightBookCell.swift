@@ -6,7 +6,7 @@
 import Foundation
 import UIToolKit
 
-class RPxFlightBookCell: UICollectionViewCell {
+class FlightBookCell: UICollectionViewCell {
     @IBOutlet weak var copterImageView: UIImageView!
     @IBOutlet weak var batteryImageView: UIImageView!
     @IBOutlet weak var title: UILabel!

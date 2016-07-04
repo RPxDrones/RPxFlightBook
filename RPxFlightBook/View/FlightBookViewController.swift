@@ -8,9 +8,9 @@ import ReactiveCocoa
 import Rex
 import UIToolKit
 
-class RPxFlightBookViewController: UICollectionViewController {
+class FlightBookViewController: UICollectionViewController {
 
-    private lazy var flightBook = GlobalDataStore.flightLog!
+    private lazy var flightBook = GlobalDataStore.flightBook!
     @IBOutlet weak var flowLayout: UICollectionViewFlowLayout!
 
     override func viewWillAppear(animated: Bool) {
@@ -33,7 +33,7 @@ class RPxFlightBookViewController: UICollectionViewController {
     }
 
     override func collectionView(collectionView: UICollectionView, cellForItemAtIndexPath indexPath: NSIndexPath) -> UICollectionViewCell {
-        let cell = collectionView.dequeueReusableCellWithReuseIdentifier("cell", forIndexPath: indexPath) as! RPxFlightBookCell
+        let cell = collectionView.dequeueReusableCellWithReuseIdentifier("cell", forIndexPath: indexPath) as! FlightBookCell
 
         return cell
     }

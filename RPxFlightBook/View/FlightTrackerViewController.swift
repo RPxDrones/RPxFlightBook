@@ -8,7 +8,7 @@ import ReactiveCocoa
 import Rex
 import UIToolKit
 
-class RPxFlightTimerViewController: UIViewController {
+class FlightTrackerViewController: UIViewController {
 
     @IBOutlet weak var timeLabel: UILabel!
     @IBOutlet weak var startTimer: UIButton!

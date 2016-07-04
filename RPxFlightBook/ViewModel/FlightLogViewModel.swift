@@ -12,10 +12,10 @@ class FlightLogViewModel {
     var groupButtonTitle = MutableProperty<NSString>("")
     var deleteAllButtonTitle = MutableProperty<NSString>("")
 
-    private var model : FlightLogDataStore
+    private var model : FlightBookDataStore
 
     init() {
-        self.model = GlobalDataStore.flightLog!
+        self.model = GlobalDataStore.flightBook!
 
         self.model.records.producer.start {
             records in

@@ -3,7 +3,7 @@ import Foundation
 @objc(RPxFlightLogRecord)
 public class RPxFlightLogRecord: _RPxFlightLogRecord {
 
-    func setup(withRecord record: FlightLogRecord) {
+    func setup(withRecord record: FlightBookRecord) {
         self.model = RPxRCModel(managedObjectContext: self.managedObjectContext)
         self.model!.setup(withModel: record.model)
 

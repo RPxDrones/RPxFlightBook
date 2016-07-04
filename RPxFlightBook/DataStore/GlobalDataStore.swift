@@ -6,5 +6,5 @@
 import Foundation
 
 class GlobalDataStore {
-    static var flightLog : FlightLogDataStore?
+    static var flightBook: FlightBookDataStore?
 }

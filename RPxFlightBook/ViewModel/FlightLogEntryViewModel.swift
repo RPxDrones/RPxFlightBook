@@ -7,7 +7,7 @@ class FlightLogEntryViewModel {
     var startDateTime: String
     var durationTime: String
 
-    init(record: FlightLogRecord) {
+    init(record: FlightBookRecord) {
         self.batteryImage = record.battery.image
         self.modelImage = record.model.image
         self.startDateTime = Formatters.sharedInstance.formatDateTime(record.startTime)

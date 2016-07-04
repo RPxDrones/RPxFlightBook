@@ -5,7 +5,7 @@
 
 import Foundation
 
-class FlightLogRecord: Entity, Hashable {
+class FlightBookRecord: Entity, Hashable {
 
     init(model: RCModel, battery: Battery, stopwatch: Stopwatch) {
         self.model = model
@@ -27,7 +27,7 @@ class FlightLogRecord: Entity, Hashable {
     }
 }
 
-func ==(lhs: FlightLogRecord, rhs: FlightLogRecord) -> Bool {
+func ==(lhs: FlightBookRecord, rhs: FlightBookRecord) -> Bool {
     return lhs.duration == rhs.duration &&
             lhs.startTime == rhs.startTime &&
             lhs.battery == rhs.battery &&

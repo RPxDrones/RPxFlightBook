@@ -17,7 +17,7 @@ class RCModel: Entity, Hashable {
     var purchaseDate: NSDate?
 
     var batteries: Set<Battery>?
-    var logRecords: Set<FlightLogRecord>?
+    var logRecords: Set<FlightBookRecord>?
 
     var hashValue: Int {
         return (self.image?.hashValue)! ^
