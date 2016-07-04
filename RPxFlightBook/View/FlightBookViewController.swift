@@ -10,7 +10,7 @@ import UIToolKit
 
 class RPxFlightBookViewController: UICollectionViewController {
 
-    private lazy var flightBook = FlightLogCoreDataStore()
+    private lazy var flightBook = GlobalDataStore.flightLog!
     @IBOutlet weak var flowLayout: UICollectionViewFlowLayout!
 
     override func viewWillAppear(animated: Bool) {
@@ -29,7 +29,7 @@ class RPxFlightBookViewController: UICollectionViewController {
     }
 
     override func collectionView(collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int {
-        return flightBook.records.value.count
+        return self.flightBook.records.value.count
     }
 
     override func collectionView(collectionView: UICollectionView, cellForItemAtIndexPath indexPath: NSIndexPath) -> UICollectionViewCell {

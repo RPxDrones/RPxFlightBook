@@ -37,7 +37,6 @@
 		7CB904831C13997600C259E1 /* UtilsKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 7CB9046D1C13997600C259E1 /* UtilsKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		7CBD3CD91C139A86001EBB11 /* RuntimeConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CBD3CD81C139A86001EBB11 /* RuntimeConfig.swift */; };
 		A09420204D8F271824C1C1CD /* Settings.bundle in Resources */ = {isa = PBXBuildFile; fileRef = A0942350710EEBF137431C44 /* Settings.bundle */; };
-		A0942038A4450567154AC206 /* FlightLogCoreDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942ADF472ABF0565C446F5 /* FlightLogCoreDataStore.swift */; };
 		A0942038ACD57CF854255FFB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A0942BC1694B05DE4D2227AB /* Main.storyboard */; };
 		A094204E3FBFA08CDDDF73E3 /* FlightLogRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09424A812A49DA5D0749DE3 /* FlightLogRecord.swift */; };
 		A09420AB649A2F27849ACAD5 /* _RPxRCModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09422F48C93F66E8BD186D0 /* _RPxRCModel.swift */; };
@@ -51,6 +50,7 @@
 		A09425E0D840EB1E84BD81B7 /* FlightTrackerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094218F3CC92A09B3F6689A /* FlightTrackerViewController.swift */; };
 		A0942605A451207784823684 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09428C8391CBFDE9BC519C9 /* AppDelegate.swift */; };
 		A09427AAA76A04B3179C217F /* Battery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09429146978F599576536EF /* Battery.swift */; };
+		A09427ACBEB4ED904DBFE842 /* FlightLogInMemoryDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09426BF4E8E1A4FF50711F9 /* FlightLogInMemoryDataStore.swift */; };
 		A09427B39B42AE93D90D7A99 /* RCModelViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094241EBA6BFFFF82B89644 /* RCModelViewModel.swift */; };
 		A094281C24C544BA0042BB3E /* RCModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094258B38039C6A7285B038 /* RCModel.swift */; };
 		A0942A30DD32559C266AEE7E /* _RPxFlightLogRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942B449F6A6F6B737552EA /* _RPxFlightLogRecord.swift */; };
@@ -66,7 +66,8 @@
 		A0942DA69560E8454338CCA0 /* RPxBattery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942E137D422C36D9937809 /* RPxBattery.swift */; };
 		A0942E477FB3F53377DAEBF8 /* GlassViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09427D09B1F5845715B4CC2 /* GlassViewController.swift */; };
 		A0942E9C19FFE5CAFD1A4FD8 /* Stopwatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942E4B5406C53A3E5471C2 /* Stopwatch.swift */; };
-		A0942EAE3D5519430D8C51A5 /* StopwatchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09429D6D780594A2993CC3E /* StopwatchViewModel.swift */; };
+		A0942EAE3D5519430D8C51A5 /* FlightTrackerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09429D6D780594A2993CC3E /* FlightTrackerViewModel.swift */; };
+		A0942EF4C8926E23439C314F /* FlightLogCoreDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942F8AA10CBA19BE2DC63D /* FlightLogCoreDataStore.swift */; };
 		A0942F1E0DF0429C7F5A010E /* GlobalDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09424365B1224752BCC1495 /* GlobalDataStore.swift */; };
 		A0942F48641F2CA72DFE03D7 /* FlightLogDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09421E926528A59223608B6 /* FlightLogDataStore.swift */; };
 		A0942F642CA0C76F944BAF71 /* RPxFlightLogRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942DB2250113DD5836F3BC /* RPxFlightLogRecord.swift */; };
@@ -220,6 +221,7 @@
 		A094259A2F3239DAA2B283E5 /* FlightBookViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightBookViewController.swift; sourceTree = "<group>"; };
 		A09425FA70B33D77F4029F5F /* AppDelegate-PushNotifications.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "AppDelegate-PushNotifications.swift"; sourceTree = "<group>"; };
 		A0942697AC36077067AEBF5F /* FlightLogEntryViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightLogEntryViewModel.swift; sourceTree = "<group>"; };
+		A09426BF4E8E1A4FF50711F9 /* FlightLogInMemoryDataStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightLogInMemoryDataStore.swift; sourceTree = "<group>"; };
 		A0942788B822F26C19CE02A5 /* Formatters.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
 		A09427D09B1F5845715B4CC2 /* GlassViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlassViewController.swift; sourceTree = "<group>"; };
 		A094280B7E2D57593D3A9A7C /* RPxFlightBookModel.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = RPxFlightBookModel.xcdatamodel; sourceTree = "<group>"; };
@@ -227,12 +229,11 @@
 		A09428C8391CBFDE9BC519C9 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A09429146978F599576536EF /* Battery.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Battery.swift; sourceTree = "<group>"; };
 		A0942962BFC6BF19ADB258F2 /* _RPxBattery.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = _RPxBattery.swift; sourceTree = "<group>"; };
-		A09429D6D780594A2993CC3E /* StopwatchViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = StopwatchViewModel.swift; sourceTree = "<group>"; };
+		A09429D6D780594A2993CC3E /* FlightTrackerViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightTrackerViewModel.swift; sourceTree = "<group>"; };
 		A09429E066ABEC061A8DAA83 /* custom.scss */ = {isa = PBXFileReference; lastKnownFileType = file.scss; path = custom.scss; sourceTree = "<group>"; };
 		A0942A012FA41BE8CC6D8D7E /* FlightLogViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightLogViewModel.swift; sourceTree = "<group>"; };
 		A0942A51D9F66D68337A8327 /* GlassView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlassView.swift; sourceTree = "<group>"; };
 		A0942A854A8501AA0BCFCE8C /* RPxRCModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxRCModel.swift; sourceTree = "<group>"; };
-		A0942ADF472ABF0565C446F5 /* FlightLogCoreDataStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightLogCoreDataStore.swift; sourceTree = "<group>"; };
 		A0942B449F6A6F6B737552EA /* _RPxFlightLogRecord.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = _RPxFlightLogRecord.swift; sourceTree = "<group>"; };
 		A0942BC1F415EA578B0244CE /* BatteryViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BatteryViewModel.swift; sourceTree = "<group>"; };
 		A0942C0DEE82FE4A5DE37BFE /* Base */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = Base; path = RPxFlightBook/Base.lproj/Main.storyboard; sourceTree = SOURCE_ROOT; };
@@ -242,6 +243,7 @@
 		A0942E137D422C36D9937809 /* RPxBattery.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxBattery.swift; sourceTree = "<group>"; };
 		A0942E4B5406C53A3E5471C2 /* Stopwatch.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Stopwatch.swift; sourceTree = "<group>"; };
 		A0942E8EE77F1C7C8DE0E025 /* Cartfile */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Cartfile; sourceTree = "<group>"; };
+		A0942F8AA10CBA19BE2DC63D /* FlightLogCoreDataStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightLogCoreDataStore.swift; sourceTree = "<group>"; };
 		A0942FA4CD666CA7A5622339 /* AutolayoutContainerView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AutolayoutContainerView.swift; sourceTree = "<group>"; };
 		FA6FA050C92F0C287E24C79C /* Pods_RPxFlightBookUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RPxFlightBookUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -490,12 +492,12 @@
 		A094276C50422D36BC34637F /* CoreDataStore */ = {
 			isa = PBXGroup;
 			children = (
-				A0942ADF472ABF0565C446F5 /* FlightLogCoreDataStore.swift */,
 				A0942E137D422C36D9937809 /* RPxBattery.swift */,
 				A0942DB2250113DD5836F3BC /* RPxFlightLogRecord.swift */,
 				A0942A854A8501AA0BCFCE8C /* RPxRCModel.swift */,
 				A094280B7E2D57593D3A9A7C /* RPxFlightBookModel.xcdatamodel */,
 				A0942173D09F5E184686DC3E /* Generated */,
+				A0942F8AA10CBA19BE2DC63D /* FlightLogCoreDataStore.swift */,
 			);
 			path = CoreDataStore;
 			sourceTree = "<group>";
@@ -507,7 +509,7 @@
 				A0942BC1F415EA578B0244CE /* BatteryViewModel.swift */,
 				A094241EBA6BFFFF82B89644 /* RCModelViewModel.swift */,
 				A0942697AC36077067AEBF5F /* FlightLogEntryViewModel.swift */,
-				A09429D6D780594A2993CC3E /* StopwatchViewModel.swift */,
+				A09429D6D780594A2993CC3E /* FlightTrackerViewModel.swift */,
 				A0942A012FA41BE8CC6D8D7E /* FlightLogViewModel.swift */,
 			);
 			path = ViewModel;
@@ -537,6 +539,7 @@
 				A09421E926528A59223608B6 /* FlightLogDataStore.swift */,
 				A09424365B1224752BCC1495 /* GlobalDataStore.swift */,
 				A094276C50422D36BC34637F /* CoreDataStore */,
+				A09426BF4E8E1A4FF50711F9 /* FlightLogInMemoryDataStore.swift */,
 			);
 			path = DataStore;
 			sourceTree = "<group>";
@@ -1035,7 +1038,7 @@
 				A0942BCD7B4168D657C129EA /* BatteryViewModel.swift in Sources */,
 				A09427B39B42AE93D90D7A99 /* RCModelViewModel.swift in Sources */,
 				A09425BA4EE48CC26B1E1ACB /* FlightLogEntryViewModel.swift in Sources */,
-				A0942EAE3D5519430D8C51A5 /* StopwatchViewModel.swift in Sources */,
+				A0942EAE3D5519430D8C51A5 /* FlightTrackerViewModel.swift in Sources */,
 				A09423201FA5E737EA44138C /* FlightLogViewModel.swift in Sources */,
 				A0942605A451207784823684 /* AppDelegate.swift in Sources */,
 				A0942C25EB6D61252A38D4B7 /* AppDelegate-PushNotifications.swift in Sources */,
@@ -1047,7 +1050,6 @@
 				A094281C24C544BA0042BB3E /* RCModel.swift in Sources */,
 				A09427AAA76A04B3179C217F /* Battery.swift in Sources */,
 				A0942F1E0DF0429C7F5A010E /* GlobalDataStore.swift in Sources */,
-				A0942038A4450567154AC206 /* FlightLogCoreDataStore.swift in Sources */,
 				A0942DA69560E8454338CCA0 /* RPxBattery.swift in Sources */,
 				A0942F642CA0C76F944BAF71 /* RPxFlightLogRecord.swift in Sources */,
 				A0942D130FA2915E737C8B61 /* RPxRCModel.swift in Sources */,
@@ -1056,6 +1058,8 @@
 				A09420AB649A2F27849ACAD5 /* _RPxRCModel.swift in Sources */,
 				A0942A30DD32559C266AEE7E /* _RPxFlightLogRecord.swift in Sources */,
 				A0942C0BDBCF06D596F8CA3A /* Entity.swift in Sources */,
+				A09427ACBEB4ED904DBFE842 /* FlightLogInMemoryDataStore.swift in Sources */,
+				A0942EF4C8926E23439C314F /* FlightLogCoreDataStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

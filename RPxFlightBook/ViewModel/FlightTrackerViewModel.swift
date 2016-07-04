@@ -3,7 +3,7 @@ import MagicalRecord
 import ReactiveCocoa
 import Result
 
-class StopwatchViewModel {
+class FlightTrackerViewModel {
     var stopwatch = Stopwatch()
 
     typealias ButtonAction = Action<Void, Void, NoError>
