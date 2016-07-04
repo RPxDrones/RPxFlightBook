@@ -5,7 +5,7 @@
 
 import Foundation
 
-class FlightLogRecord: Hashable {
+class FlightLogRecord: Entity, Hashable {
 
     init(model: RCModel, battery: Battery, stopwatch: Stopwatch) {
         self.model = model

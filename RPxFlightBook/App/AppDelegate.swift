@@ -39,7 +39,13 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 //            Crashlytics.sharedInstance().crash()
 //        }
 
+        self.setupInjections()
+
         return true
+    }
+
+    func setupInjections() {
+        GlobalDataStore.flightLog = FlightLogCoreDataStore()
     }
 
     func applicationWillResignActive(application: UIApplication) {

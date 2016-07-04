@@ -5,6 +5,7 @@
 
 import Foundation
 import ReactiveCocoa
+import Result
 
 protocol FlightLogDataStore {
 
@@ -12,9 +13,10 @@ protocol FlightLogDataStore {
 
     func fetchAllRecords()
 
+    func saveRecord(record: FlightLogRecord) -> SignalProducer<Void, NoError>
+
     func pupulateWithTestData()
 }
-
 
 extension FlightLogDataStore {
 
@@ -32,3 +34,4 @@ extension FlightLogDataStore {
     }
 
 }
+

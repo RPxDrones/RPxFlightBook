@@ -5,7 +5,7 @@
 
 import Foundation
 
-class Battery: Hashable {
+class Battery: Entity, Hashable {
 
     init(name: String, capacity: Int, image: UIImage?) {
         self.name = name

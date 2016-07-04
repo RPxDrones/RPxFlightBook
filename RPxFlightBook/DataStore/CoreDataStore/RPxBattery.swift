@@ -20,6 +20,14 @@ public class RPxBattery: _RPxBattery {
         }
     }
 
+    func setup(withBattery battery: Battery) {
+        self.name = battery.name
+        self.image = battery.image
+        self.capacity = battery.capacity
+        self.purchaseDate = battery.purchaseDate
+        self.models = (battery.models!)
+    }
+
     static func createSampleBatteryInContext(context: NSManagedObjectContext) -> RPxBattery {
         let battery = RPxBattery(managedObjectContext:context)
         battery.image = UIImage(named:"BatterySample")

@@ -1,3 +1,3 @@
 class RCModelViewModel {
-    internal var model: RPxRCModel?
+    internal var model: RCModel?
 }

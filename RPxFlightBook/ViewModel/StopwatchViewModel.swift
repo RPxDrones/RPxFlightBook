@@ -78,30 +78,20 @@ class StopwatchViewModel {
         }
     }
 
-
     lazy var storeAction: ButtonAction = {
         return ButtonAction {
             _ in
-            return SignalProducer {
-                observer, disposable in
 
-                self.stopwatch.pause()
+            self.stopwatch.pause()
+            var stopwatch = self.stopwatch
 
-                var stopwatch = self.stopwatch
+            let record = FlightLogRecord(model: self.rcModelViewModel!.model!,
+                    battery: self.batteryViewModel!.battery!,
+                    stopwatch: stopwatch)
 
-                MagicalRecord.saveWithBlock() {
-                    localContext in
-                    let record = RPxFlightLogRecord(managedObjectContext: localContext)
-                    record.setupWithModel(self.rcModelViewModel?.model, battery: self.batteryViewModel?.battery!, stopwatch: stopwatch)
-
-                    dispatch_async(dispatch_get_main_queue()) {
-                        self.reset()
-
-                        observer.sendNext()
-                        observer.sendCompleted()
-                    }
-                }
-            }
+            return GlobalDataStore.flightLog!.saveRecord(record).on(completed: {
+                self.reset()
+            })
         }
     }()
 }

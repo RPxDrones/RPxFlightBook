@@ -6,6 +6,7 @@
 import Foundation
 import MagicalRecord
 import ReactiveCocoa
+import Result
 
 class FlightLogCoreDataStore: FlightLogDataStore {
 
@@ -45,6 +46,24 @@ class FlightLogCoreDataStore: FlightLogDataStore {
 
 
             result.append(logRecord)
+        }
+    }
+
+    func saveRecord(record: FlightLogRecord) -> SignalProducer<Void, NoError> {
+
+        return SignalProducer {
+            observer, disposable in
+
+            MagicalRecord.saveWithBlock() {
+                localContext in
+                let rpxRecord = RPxFlightLogRecord(managedObjectContext: localContext)
+                rpxRecord.setup(withRecord: record)
+
+                dispatch_async(dispatch_get_main_queue()) {
+                    observer.sendNext()
+                    observer.sendCompleted()
+                }
+            }
         }
     }
 

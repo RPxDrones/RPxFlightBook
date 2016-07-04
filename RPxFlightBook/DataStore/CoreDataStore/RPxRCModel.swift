@@ -20,6 +20,14 @@ public class RPxRCModel: _RPxRCModel {
         }
     }
 
+    func setup(withModel model: RCModel) {
+        self.image = model.image
+        self.name = model.name
+        self.purchaseDate = model.purchaseDate
+        self.batteries = model.batteries!
+        self.logRecords = model.logRecords!
+    }
+
     static func createSampleModelInContext(context: NSManagedObjectContext) -> RPxRCModel {
         let rcModel = RPxRCModel(managedObjectContext: context)
         rcModel.image = UIImage(named: "CopterSample")

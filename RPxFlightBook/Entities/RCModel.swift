@@ -5,7 +5,7 @@
 
 import Foundation
 
-class RCModel: Hashable {
+class RCModel: Entity, Hashable {
     init(name: String, image: UIImage?) {
         self.name = name
         self.image = image
