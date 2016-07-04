@@ -11,7 +11,8 @@ target 'RPxFlightBook' do
   pod 'ReactiveCocoa'
   pod 'Rex'
 
-  # pod 'UICollectionViewRightAlignedLayout'
+  pod 'UITextView+Placeholder'
+  pod 'UICollectionViewRightAlignedLayout'
 
   pod 'TLIndexPathTools'
   pod 'RDHCollectionViewGridLayout'
