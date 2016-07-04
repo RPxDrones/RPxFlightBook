@@ -24,7 +24,7 @@ class FlightTrackerViewModel {
     init() {
 
         self.running <~ self.stopwatch.running
-//        self.canStart <~ self.rcModelViewModel.canStart.and(self.batteryViewModel.canStart)
+        self.canStart <~ self.rcModelViewModel.canStart.and(self.batteryViewModel.canStart)
 
         self.canStart.value = false
 
@@ -51,7 +51,7 @@ class FlightTrackerViewModel {
     }
 
     lazy var startOrSaveAction: ButtonAction = {
-        return ButtonAction {
+        return ButtonAction(enabledIf: self.canStart) {
             _ in
 
             if self.hasDataToSave.value {

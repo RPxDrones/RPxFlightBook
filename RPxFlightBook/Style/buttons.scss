@@ -18,6 +18,10 @@
     border-radius: $button-border-radius;
 }
 
+.button:disabled {
+    color: $button-text-color-disabled
+}
+
 .button.large {
     font-size: $button-text-size-large;
     //title-edge-top-inset: 2pt;

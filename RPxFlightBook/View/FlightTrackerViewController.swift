@@ -30,10 +30,6 @@ class FlightTrackerViewController: UIViewController {
         self.timeLabel.rex_text <~ self.viewModel.currentTime
         self.pauseTimerButton.rex_title <~ self.viewModel.pauseResumeTitle
         self.startSaveButton.rex_title <~ self.viewModel.startStopTitle
-        self.startSaveButton.rex_enabled <~ self.viewModel.canStart
-//        self.viewModel.canStart.producer.on(next: {
-//            print("Can start: \($0)")
-//        })
 
         self.topControlsArea.rex_visibleAnimated <~ self.viewModel.hasDataToSave
 

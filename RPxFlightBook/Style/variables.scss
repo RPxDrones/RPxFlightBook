@@ -143,6 +143,7 @@ $segmented-control-text-color-selected: $white;
 $button-bg-color:                       $blue-main;
 $button-bg-color-highlighted:           darken($blue-main, 20%);
 $button-text-color:                     $white;
+$button-text-color-disabled:            mix($button-text-color, $button-bg-color, 30%);
 $button-text-color-highlighted:         darken($button-text-color, 50%);
 $button-text-font:                      $font-family-base;
 $button-border-radius:                  2pt;
