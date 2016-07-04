@@ -11,6 +11,6 @@
 
 @interface RPxFlightLogCollectionViewController : TLCollectionViewController
 
-@property(strong, nonatomic) RPxFlightLogViewModel* viewModel;
+@property(strong, nonatomic) FlightLogViewModel* viewModel;
 
 @end

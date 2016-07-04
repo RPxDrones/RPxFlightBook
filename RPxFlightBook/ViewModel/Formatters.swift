@@ -1,7 +1,7 @@
 import Foundation
 
-class RPxFormatters {
-    static var sharedInstance = RPxFormatters()
+class Formatters {
+    static var sharedInstance = Formatters()
 
     lazy var dateTimeFormatter : NSDateFormatter = {
         var formatter = NSDateFormatter()

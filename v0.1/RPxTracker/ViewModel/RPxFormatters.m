@@ -20,10 +20,10 @@
 @implementation RPxFormatters
 
 + (instancetype)sharedInstance {
-  static RPxFormatters* instance;
+  static Formatters* instance;
   static dispatch_once_t predicate;
   dispatch_once(&predicate, ^{
-      instance = [[RPxFormatters alloc] init];
+      instance = [[Formatters alloc] init];
   });
 
   return instance;

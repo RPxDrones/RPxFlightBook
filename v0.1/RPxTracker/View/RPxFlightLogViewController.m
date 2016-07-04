@@ -25,7 +25,7 @@
 - (void)viewWillAppear:(BOOL)animated {
   [super viewWillAppear:animated];
 
-  self.viewModel = [RPxFlightLogViewModel new];
+  self.viewModel = [FlightLogViewModel new];
 
   self.editButton.rac_command = self.viewModel.toggleEditing;
 

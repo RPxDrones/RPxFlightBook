@@ -26,7 +26,7 @@ static const CGFloat kFlightLogCellRecommendedWidth = 240.f;
   [super viewDidLoad];
 
   [self updateColumnsCountForSize:self.view.frame.size];
-  self.viewModel = [RPxFlightLogViewModel new];
+  self.viewModel = [FlightLogViewModel new];
 
   RAC(self.indexPathController, items) = RACObserve(self.viewModel, logEntries);
 }

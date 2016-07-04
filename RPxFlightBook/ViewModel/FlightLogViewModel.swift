@@ -2,9 +2,9 @@ import Foundation
 import ReactiveCocoa
 import Rex
 
-class RPxFlightLogViewModel {
+class FlightLogViewModel {
 
-    var logEntries = MutableProperty<[RPxFlightLogEntryViewModel]>([RPxFlightLogEntryViewModel]())
+    var logEntries = MutableProperty<[FlightLogEntryViewModel]>([FlightLogEntryViewModel]())
     var inEditMode = MutableProperty<Bool>(false)
     var editButtonTitle = MutableProperty<NSString>("")
     var sortButtonTitle = MutableProperty<NSString>("")
@@ -18,9 +18,9 @@ class RPxFlightLogViewModel {
         self.model.records.producer.start {
             records in
 
-            var newEntries = [RPxFlightLogEntryViewModel]()
+            var newEntries = [FlightLogEntryViewModel]()
             for record in records.value! {
-                newEntries += [RPxFlightLogEntryViewModel(record: record)]
+                newEntries += [FlightLogEntryViewModel(record: record)]
             }
             self.logEntries.value = newEntries
         }

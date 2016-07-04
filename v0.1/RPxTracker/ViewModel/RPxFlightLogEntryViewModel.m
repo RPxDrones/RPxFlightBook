@@ -18,8 +18,8 @@
     _batteryImage = record.battery.image;
     _modelImage = record.model.image;
 
-    _startDateTime = [[RPxFormatters sharedInstance] formatDateTime:record.startTime];
-    _durationTime = [[RPxFormatters sharedInstance] formatDuration:record.duration];
+    _startDateTime = [[Formatters sharedInstance] formatDateTime:record.startTime];
+    _durationTime = [[Formatters sharedInstance] formatDuration:record.duration];
   }
 
   return self;

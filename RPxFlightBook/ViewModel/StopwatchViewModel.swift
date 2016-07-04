@@ -3,7 +3,7 @@ import MagicalRecord
 import ReactiveCocoa
 import Result
 
-class RPxStopwatchViewModel {
+class StopwatchViewModel {
     var stopwatch = Stopwatch()
 
     typealias ButtonAction = Action<Void, Void, NoError>
@@ -16,8 +16,8 @@ class RPxStopwatchViewModel {
     var running = MutableProperty(false)
     var stopped = MutableProperty(true)
 
-    var rcModelViewModel: RPxRCModelViewModel?
-    var batteryViewModel: RPxBatteryViewModel?
+    var rcModelViewModel: RCModelViewModel?
+    var batteryViewModel: BatteryViewModel?
 
     init() {
 
@@ -30,7 +30,7 @@ class RPxStopwatchViewModel {
         }
 
         self.currentTime <~ self.stopwatch.timeElapsed.producer.map {
-            return RPxFormatters.sharedInstance.formatDuration($0)
+            return Formatters.sharedInstance.formatDuration($0)
         }
     }
 

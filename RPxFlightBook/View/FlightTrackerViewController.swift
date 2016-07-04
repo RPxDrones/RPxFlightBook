@@ -19,7 +19,7 @@ class RPxFlightTimerViewController: UIViewController {
     @IBOutlet weak var selectBattery: UIButton!
     @IBOutlet weak var topControlsArea: UIView!
 
-    private var viewModel = RPxStopwatchViewModel()
+    private var viewModel = StopwatchViewModel()
 
     lazy var startTimerAction: CocoaAction = {
         return CocoaAction(self.viewModel.startAction, input: Void())

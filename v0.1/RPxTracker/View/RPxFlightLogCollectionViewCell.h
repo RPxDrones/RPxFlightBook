@@ -9,6 +9,6 @@
 
 @interface RPxFlightLogCollectionViewCell : UICollectionViewCell
 
-@property(strong, nonatomic) RPxFlightLogEntryViewModel* viewModel;
+@property(strong, nonatomic) FlightLogEntryViewModel* viewModel;
 
 @end

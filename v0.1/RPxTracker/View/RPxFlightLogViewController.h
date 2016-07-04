@@ -12,6 +12,6 @@
 
 @interface RPxFlightLogViewController : UIViewController
 
-@property(strong, nonatomic) RPxFlightLogViewModel* viewModel;
+@property(strong, nonatomic) FlightLogViewModel* viewModel;
 
 @end

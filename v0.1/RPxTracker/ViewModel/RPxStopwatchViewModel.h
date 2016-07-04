@@ -17,8 +17,8 @@
 @property(strong, nonatomic) NSString* flightLog;
 @property(readonly, nonatomic) BOOL hasDataToSave;
 
-@property(strong, nonatomic) RPxRCModelViewModel* rcModelViewModel;
-@property(strong, nonatomic) RPxBatteryViewModel* batteryViewModel;
+@property(strong, nonatomic) RCModelViewModel* rcModelViewModel;
+@property(strong, nonatomic) BatteryViewModel* batteryViewModel;
 
 - (void)startOrPause;
 - (void)start;

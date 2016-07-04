@@ -26,7 +26,7 @@
   }];
 }
 
-- (void)setViewModel:(RPxFlightLogEntryViewModel*)viewModel {
+- (void)setViewModel:(FlightLogEntryViewModel*)viewModel {
   if (_viewModel != viewModel) {
     _viewModel = viewModel;
 

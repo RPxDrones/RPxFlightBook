@@ -30,7 +30,7 @@
         _logEntries = [NSMutableArray new];
         [records enumerateObjectsUsingBlock:^(RPxFlightLogRecord* record, NSUInteger idx, BOOL* stop) {
 
-            [_logEntries addObject:[[RPxFlightLogEntryViewModel alloc] initWithRecord:record]];
+            [_logEntries addObject:[[FlightLogEntryViewModel alloc] initWithRecord:record]];
         }];
         if (_logEntries.count == 0) {
           _logEntries = nil;

@@ -34,7 +34,7 @@
     }];
 
     RAC(self, currentTime) = [RACObserve(_stopwatch, timeElapsed) map:^(NSNumber* timeElapsed) {
-        return [[RPxFormatters sharedInstance] formatDuration:timeElapsed];
+        return [[Formatters sharedInstance] formatDuration:timeElapsed];
     }];
   }
 
