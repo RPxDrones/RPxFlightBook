@@ -39,7 +39,9 @@ class FlightLogCoreDataStore: FlightLogDataStore {
 
             let model = RCModel(name: record.model!.name!, image: record.model!.image)
             let battery = Battery(name: record.battery!.name!, capacity: record.battery!.capacity!.integerValue, image: record.battery!.image)
-            let logRecord = FlightLogRecord(model: model, battery: battery, stopwatch: Stopwatch());
+            let logRecord = FlightLogRecord(model: model,
+                    battery: battery,
+                    stopwatch: Stopwatch(startTime: record.startTime!, timeElapsed: record.duration!.doubleValue));
 
             logRecord.startTime = record.startTime!;
             logRecord.duration = record.duration!.doubleValue;

@@ -26,7 +26,7 @@ extension FlightLogDataStore {
 
         var records = [FlightLogRecord]();
         for _ in 0 ... 7 {
-            let record = FlightLogRecord(model: model, battery: battery, stopwatch: Stopwatch(timeElapsed: 500.1234))
+            let record = FlightLogRecord(model: model, battery: battery, stopwatch: Stopwatch(startTime: NSDate(), timeElapsed: 500.1234))
 
             records.append(record)
         }

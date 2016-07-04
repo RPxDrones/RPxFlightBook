@@ -482,7 +482,6 @@
 		A094274E06C378987108A84C /* Model */ = {
 			isa = PBXGroup;
 			children = (
-				A09428B22982DDF50BA28762 /* CoreData */,
 				A0942E4B5406C53A3E5471C2 /* Stopwatch.swift */,
 			);
 			path = Model;
@@ -499,13 +498,6 @@
 				A0942173D09F5E184686DC3E /* Generated */,
 			);
 			path = CoreDataStore;
-			sourceTree = "<group>";
-		};
-		A09428B22982DDF50BA28762 /* CoreData */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = CoreData;
 			sourceTree = "<group>";
 		};
 		A09428EB73FC3AE253FB1A81 /* ViewModel */ = {

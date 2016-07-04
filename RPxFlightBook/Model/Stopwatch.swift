@@ -21,7 +21,8 @@ internal struct Stopwatch {
     private var lastUpdate: NSDate? = nil
 
     init () {}
-    init (timeElapsed: NSTimeInterval) {
+    init (startTime: NSDate, timeElapsed: NSTimeInterval) {
+        self.startTime.value = startTime
         self.timeElapsed.value = timeElapsed
     }
 
