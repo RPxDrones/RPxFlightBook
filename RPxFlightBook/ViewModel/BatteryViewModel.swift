@@ -1,3 +1,11 @@
+import ReactiveCocoa
+
 class BatteryViewModel {
-    internal var battery: Battery?
+    var canStart = MutableProperty(false)
+
+    var battery: Battery! {
+        didSet(newValue) {
+            self.canStart.value = (newValue != nil)
+        }
+    }
 }

@@ -1,3 +1,12 @@
+
+import ReactiveCocoa
+
 class RCModelViewModel {
-    internal var model: RCModel?
+    var canStart = MutableProperty(false)
+
+    var model: RCModel! {
+        didSet(newValue) {
+            self.canStart.value = (newValue != nil)
+        }
+    }
 }

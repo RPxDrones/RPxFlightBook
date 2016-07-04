@@ -1,7 +1,8 @@
 import Foundation
-import MagicalRecord
+
 import ReactiveCocoa
 import Result
+import Rex
 
 class FlightTrackerViewModel {
     var stopwatch = Stopwatch()
@@ -10,23 +11,30 @@ class FlightTrackerViewModel {
 
     var currentTime = MutableProperty<String>("")
     var pauseResumeTitle = MutableProperty<String>("")
+    var startStopTitle = MutableProperty<String>("")
     var flightLog = MutableProperty<String>("")
 
     var hasDataToSave = MutableProperty(false)
     var running = MutableProperty(false)
-    var stopped = MutableProperty(true)
+    var canStart = MutableProperty(false)
 
-    var rcModelViewModel: RCModelViewModel?
-    var batteryViewModel: BatteryViewModel?
+    var rcModelViewModel = RCModelViewModel()
+    var batteryViewModel = BatteryViewModel()
 
     init() {
 
         self.running <~ self.stopwatch.running
-        self.stopped <~ self.stopwatch.stopped
+//        self.canStart <~ self.rcModelViewModel.canStart.and(self.batteryViewModel.canStart)
+
+        self.canStart.value = false
 
         self.pauseResumeTitle <~ self.running.producer.map {
 //            $0 ? "\u{23F8}" : "\u{25B6}"
             $0 ? "Pause" : "Resume"
+        }
+
+        self.startStopTitle <~ self.hasDataToSave.producer.map {
+            $0 ? "Save" : "Start"
         }
 
         self.currentTime <~ self.stopwatch.timeElapsed.producer.map {
@@ -42,11 +50,16 @@ class FlightTrackerViewModel {
         }
     }
 
-    lazy var startAction: ButtonAction = {
-        return ButtonAction(enabledIf: self.stopwatch.stopped) {
+    lazy var startOrSaveAction: ButtonAction = {
+        return ButtonAction {
             _ in
-            self.start()
-            return SignalProducer.empty
+
+            if self.hasDataToSave.value {
+                return self.saveFlightRecord()
+            } else {
+                self.start()
+                return SignalProducer.empty
+            }
         }
     }()
 
@@ -54,6 +67,21 @@ class FlightTrackerViewModel {
         self.stopwatch.start()
         self.hasDataToSave.value = true
     }
+
+    func saveFlightRecord() -> SignalProducer<Void, NoError> {
+        self.stopwatch.pause()
+
+        self.reset()
+        return SignalProducer.empty
+//        let record = FlightBookRecord(model: self.rcModelViewModel.model,
+//                battery: self.batteryViewModel.battery,
+//                stopwatch: self.stopwatch)
+//
+//        return GlobalDataStore.flightBook!.saveRecord(record).on(completed: {
+//            self.reset()
+//        })
+    }
+
 
     lazy var pauseOrResumeAction: ButtonAction = {
         return ButtonAction {
@@ -77,21 +105,4 @@ class FlightTrackerViewModel {
             self.hasDataToSave.value = false
         }
     }
-
-    lazy var storeAction: ButtonAction = {
-        return ButtonAction {
-            _ in
-
-            self.stopwatch.pause()
-            var stopwatch = self.stopwatch
-
-            let record = FlightBookRecord(model: self.rcModelViewModel!.model!,
-                    battery: self.batteryViewModel!.battery!,
-                    stopwatch: stopwatch)
-
-            return GlobalDataStore.flightBook!.saveRecord(record).on(completed: {
-                self.reset()
-            })
-        }
-    }()
 }

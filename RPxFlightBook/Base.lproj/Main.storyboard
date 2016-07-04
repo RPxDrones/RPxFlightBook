@@ -9,7 +9,7 @@
         <!--New Flight-->
         <scene sceneID="hNz-n2-bh7">
             <objects>
-                <viewController id="9pv-A4-QxB" customClass="FlightTimerViewController" customModule="RPxFlightBook" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="9pv-A4-QxB" customClass="FlightTrackerViewController" customModule="RPxFlightBook" customModuleProvider="target" sceneMemberID="viewController">
                     <layoutGuides>
                         <viewControllerLayoutGuide type="top" id="Ia1-K6-d13"/>
                         <viewControllerLayoutGuide type="bottom" id="4ug-Mw-9AY"/>
@@ -19,7 +19,7 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="N0Y-eS-W6E">
-                                <rect key="frame" x="0.0" y="20" width="600" height="546"/>
+                                <rect key="frame" x="0.0" y="20" width="600" height="597"/>
                                 <subviews>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="02:43.37" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="JKp-dq-WJf">
                                         <rect key="frame" x="0.0" y="0.0" width="600" height="85"/>
@@ -175,8 +175,31 @@
                                             <constraint firstAttribute="height" constant="1" id="peY-lg-XfS"/>
                                         </constraints>
                                     </view>
+                                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="tDU-hV-alK">
+                                        <rect key="frame" x="0.0" y="447" width="600" height="100"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="100" id="TIQ-c8-PLt"/>
+                                        </constraints>
+                                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="Ohu-vj-CjQ">
+                                            <size key="itemSize" width="100" height="100"/>
+                                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                        </collectionViewFlowLayout>
+                                        <cells>
+                                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="N4Q-6h-AdQ">
+                                                <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                                                    <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                                </view>
+                                            </collectionViewCell>
+                                        </cells>
+                                    </collectionView>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rIA-1N-5yI">
-                                        <rect key="frame" x="0.0" y="447" width="600" height="49"/>
+                                        <rect key="frame" x="0.0" y="547" width="600" height="49"/>
                                         <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="24"/>
                                         <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
@@ -193,26 +216,8 @@
                                             <rect key="frame" x="0.0" y="347" width="400" height="49"/>
                                         </variation>
                                     </button>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jP0-eH-IUc">
-                                        <rect key="frame" x="0.0" y="496" width="600" height="49"/>
-                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
-                                        <fontDescription key="fontDescription" type="system" pointSize="24"/>
-                                        <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
-                                        <state key="normal" title="Save">
-                                            <color key="titleShadowColor" white="0.5" alpha="1" colorSpace="calibratedWhite"/>
-                                        </state>
-                                        <userDefinedRuntimeAttributes>
-                                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="button large"/>
-                                        </userDefinedRuntimeAttributes>
-                                        <variation key="widthClass=compact" misplaced="YES">
-                                            <rect key="frame" x="0.0" y="396" width="400" height="49"/>
-                                        </variation>
-                                        <variation key="heightClass=regular-widthClass=compact" misplaced="YES">
-                                            <rect key="frame" x="0.0" y="396" width="400" height="49"/>
-                                        </variation>
-                                    </button>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="NwS-ly-LNn" userLabel="Separator">
-                                        <rect key="frame" x="0.0" y="545" width="600" height="1"/>
+                                        <rect key="frame" x="0.0" y="596" width="600" height="1"/>
                                         <color key="backgroundColor" red="0.58431375029999999" green="0.64705884459999996" blue="0.65098041299999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                         <constraints>
                                             <constraint firstAttribute="height" constant="1" id="h2y-XK-qxQ"/>
@@ -221,7 +226,7 @@
                                 </subviews>
                             </stackView>
                             <containerView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="zrm-j3-Wgx" customClass="AutolayoutContainerView" customModule="UIToolKit">
-                                <rect key="frame" x="0.0" y="572" width="600" height="179"/>
+                                <rect key="frame" x="0.0" y="623" width="600" height="128"/>
                                 <connections>
                                     <segue destination="mOk-fF-z9N" kind="embed" id="3sJ-Ff-t60"/>
                                 </connections>
@@ -245,12 +250,12 @@
                     <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
                     <size key="freeformSize" width="600" height="800"/>
                     <connections>
-                        <outlet property="pauseTimer" destination="nki-54-BQE" id="5Gs-8E-wrb"/>
-                        <outlet property="resetTimer" destination="0Vd-WZ-h5h" id="t8O-IP-02n"/>
-                        <outlet property="saveLogRecord" destination="jP0-eH-IUc" id="kGl-P8-68D"/>
-                        <outlet property="selectBattery" destination="qBY-n3-NC8" id="unA-P8-YLd"/>
-                        <outlet property="selectModel" destination="ndn-qN-2zg" id="D10-C1-eR8"/>
-                        <outlet property="startTimer" destination="rIA-1N-5yI" id="l8B-6H-UIG"/>
+                        <outlet property="pauseTimerButton" destination="nki-54-BQE" id="fSi-ow-TPZ"/>
+                        <outlet property="quickSelectionCollectionView" destination="tDU-hV-alK" id="hQw-jQ-Sm2"/>
+                        <outlet property="resetTimerButton" destination="0Vd-WZ-h5h" id="f0f-ra-cTW"/>
+                        <outlet property="selectBatteryButton" destination="qBY-n3-NC8" id="b2o-14-a6w"/>
+                        <outlet property="selectModelButton" destination="ndn-qN-2zg" id="G1H-WW-EBQ"/>
+                        <outlet property="startSaveButton" destination="rIA-1N-5yI" id="elL-zw-e1k"/>
                         <outlet property="timeLabel" destination="JKp-dq-WJf" id="wRO-ts-cUZ"/>
                         <outlet property="topControlsArea" destination="RUO-Tu-qnG" id="doX-gL-iPT"/>
                     </connections>
@@ -258,6 +263,24 @@
                 <placeholder placeholderIdentifier="IBFirstResponder" id="W5J-7L-Pyd" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="750" y="-466"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="L0X-jy-mjw">
+            <objects>
+                <viewController id="YQa-Va-at3" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="njK-Le-dSE"/>
+                        <viewControllerLayoutGuide type="bottom" id="6py-Zk-o4C"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="mel-3Z-0fx">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="600"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="bqA-Mj-wf1" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1624" y="-1019"/>
         </scene>
         <!--Table View Controller-->
         <scene sceneID="s3R-6T-RGi">
