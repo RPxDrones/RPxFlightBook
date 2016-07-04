@@ -46,6 +46,7 @@
 		A094221AB16AE4450CF936BC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A09429ECFEC3790D3DFBA7D6 /* LaunchScreen.storyboard */; };
 		A0942261BC70B552DA63B824 /* AutolayoutContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942FA4CD666CA7A5622339 /* AutolayoutContainerView.swift */; };
 		A09423201FA5E737EA44138C /* FlightLogViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942A012FA41BE8CC6D8D7E /* FlightLogViewModel.swift */; };
+		A09424F3962565FD10791FE3 /* NewBatteryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942FC8C3DEF2E5758C31AD /* NewBatteryViewController.swift */; };
 		A09425BA4EE48CC26B1E1ACB /* FlightLogEntryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942697AC36077067AEBF5F /* FlightLogEntryViewModel.swift */; };
 		A09425E0D840EB1E84BD81B7 /* FlightTrackerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094218F3CC92A09B3F6689A /* FlightTrackerViewController.swift */; };
 		A0942605A451207784823684 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09428C8391CBFDE9BC519C9 /* AppDelegate.swift */; };
@@ -247,6 +248,7 @@
 		A0942E8EE77F1C7C8DE0E025 /* Cartfile */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Cartfile; sourceTree = "<group>"; };
 		A0942F8AA10CBA19BE2DC63D /* FlightLogCoreDataStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightLogCoreDataStore.swift; sourceTree = "<group>"; };
 		A0942FA4CD666CA7A5622339 /* AutolayoutContainerView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AutolayoutContainerView.swift; sourceTree = "<group>"; };
+		A0942FC8C3DEF2E5758C31AD /* NewBatteryViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NewBatteryViewController.swift; sourceTree = "<group>"; };
 		FA6FA050C92F0C287E24C79C /* Pods_RPxFlightBookUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RPxFlightBookUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -488,6 +490,7 @@
 				A094218F3CC92A09B3F6689A /* FlightTrackerViewController.swift */,
 				A094259A2F3239DAA2B283E5 /* FlightBookViewController.swift */,
 				A094285572E614D8061327C8 /* FlightBookCell.swift */,
+				A0942FC8C3DEF2E5758C31AD /* NewBatteryViewController.swift */,
 			);
 			path = View;
 			sourceTree = "<group>";
@@ -1072,6 +1075,7 @@
 				A0942EF4C8926E23439C314F /* FlightLogCoreDataStore.swift in Sources */,
 				A0942B09A8A85EED98A59FD4 /* FlightBookPresenter.swift in Sources */,
 				A0942E5C0440B2DEA7FB4372 /* Stopwatch.swift in Sources */,
+				A09424F3962565FD10791FE3 /* NewBatteryViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
