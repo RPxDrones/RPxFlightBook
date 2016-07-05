@@ -288,7 +288,7 @@
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <button opaque="NO" contentMode="scaleAspectFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zCf-Ld-H7R">
-                                                    <rect key="frame" x="0.0" y="0.0" width="320" height="322"/>
+                                                    <rect key="frame" x="0.0" y="0.0" width="320" height="320"/>
                                                     <constraints>
                                                         <constraint firstAttribute="width" secondItem="zCf-Ld-H7R" secondAttribute="height" multiplier="1:1" id="pnf-dc-xQl"/>
                                                     </constraints>
@@ -1034,7 +1034,7 @@
         </scene>
     </scenes>
     <resources>
-        <image name="BatteryPlaceholder" width="320" height="322"/>
+        <image name="BatteryPlaceholder" width="320" height="320"/>
         <image name="iconFlightLog" width="29" height="31"/>
         <image name="iconStopwatch" width="24" height="31"/>
     </resources>
