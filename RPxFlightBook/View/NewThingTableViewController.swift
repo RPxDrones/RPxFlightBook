@@ -15,6 +15,9 @@ class NewThingTableViewController: UITableViewController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
+
+        // Align nameText and descriptionText left inset for placeholder and text
+        self.descriptionText.textContainer.lineFragmentPadding = 7.0
     }
 
     override func preferredStatusBarStyle() -> UIStatusBarStyle {
@@ -27,6 +30,9 @@ class NewThingTableViewController: UITableViewController {
 
     override func tableView(tableView: UITableView, estimatedHeightForRowAtIndexPath indexPath: NSIndexPath) -> CGFloat {
         return 44.0
+    }
+
+    @IBAction func selectPhoto() {
     }
 
     @IBAction func save() {

@@ -271,7 +271,7 @@
         <scene sceneID="xoz-ca-fH4">
             <objects>
                 <tableViewController title="New Battery" id="x6l-AJ-x49" customClass="NewBatteryViewController" customModule="RPxFlightBook" customModuleProvider="target" sceneMemberID="viewController">
-                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" keyboardDismissMode="onDrag" dataMode="static" style="plain" rowHeight="44" sectionHeaderHeight="28" sectionFooterHeight="28" id="Y3d-qt-JTG">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" keyboardDismissMode="onDrag" dataMode="static" style="plain" rowHeight="44" sectionHeaderHeight="28" sectionFooterHeight="28" id="Y3d-qt-JTG" customClass="TPKeyboardAvoidingTableView">
                         <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
@@ -293,6 +293,9 @@
                                                         <constraint firstAttribute="width" secondItem="zCf-Ld-H7R" secondAttribute="height" multiplier="1:1" id="pnf-dc-xQl"/>
                                                     </constraints>
                                                     <state key="normal" backgroundImage="BatteryPlaceholder"/>
+                                                    <connections>
+                                                        <action selector="selectPhoto" destination="x6l-AJ-x49" eventType="touchUpInside" id="kxf-Xo-Smf"/>
+                                                    </connections>
                                                 </button>
                                             </subviews>
                                             <constraints>
