@@ -47,6 +47,8 @@ target 'RPxFlightBook' do
   pod 'VTAcknowledgementsViewController'
 
   pod 'TPKeyboardAvoiding'
+
+  pod "ImagePickerSheetController"
 end
 
 target 'RPxFlightBookTests' do
