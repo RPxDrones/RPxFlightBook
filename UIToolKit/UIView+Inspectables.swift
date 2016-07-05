@@ -12,7 +12,7 @@ extension UIView {
             return self.layer.cornerRadius
         }
         set {
-            self.layer.cornerRadius = cornerRadius
+            self.layer.cornerRadius = newValue
         }
     }
 
