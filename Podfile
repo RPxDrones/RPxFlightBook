@@ -8,7 +8,7 @@ target 'RPxFlightBook' do
   pod 'CocoaLumberjack/Swift'
   pod 'BlocksKit', :git => "https://github.com/anton-matosov/BlocksKit.git", :branch => 'next'
 
-  pod 'ReactiveCocoa'
+  pod 'ReactiveCocoa', "4.1.0"
   pod 'Rex'
 
   pod 'UITextView+Placeholder'
