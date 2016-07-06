@@ -24,12 +24,12 @@
 }
 
 /* Note: would prefer to use classes here, but since we're not using a custom section view, there's no easy way to set one */
-table-view-headerfooter-view {
+.table-view table-view-headerfooter-view {
     background-color: $table-heading-bg-color;
     font-family: $font-family-base;
 }
 
-table-view-headerfooter-view text-label {
+.table-view table-view-headerfooter-view text-label {
     text-transform: uppercase;
     color: $table-heading-text-color;
     font-size: $table-heading-text-size;
