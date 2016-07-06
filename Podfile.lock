@@ -34,18 +34,18 @@ PODS:
   - Expecta (1.0.5)
   - Fabric (1.6.7)
   - FBDigitalFont (0.0.4)
-  - Firebase (3.2.1):
-    - Firebase/Core (= 3.2.1)
-  - Firebase/Analytics (3.2.1):
-    - FirebaseAnalytics (= 3.2.0)
-  - Firebase/Core (3.2.1):
-    - Firebase/Analytics (= 3.2.1)
-  - FirebaseAnalytics (3.2.0):
+  - Firebase (3.3.0):
+    - Firebase/Core (= 3.3.0)
+  - Firebase/Analytics (3.3.0):
+    - FirebaseAnalytics (= 3.2.1)
+  - Firebase/Core (3.3.0):
+    - Firebase/Analytics (= 3.3.0)
+  - FirebaseAnalytics (3.2.1):
     - FirebaseInstanceID (~> 1.0)
     - GoogleInterchangeUtilities (~> 1.2)
     - GoogleSymbolUtilities (~> 1.1)
     - GoogleUtilities (~> 1.3)
-  - FirebaseInstanceID (1.0.6)
+  - FirebaseInstanceID (1.0.7)
   - Google-Mobile-Ads-SDK (7.8.1)
   - GoogleInterchangeUtilities (1.2.1):
     - GoogleSymbolUtilities (~> 1.0)
@@ -68,22 +68,13 @@ PODS:
   - mopub-ios-sdk (4.7.0):
     - mopub-ios-sdk/MoPubSDK (= 4.7.0)
   - mopub-ios-sdk/MoPubSDK (4.7.0)
-  - OCMock (3.3)
+  - OCMock (3.3.1)
   - PDKTZipArchive (0.4.1)
   - pop (1.0.9)
   - RDHCollectionViewGridLayout (1.2.4)
-  - ReactiveCocoa (4.1.0):
-    - ReactiveCocoa/UI (= 4.1.0)
+  - ReactiveCocoa (4.2.1):
     - Result (~> 2.0)
-  - ReactiveCocoa/Core (4.1.0):
-    - ReactiveCocoa/no-arc
-    - Result (~> 2.0)
-  - ReactiveCocoa/no-arc (4.1.0):
-    - Result (~> 2.0)
-  - ReactiveCocoa/UI (4.1.0):
-    - ReactiveCocoa/Core
-    - Result (~> 2.0)
-  - Result (2.1.1)
+  - Result (2.1.2)
   - Rex (0.10.0):
     - ReactiveCocoa (~> 4.1)
   - SDWebImage (3.8.1):
@@ -94,9 +85,15 @@ PODS:
   - StylingKit/Freestyle (0.4.0)
   - StylingKit/Main (0.4.0):
     - StylingKit/Freestyle
-  - StylingKitThemes (0.1.1):
-    - StylingKitThemes/Core (= 0.1.1)
-  - StylingKitThemes/Core (0.1.1)
+  - StylingKitThemes (0.1.2):
+    - StylingKitThemes/Core (= 0.1.2)
+  - StylingKitThemes/Core (0.1.2):
+    - StylingKitThemes/Core/All (= 0.1.2)
+  - StylingKitThemes/Core/All (0.1.2):
+    - StylingKitThemes/Core/Icons
+    - StylingKitThemes/Core/Scripts
+  - StylingKitThemes/Core/Icons (0.1.2)
+  - StylingKitThemes/Core/Scripts (0.1.2)
   - TLIndexPathTools (0.4.3)
   - TPKeyboardAvoiding (1.3)
   - Tweaks (2.0.0)
@@ -157,10 +154,10 @@ CHECKOUT OPTIONS:
     :commit: 50948858dbe23b1f2a031651bafab4c60cda6da3
     :git: https://github.com/anton-matosov/MagicalRecord.git
   StylingKit:
-    :commit: 5958e7eb320db2fd7e27a3982923e1781218722b
+    :commit: 324da468b9f0188a24a202e9fb6fb1e51ef7bce6
     :git: "./LibPods/StylingKit"
   StylingKitThemes:
-    :commit: 0f59f14ec19ef86245005af12aea0c9975eff388
+    :commit: 4832a237c8b54e928a52ea261aabe0a0e01c5a7b
     :git: "./LibPods/StylingKitThemes"
 
 SPEC CHECKSUMS:
@@ -171,9 +168,9 @@ SPEC CHECKSUMS:
   Expecta: e1c022fcd33910b6be89c291d2775b3fe27a89fe
   Fabric: caf7580c725e64db144f610ac65cd60956911dc7
   FBDigitalFont: 20a6c7d54b1302aa77facca9cd6be2bc4e3342d4
-  Firebase: 6c80ac28d59d06bfd9152a7b6ea17625ca93183d
-  FirebaseAnalytics: 6f75b04e6bfb8e0b6e9ef298e04c24eea3b13863
-  FirebaseInstanceID: d014d574053a2fe84478f12f7bae96979e7051bb
+  Firebase: 6250071f0e2440a5c4c67b8cb6b868f868237ac3
+  FirebaseAnalytics: 0fd6532cb2c3d03cd5cf26ad295ccb091efd3104
+  FirebaseInstanceID: a9d923f3d0b6fbf9fac89310860357aaadc34be5
   Google-Mobile-Ads-SDK: 3c2a6656117989469bfe7645640aa1de024a4c6c
   GoogleInterchangeUtilities: def8415a862effc67d549d5b5b0b9c7a2f97d4de
   GoogleSymbolUtilities: 33117db1b5f290c6fbf259585e4885b4c84b98d7
@@ -185,16 +182,16 @@ SPEC CHECKSUMS:
   MagicalRecord: a29f08ef7700c697e718a2cfbf0e1cdff72322bf
   Masonry: a1a931a0d08870ed8ae415a2ea5ea68ebcac77df
   mopub-ios-sdk: e46b277cdb77b1745567b419742f77fed6865262
-  OCMock: d68685bde31f69cb61d518dcb39269080c78b5ed
+  OCMock: f3f61e6eaa16038c30caa5798c5e49d3307b6f22
   PDKTZipArchive: 22bbab52b49f46a3adf1acf134311fd252c43feb
   pop: f667631a5108a2e60d9e8797c9b32ddaf2080bce
   RDHCollectionViewGridLayout: 93f663dd0a195dd2fceaa5f962d95ac2be2a3131
-  ReactiveCocoa: d70004d7a366a7b8e87e60ce2347182c77701949
-  Result: 822c879f145943320cc80a9a8372378e3d699fe4
+  ReactiveCocoa: 5a42745f11ea236f405bb9ce5e97c5e3b23562dd
+  Result: 6e722d4a66b1408680dbfcdf51c0b1c4b706316a
   Rex: e7e002297c0eee11e57b20177151f758e91741ad
   SDWebImage: 35f9627a3e44b4f292a8a8ce6a531fa488239b91
-  StylingKit: 27251582281026038d4170cda4ddbdbaeb054a91
-  StylingKitThemes: 3e48902420e1ef2cddd8b7deafcc0235a872de8e
+  StylingKit: fe8971eb011bd6d74dc3e618ad6108053f16783c
+  StylingKitThemes: 22712826545a815d5539e1664c5ced577c3c09bd
   TLIndexPathTools: 3996139c3aa221b184f6e8958f6d4f70d478a90d
   TPKeyboardAvoiding: a5138f318c06fb3e151f886e18ce4a72695d9cbe
   Tweaks: 524fa47636cce3bf3a4d9156e980f10ae9480e81
