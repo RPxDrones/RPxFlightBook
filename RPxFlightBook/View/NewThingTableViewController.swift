@@ -7,8 +7,12 @@ import Foundation
 
 import ImagePickerSheetController
 import ImagePicker
+import Photos
 
-class NewThingTableViewController: UITableViewController, ImagePickerDelegate {
+class NewThingTableViewController: UITableViewController,
+        ImagePickerDelegate,
+        UIImagePickerControllerDelegate,
+        UINavigationControllerDelegate {
     @IBOutlet weak var imageButton: UIButton!
     @IBOutlet weak var nameText: UITextField!
     @IBOutlet weak var descriptionText: UITextView!
@@ -36,50 +40,94 @@ class NewThingTableViewController: UITableViewController, ImagePickerDelegate {
     }
 
     @IBAction func selectPhoto() {
-        let controller = ImagePickerSheetController(mediaType: .ImageAndVideo)
-        controller.addAction(ImagePickerAction(title: NSLocalizedString("Take Photo", comment: "Action Title"),
-                secondaryTitle: NSLocalizedString("Add comment", comment: "Action Title"), handler: {
-            _ in
-            self.presentImagePickerController(.Camera)
-        }, secondaryHandler: {
-            _, numberOfPhotos in
-            print("Comment \(numberOfPhotos) photos")
-        }))
+        let controller = ImagePickerSheetController(mediaType: .Image)
+        controller.maximumSelection = 1
+
         controller.addAction(ImagePickerAction(title: NSLocalizedString("Photo Library", comment: "Action Title"),
-                secondaryTitle: { NSString.localizedStringWithFormat(NSLocalizedString("ImagePickerSheet.button1.Send %lu Photo", comment: "Action Title"), $0) as String }, handler: {
+                secondaryTitle: NSLocalizedString("Use This Photo", comment: "Action Title"), handler: {
             _ in
-            self.presentImagePickerController(.PhotoLibrary)
+            self.selectFromPhotoLibrary()
         }, secondaryHandler: {
             _, numberOfPhotos in
-            print("Send \(controller.selectedImageAssets)")
+
+            print("Use \(numberOfPhotos) photos.")
+
+            if let asset = controller.selectedImageAssets.first {
+                let option = PHImageRequestOptions()
+                option.synchronous = true
+
+                PHImageManager.defaultManager().requestImageForAsset(asset,
+                        targetSize: CGSize(width: 300.0, height: 300.0),
+                        contentMode: .AspectFill,
+                        options: option) {
+                    (result, info) -> Void in
+
+                    self.selectedImage(result)
+                }
+            }
+        }))
+        controller.addAction(ImagePickerAction(title: NSLocalizedString("Take Photo", comment: "Action Title"),
+                secondaryTitle: "", handler: {
+            _ in
+            self.takePhoto()
+        }, secondaryHandler: {
+            _ in
         }))
         controller.addAction(ImagePickerAction(title: NSLocalizedString("Cancel", comment: "Action Title"), style: .Cancel, handler: {
             _ in
-            print("Cancelled")
         }))
 
         presentViewController(controller, animated: true, completion: nil)
     }
 
-    private func presentImagePickerController(source: UIImagePickerControllerSourceType) {
-//        UIImagePickerVie
 
-        let imagePickerController = ImagePickerController()
-//        imagePickerController.delegate = self
-        imagePickerController.imageLimit = 1
-        presentViewController(imagePickerController, animated: true, completion: nil)
+    private func selectFromPhotoLibrary() {
+        let imagePicker = UIImagePickerController()
+        imagePicker.delegate = self
+        imagePicker.allowsEditing = false
+        imagePicker.sourceType = .PhotoLibrary
+        presentViewController(imagePicker, animated: true, completion: nil)
+    }
+
+    private var imagePickerController: ImagePickerController!
+
+    private func takePhoto() {
+        self.imagePickerController = ImagePickerController()
+        self.imagePickerController.delegate = self
+        self.imagePickerController.imageLimit = 1
+
+        presentViewController(self.imagePickerController, animated: true, completion: nil)
     }
 
     func wrapperDidPress(images: [UIImage]) {
-
+        self.selectedImage(images.first)
+        self.imagePickerController.dismissViewControllerAnimated(true, completion: nil)
     }
+
     func doneButtonDidPress(images: [UIImage]) {
-
+        self.selectedImage(images.first)
+        self.imagePickerController.dismissViewControllerAnimated(true, completion: nil)
     }
+
     func cancelButtonDidPress() {
-
+        self.imagePickerController.dismissViewControllerAnimated(true, completion: nil)
     }
 
+    func imagePickerController(_ picker: UIImagePickerController!, didFinishPickingMediaWithInfo info: [String:AnyObject]) {
+        self.selectedImage(info[UIImagePickerControllerOriginalImage] as! UIImage?)
+
+        picker.dismissViewControllerAnimated(true, completion: nil)
+    }
+
+    func imagePickerControllerDidCancel(_ picker: UIImagePickerController!) {
+        picker.dismissViewControllerAnimated(true, completion: nil)
+    }
+
+    private func selectedImage(_ result: UIImage?) {
+        if let image = result {
+            self.imageButton.setImage(image, forState: .Normal)
+        }
+    }
 
     @IBAction func save() {
     }

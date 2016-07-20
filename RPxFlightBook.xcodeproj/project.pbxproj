@@ -41,6 +41,7 @@
 		A094204E3FBFA08CDDDF73E3 /* FlightBookRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09424A812A49DA5D0749DE3 /* FlightBookRecord.swift */; };
 		A09420AB649A2F27849ACAD5 /* _RPxRCModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09422F48C93F66E8BD186D0 /* _RPxRCModel.swift */; };
 		A09421018454D9187EACD1B2 /* FlightBookViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094259A2F3239DAA2B283E5 /* FlightBookViewController.swift */; };
+		A094210CBACE940B6DF2352E /* NavigationBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09421E1ED6B05C0D205F1D4 /* NavigationBar.swift */; };
 		A094214F3A57A70CCA53F277 /* GlassView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942A51D9F66D68337A8327 /* GlassView.swift */; };
 		A0942165299009ED659804C6 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A094233C6C49F66EB7EB3528 /* GoogleService-Info.plist */; };
 		A094221AB16AE4450CF936BC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A09429ECFEC3790D3DFBA7D6 /* LaunchScreen.storyboard */; };
@@ -50,7 +51,6 @@
 		A09423201FA5E737EA44138C /* FlightLogViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942A012FA41BE8CC6D8D7E /* FlightLogViewModel.swift */; };
 		A09424F3962565FD10791FE3 /* NewBatteryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942FC8C3DEF2E5758C31AD /* NewBatteryViewController.swift */; };
 		A09425BA4EE48CC26B1E1ACB /* FlightLogEntryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942697AC36077067AEBF5F /* FlightLogEntryViewModel.swift */; };
-		A09425E0D730FCB316800AD8 /* NavController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09426C20485F7103A877602 /* NavController.swift */; };
 		A09425E0D840EB1E84BD81B7 /* FlightTrackerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094218F3CC92A09B3F6689A /* FlightTrackerViewController.swift */; };
 		A0942605A451207784823684 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09428C8391CBFDE9BC519C9 /* AppDelegate.swift */; };
 		A09427AAA76A04B3179C217F /* Battery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09429146978F599576536EF /* Battery.swift */; };
@@ -213,6 +213,7 @@
 		A0942025FC04F2EB2AD50B4E /* AlertWindow.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AlertWindow.swift; sourceTree = "<group>"; };
 		A094217FD84F95DD2A0B742D /* Entity.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Entity.swift; sourceTree = "<group>"; };
 		A094218F3CC92A09B3F6689A /* FlightTrackerViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightTrackerViewController.swift; sourceTree = "<group>"; };
+		A09421E1ED6B05C0D205F1D4 /* NavigationBar.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NavigationBar.swift; sourceTree = "<group>"; };
 		A09421E926528A59223608B6 /* FlightBookDataStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightBookDataStore.swift; sourceTree = "<group>"; };
 		A0942233B6D6E405D2A10E57 /* NavigationController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NavigationController.swift; sourceTree = "<group>"; };
 		A09422F48C93F66E8BD186D0 /* _RPxRCModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = _RPxRCModel.swift; sourceTree = "<group>"; };
@@ -231,7 +232,6 @@
 		A09425FA70B33D77F4029F5F /* AppDelegate-PushNotifications.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "AppDelegate-PushNotifications.swift"; sourceTree = "<group>"; };
 		A0942697AC36077067AEBF5F /* FlightLogEntryViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightLogEntryViewModel.swift; sourceTree = "<group>"; };
 		A09426BF4E8E1A4FF50711F9 /* FlightBookInMemoryDataStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightBookInMemoryDataStore.swift; sourceTree = "<group>"; };
-		A09426C20485F7103A877602 /* NavController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NavController.swift; sourceTree = "<group>"; };
 		A0942788B822F26C19CE02A5 /* Formatters.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
 		A09427D09B1F5845715B4CC2 /* GlassViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlassViewController.swift; sourceTree = "<group>"; };
 		A094280B7E2D57593D3A9A7C /* RPxFlightBookModel.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = RPxFlightBookModel.xcdatamodel; sourceTree = "<group>"; };
@@ -430,6 +430,7 @@
 				A0942A51D9F66D68337A8327 /* GlassView.swift */,
 				A09427D09B1F5845715B4CC2 /* GlassViewController.swift */,
 				A094255DD890519B78374E05 /* UITableView+Extensions.swift */,
+				A09421E1ED6B05C0D205F1D4 /* NavigationBar.swift */,
 			);
 			path = UIToolKit;
 			sourceTree = "<group>";
@@ -502,7 +503,6 @@
 				A0942FC8C3DEF2E5758C31AD /* NewBatteryViewController.swift */,
 				A0942D0188F367D792EA2325 /* NewModelViewController.swift */,
 				A09420040BD68F3CB93AC3E4 /* NewThingTableViewController.swift */,
-				A09426C20485F7103A877602 /* NavController.swift */,
 			);
 			path = View;
 			sourceTree = "<group>";
@@ -1090,8 +1090,8 @@
 				A09424F3962565FD10791FE3 /* NewBatteryViewController.swift in Sources */,
 				A0942C46778E84583F4E52BC /* NewModelViewController.swift in Sources */,
 				A09422F49C5E73CE0B18FD71 /* NewThingTableViewController.swift in Sources */,
-				A09425E0D730FCB316800AD8 /* NavController.swift in Sources */,
 				A09422BC9AF25C92095C927D /* UITableView+Extensions.swift in Sources */,
+				A094210CBACE940B6DF2352E /* NavigationBar.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

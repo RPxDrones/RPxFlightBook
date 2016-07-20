@@ -8,6 +8,8 @@ import UIKit
 @IBDesignable
 public class NibDesignable: UIView {
 
+    @IBInspectable var bundleIdentifier: String?
+
     // MARK: - Initializer
     public override init(frame: CGRect) {
         super.init(frame: frame)
@@ -45,7 +47,8 @@ public class NibDesignable: UIView {
         - returns: UIView instance loaded from a nib file.
     */
     public func loadNib() -> UIView {
-        let bundle = NSBundle(forClass: self.dynamicType)
+        var bundle: NSBundle
+        bundle = NSBundle(forClass: self.classForCoder)
         let nibName = self.nibName()
         let xib = bundle.loadNibNamed(nibName, owner: self, options: nil)
         return xib[0] as! UIView
@@ -57,6 +60,6 @@ public class NibDesignable: UIView {
         - returns: Name of a single view nib file.
     */
     public func nibName() -> String {
-        return self.dynamicType.description().componentsSeparatedByString(".").last!
+        return self.classForCoder.description().componentsSeparatedByString(".").last!
     }
 }
