@@ -26,6 +26,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
         StylingKit.sharedKit().startStyling();
 
+        // TODO: Change to UITableView background color. Issue exists on iOS 9.2 - 9.3.3(latest to date)
+        UITableView.appearance().backgroundColor = UIColor.clearColor()
+
         print("Home director: {}", NSHomeDirectory(), terminator: "")
         MagicalRecord.setupCoreDataStackWithAutoMigratingSqliteStoreNamed("RPxFlightBookModel")
 
