@@ -20,6 +20,14 @@ class NewThingTableViewController: UITableViewController,
 
     @IBOutlet weak var saveButton: UIBarButtonItem!
 
+    private var selectedImage: UIImage? {
+        didSet {
+            if let image = self.selectedImage {
+                self.imageButton.setImage(image, forState: .Normal)
+            }
+        }
+    }
+
     override func viewDidLoad() {
         super.viewDidLoad()
 
@@ -48,9 +56,7 @@ class NewThingTableViewController: UITableViewController,
             _ in
             self.selectFromPhotoLibrary()
         }, secondaryHandler: {
-            _, numberOfPhotos in
-
-            print("Use \(numberOfPhotos) photos.")
+            _ in
 
             if let asset = controller.selectedImageAssets.first {
                 let option = PHImageRequestOptions()
@@ -60,9 +66,9 @@ class NewThingTableViewController: UITableViewController,
                         targetSize: CGSize(width: 300.0, height: 300.0),
                         contentMode: .AspectFill,
                         options: option) {
-                    (result, info) -> Void in
+                    (selectedImage, info) -> Void in
 
-                    self.selectedImage(result)
+                    self.selectedImage = selectedImage
                 }
             }
         }))
@@ -100,12 +106,12 @@ class NewThingTableViewController: UITableViewController,
     }
 
     func wrapperDidPress(images: [UIImage]) {
-        self.selectedImage(images.first)
+        self.selectedImage = images.first
         self.imagePickerController.dismissViewControllerAnimated(true, completion: nil)
     }
 
     func doneButtonDidPress(images: [UIImage]) {
-        self.selectedImage(images.first)
+        self.selectedImage = images.first
         self.imagePickerController.dismissViewControllerAnimated(true, completion: nil)
     }
 
@@ -114,19 +120,13 @@ class NewThingTableViewController: UITableViewController,
     }
 
     func imagePickerController(_ picker: UIImagePickerController!, didFinishPickingMediaWithInfo info: [String:AnyObject]) {
-        self.selectedImage(info[UIImagePickerControllerOriginalImage] as! UIImage?)
+        self.selectedImage = (info[UIImagePickerControllerEditedImage] ?? info[UIImagePickerControllerOriginalImage]) as! UIImage?
 
         picker.dismissViewControllerAnimated(true, completion: nil)
     }
 
     func imagePickerControllerDidCancel(_ picker: UIImagePickerController!) {
         picker.dismissViewControllerAnimated(true, completion: nil)
-    }
-
-    private func selectedImage(_ result: UIImage?) {
-        if let image = result {
-            self.imageButton.setImage(image, forState: .Normal)
-        }
     }
 
     @IBAction func save() {
