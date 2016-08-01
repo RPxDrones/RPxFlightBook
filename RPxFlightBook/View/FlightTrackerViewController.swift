@@ -36,14 +36,20 @@ class FlightTrackerViewController: UIViewController {
         self.startSaveButton.rex_pressed.value = CocoaAction(self.viewModel.startOrSaveAction, input: Void())
         self.pauseTimerButton.rex_pressed.value = CocoaAction(self.viewModel.pauseOrResumeAction, input: Void())
         self.resetTimerButton.rex_pressed.value = CocoaAction(self.viewModel.resetAction, input: Void())
+
+        let endEditingTap = UITapGestureRecognizer(target: self, action: "handleTap:")
+        endEditingTap.cancelsTouchesInView = false
+        self.view.addGestureRecognizer(endEditingTap)
+    }
+
+    func handleTap(sender: UITapGestureRecognizer) {
+        if sender.state == .Ended {
+            self.view.endEditing(true)
+        }
     }
 
     override func preferredStatusBarStyle() -> UIStatusBarStyle {
         return .LightContent;
-    }
-
-    override func touchesBegan(touches: Set<UITouch>, withEvent event: UIEvent?) {
-        self.view.endEditing(true)
     }
 }
 
