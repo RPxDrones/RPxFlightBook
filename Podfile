@@ -18,8 +18,8 @@ target 'RPxFlightBook' do
   pod 'RDHCollectionViewGridLayout'
 
   pod 'FBDigitalFont', '~> 0.0.4' # for digital stopwatch
-  pod 'StylingKit', :git => "./LibPods/StylingKit"
-  pod 'StylingKitThemes', :git => "./LibPods/StylingKitThemes"
+  pod 'StylingKit', :path => "./LibPods/StylingKit"
+  pod 'StylingKitThemes', :path => "./LibPods/StylingKitThemes"
   pod 'MagicalRecord', :git => "https://github.com/anton-matosov/MagicalRecord.git", :branch => 'shorthand-private-swift'
 
   pod 'SDWebImage'
