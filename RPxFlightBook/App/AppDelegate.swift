@@ -24,12 +24,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 #endif
         Fabric.with([MoPub.self])
 
-        StylingKit.sharedKit().startStyling();
+        self.setupStyling()
 
-        // TODO: Change to UITableView background color. Issue exists on iOS 9.2 - 9.3.3(latest to date)
-        UITableView.appearance().backgroundColor = UIColor.clearColor()
-
-        print("Home director: {}", NSHomeDirectory(), terminator: "")
+        print("Home director: {}", NSHomeDirectory())
         MagicalRecord.setupCoreDataStackWithAutoMigratingSqliteStoreNamed("RPxFlightBookModel")
 
         Lookback.setupWithAppToken("G9bxjqRtxzebdAMtB")
@@ -47,7 +44,17 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         return true
     }
 
-    func setupInjections() {
+    private func setupStyling() {
+        StylingKit.sharedKit().startStyling();
+
+        // Issue exists on iOS 9.2 - 9.3.3(latest to date)
+        let tableView = UITableView()
+        tableView.styleClass = "table-view"
+        tableView.layoutIfNeeded()
+        UITableView.appearance().backgroundColor = tableView.backgroundColor
+    }
+
+    private func setupInjections() {
 //        GlobalDataStore.flightLog = FlightBookCoreDataStore()
         GlobalDataStore.flightBook = FlightBookInMemoryDataStore()
     }
