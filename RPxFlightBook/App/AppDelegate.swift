@@ -46,12 +46,6 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
     private func setupStyling() {
         StylingKit.sharedKit().startStyling();
-
-        // Issue exists on iOS 9.2 - 9.3.3(latest to date)
-        let tableView = UITableView()
-        tableView.styleClass = "table-view"
-        tableView.layoutIfNeeded()
-        UITableView.appearance().backgroundColor = tableView.backgroundColor
     }
 
     private func setupInjections() {
