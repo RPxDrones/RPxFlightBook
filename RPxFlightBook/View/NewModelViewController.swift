@@ -6,4 +6,9 @@
 import Foundation
 
 class NewModelViewController: NewThingTableViewController {
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+    }
+
 }

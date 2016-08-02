@@ -6,5 +6,7 @@
 import Foundation
 
 class NewBatteryViewController: NewThingTableViewController {
-
+    override func viewDidLoad() {
+        super.viewDidLoad()
+    }
 }
