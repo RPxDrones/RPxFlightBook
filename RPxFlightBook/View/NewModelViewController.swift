@@ -5,5 +5,5 @@
 
 import Foundation
 
-class NewModelViewController {
+class NewModelViewController: NewThingTableViewController {
 }

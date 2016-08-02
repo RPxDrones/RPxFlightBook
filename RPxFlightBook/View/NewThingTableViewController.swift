@@ -20,7 +20,10 @@ class NewThingTableViewController: UITableViewController,
 
     @IBOutlet weak var saveButton: UIBarButtonItem!
 
-    private var selectedImage: UIImage? {
+    public var saved = false
+    public var name = ""
+    public var detailedDescription = ""
+    public var selectedImage: UIImage? {
         didSet {
             if let image = self.selectedImage {
                 self.imageButton.setImage(image, forState: .Normal)
@@ -119,17 +122,22 @@ class NewThingTableViewController: UITableViewController,
         self.imagePickerController.dismissViewControllerAnimated(true, completion: nil)
     }
 
-    func imagePickerController(_ picker: UIImagePickerController!, didFinishPickingMediaWithInfo info: [String:AnyObject]) {
+    private func imagePickerController(_ picker: UIImagePickerController!, didFinishPickingMediaWithInfo info: [String:AnyObject]) {
         self.selectedImage = (info[UIImagePickerControllerEditedImage] ?? info[UIImagePickerControllerOriginalImage]) as! UIImage?
 
         picker.dismissViewControllerAnimated(true, completion: nil)
     }
 
-    func imagePickerControllerDidCancel(_ picker: UIImagePickerController!) {
+    private func imagePickerControllerDidCancel(_ picker: UIImagePickerController!) {
         picker.dismissViewControllerAnimated(true, completion: nil)
     }
 
-    @IBAction func save() {
+    @IBAction private func save() {
+        self.name = self.nameText.text ?? ""
+        self.detailedDescription = self.descriptionText.text ?? ""
+        self.saved = true
+
+        dismiss()
     }
 
     @IBAction func dismiss() {

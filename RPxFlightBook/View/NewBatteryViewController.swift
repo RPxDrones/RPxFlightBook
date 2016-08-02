@@ -5,6 +5,6 @@
 
 import Foundation
 
-class NewBatteryViewController : NewThingTableViewController {
+class NewBatteryViewController: NewThingTableViewController {
 
 }
