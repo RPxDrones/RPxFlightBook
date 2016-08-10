@@ -15,6 +15,7 @@
 		7C576F781D25E67000C32614 /* ReactiveCocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C576F771D25E67000C32614 /* ReactiveCocoa.framework */; };
 		7C576F7A1D25E67500C32614 /* Rex.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C576F791D25E67500C32614 /* Rex.framework */; };
 		7C576F7C1D25E67E00C32614 /* CocoaLumberjack.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C576F7B1D25E67E00C32614 /* CocoaLumberjack.framework */; };
+		7C73CD201D5B7D5D005DB60B /* ImageButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09423D20DAA4519849511F0 /* ImageButton.swift */; };
 		7C8547F31C5575F8006C800B /* AlertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942C6881B3CE230F68F798 /* AlertView.swift */; };
 		7C8547F41C5575FC006C800B /* AlertWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942025FC04F2EB2AD50B4E /* AlertWindow.swift */; };
 		7C8548111C558542006C800B /* Favicon_filled.svg in Resources */ = {isa = PBXBuildFile; fileRef = 7C8548101C558542006C800B /* Favicon_filled.svg */; };
@@ -219,6 +220,7 @@
 		A09422F48C93F66E8BD186D0 /* _RPxRCModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = _RPxRCModel.swift; sourceTree = "<group>"; };
 		A094233C6C49F66EB7EB3528 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.info; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		A0942350710EEBF137431C44 /* Settings.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = Settings.bundle; sourceTree = "<group>"; };
+		A09423D20DAA4519849511F0 /* ImageButton.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ImageButton.swift; sourceTree = "<group>"; };
 		A094240612CB9BFBF1DAE3C0 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = RPxFlightBook/Base.lproj/LaunchScreen.storyboard; sourceTree = SOURCE_ROOT; };
 		A094241EBA6BFFFF82B89644 /* RCModelViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RCModelViewModel.swift; sourceTree = "<group>"; };
 		A09424365B1224752BCC1495 /* GlobalDataStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlobalDataStore.swift; sourceTree = "<group>"; };
@@ -431,6 +433,7 @@
 				A09427D09B1F5845715B4CC2 /* GlassViewController.swift */,
 				A094255DD890519B78374E05 /* UITableView+Extensions.swift */,
 				A09421E1ED6B05C0D205F1D4 /* NavigationBar.swift */,
+				A09423D20DAA4519849511F0 /* ImageButton.swift */,
 			);
 			path = UIToolKit;
 			sourceTree = "<group>";
@@ -1122,6 +1125,7 @@
 				7C98F7341BB934980010F40F /* NibDesignable.swift in Sources */,
 				A0942261BC70B552DA63B824 /* AutolayoutContainerView.swift in Sources */,
 				7C8547F31C5575F8006C800B /* AlertView.swift in Sources */,
+				7C73CD201D5B7D5D005DB60B /* ImageButton.swift in Sources */,
 				A0942C5B18191E7C995444F3 /* UIView+Inspectables.swift in Sources */,
 				A0942B6498775F18F4716367 /* NavigationController.swift in Sources */,
 				A094214F3A57A70CCA53F277 /* GlassView.swift in Sources */,

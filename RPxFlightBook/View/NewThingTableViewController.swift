@@ -26,7 +26,7 @@ class NewThingTableViewController: UITableViewController,
     public var selectedImage: UIImage? {
         didSet {
             if let image = self.selectedImage {
-                self.imageButton.setImage(image, forState: .Normal)
+                self.imageButton.setBackgroundImage(image, forState: .Normal)
             }
         }
     }
