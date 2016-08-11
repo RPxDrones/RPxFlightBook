@@ -128,7 +128,7 @@
                                                             <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="button picker"/>
                                                         </userDefinedRuntimeAttributes>
                                                         <connections>
-                                                            <segue destination="B0W-cv-dlM" kind="presentation" id="toN-N6-Xa6"/>
+                                                            <action selector="selectModel" destination="9pv-A4-QxB" eventType="touchUpInside" id="9ao-JV-0Iv"/>
                                                         </connections>
                                                     </button>
                                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="bottom" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qBY-n3-NC8" customClass="ImageButton" customModule="UIToolKit">
@@ -140,7 +140,7 @@
                                                             <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="button picker"/>
                                                         </userDefinedRuntimeAttributes>
                                                         <connections>
-                                                            <segue destination="Zz6-Zp-BLX" kind="presentation" id="iGD-AT-n8g"/>
+                                                            <action selector="selectBattery" destination="9pv-A4-QxB" eventType="touchUpInside" id="Yty-Pk-QpH"/>
                                                         </connections>
                                                     </button>
                                                 </subviews>
@@ -182,7 +182,7 @@
                                             <constraint firstAttribute="height" constant="1" id="peY-lg-XfS"/>
                                         </constraints>
                                     </view>
-                                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="tDU-hV-alK" customClass="QuickSelectionCollectionView" customModule="RPxFlightBook" customModuleProvider="target">
+                                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" delaysContentTouches="NO" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="tDU-hV-alK" customClass="QuickSelectionCollectionView" customModule="RPxFlightBook" customModuleProvider="target">
                                         <rect key="frame" x="0.0" y="447" width="600" height="100"/>
                                         <constraints>
                                             <constraint firstAttribute="height" priority="999" constant="100" id="TIQ-c8-PLt"/>
@@ -247,23 +247,27 @@
                                                     <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
                                                     <autoresizingMask key="autoresizingMask"/>
                                                     <subviews>
-                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="+" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="3" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eNx-qz-yBt">
+                                                        <imageView userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Add" translatesAutoresizingMaskIntoConstraints="NO" id="GHh-nt-974">
                                                             <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
-                                                            <fontDescription key="fontDescription" type="system" pointSize="72"/>
-                                                            <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
-                                                            <nil key="highlightedColor"/>
-                                                        </label>
+                                                            <color key="tintColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                                        </imageView>
                                                     </subviews>
                                                     <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
                                                 </view>
                                                 <constraints>
-                                                    <constraint firstItem="eNx-qz-yBt" firstAttribute="top" secondItem="P5T-tQ-lzy" secondAttribute="top" id="2A6-sb-I3E"/>
-                                                    <constraint firstAttribute="trailing" secondItem="eNx-qz-yBt" secondAttribute="trailing" id="8au-IH-SoA"/>
-                                                    <constraint firstAttribute="bottom" secondItem="eNx-qz-yBt" secondAttribute="bottom" id="gea-Tq-iHZ"/>
-                                                    <constraint firstItem="eNx-qz-yBt" firstAttribute="leading" secondItem="P5T-tQ-lzy" secondAttribute="leading" id="tsW-Eo-ygZ"/>
+                                                    <constraint firstAttribute="trailing" secondItem="GHh-nt-974" secondAttribute="trailing" id="9Rv-05-x3q"/>
+                                                    <constraint firstItem="GHh-nt-974" firstAttribute="top" secondItem="P5T-tQ-lzy" secondAttribute="top" id="cY1-54-AUp"/>
+                                                    <constraint firstItem="GHh-nt-974" firstAttribute="leading" secondItem="P5T-tQ-lzy" secondAttribute="leading" id="dbA-IH-yQB"/>
+                                                    <constraint firstAttribute="bottom" secondItem="GHh-nt-974" secondAttribute="bottom" id="z63-vr-cak"/>
                                                 </constraints>
+                                                <connections>
+                                                    <outlet property="image" destination="GHh-nt-974" id="Lis-Hk-Cih"/>
+                                                </connections>
                                             </collectionViewCell>
                                         </cells>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="collection-view"/>
+                                        </userDefinedRuntimeAttributes>
                                     </collectionView>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rIA-1N-5yI">
                                         <rect key="frame" x="0.0" y="547" width="600" height="49"/>
@@ -325,6 +329,8 @@
                         <outlet property="startSaveButton" destination="rIA-1N-5yI" id="elL-zw-e1k"/>
                         <outlet property="timeLabel" destination="JKp-dq-WJf" id="wRO-ts-cUZ"/>
                         <outlet property="topControlsArea" destination="RUO-Tu-qnG" id="doX-gL-iPT"/>
+                        <segue destination="B0W-cv-dlM" kind="presentation" identifier="NewModel" id="3x1-4S-qC9"/>
+                        <segue destination="Zz6-Zp-BLX" kind="presentation" identifier="NewBattery" id="AZF-9L-Ubl"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="W5J-7L-Pyd" sceneMemberID="firstResponder"/>
@@ -348,7 +354,7 @@
                                         <rect key="frame" x="0.0" y="64" width="320" height="323"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="gfE-OE-DAZ" id="XMW-R4-KPx">
-                                            <rect key="frame" x="0.0" y="0.0" width="320" height="323"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="320" height="322.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <button opaque="NO" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zCf-Ld-H7R" customClass="ImageButton" customModule="UIToolKit">
@@ -383,7 +389,7 @@
                                         <rect key="frame" x="0.0" y="387" width="320" height="44"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="lsy-kv-g08" id="ptY-lj-L6s">
-                                            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="320" height="43.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="JDs-hE-dth">
@@ -407,7 +413,7 @@
                                         <rect key="frame" x="0.0" y="431" width="320" height="167"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="UFe-Iq-1zM" id="eSr-rS-xv8">
-                                            <rect key="frame" x="0.0" y="0.0" width="320" height="167"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="320" height="166.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="rbg-Rv-tyr">
@@ -491,7 +497,7 @@
                                         <rect key="frame" x="0.0" y="0.0" width="600" height="48"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="EK2-o9-n3X" id="Mjl-D0-Utc">
-                                            <rect key="frame" x="0.0" y="0.0" width="600" height="48"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="600" height="47.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="1000" horizontalCompressionResistancePriority="1000" misplaced="YES" text="Summary" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OuX-Yu-3vL">
@@ -536,7 +542,7 @@
                                         <rect key="frame" x="0.0" y="48" width="600" height="48"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="uov-AN-fDY" id="cj0-RY-3li">
-                                            <rect key="frame" x="0.0" y="0.0" width="600" height="48"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="600" height="47.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <view contentMode="scaleToFill" misplaced="YES" translatesAutoresizingMaskIntoConstraints="NO" id="OXG-xX-bDc" customClass="LabelEditor" customModule="UIToolKit">
@@ -581,7 +587,7 @@
                                         <rect key="frame" x="0.0" y="96" width="600" height="48"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="gdl-gs-hLI" id="ChZ-OI-ysH">
-                                            <rect key="frame" x="0.0" y="0.0" width="600" height="48"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="600" height="47.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <segmentedControl opaque="NO" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="wg2-Zw-TZo">
@@ -621,7 +627,7 @@
                                         <rect key="frame" x="0.0" y="144" width="600" height="48"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="tdF-Xa-wYr" id="9t7-Ld-dzh">
-                                            <rect key="frame" x="0.0" y="0.0" width="600" height="48"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="600" height="47.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="lQm-xb-zWD">
@@ -659,7 +665,7 @@
                                         <rect key="frame" x="0.0" y="192" width="600" height="48"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="zgb-Q0-x5A" id="txM-Bw-cvc">
-                                            <rect key="frame" x="0.0" y="0.0" width="600" height="48"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="600" height="47.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="88I-ZA-qT7">
@@ -692,7 +698,7 @@
                                         <rect key="frame" x="0.0" y="240" width="600" height="48"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="ZYi-At-Yau" id="xo0-o0-5mG">
-                                            <rect key="frame" x="0.0" y="0.0" width="600" height="48"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="600" height="47.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="I9r-Tw-f0a">
@@ -1120,7 +1126,7 @@
                                         <rect key="frame" x="0.0" y="0.0" width="320" height="323"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="acx-PE-MzM" id="riv-7v-B5n">
-                                            <rect key="frame" x="0.0" y="0.0" width="320" height="323"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="320" height="322.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <button opaque="NO" contentMode="scaleAspectFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="kZm-BN-ZcE" customClass="ImageButton" customModule="RPxFlightBook" customModuleProvider="target">
@@ -1155,7 +1161,7 @@
                                         <rect key="frame" x="0.0" y="323" width="320" height="44"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="zcJ-ce-Mkh" id="SGq-U5-5dZ">
-                                            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="320" height="43.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="8sq-kd-63x">
@@ -1179,7 +1185,7 @@
                                         <rect key="frame" x="0.0" y="367" width="320" height="167"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="YBx-gw-F7o" id="y39-JW-Qtp">
-                                            <rect key="frame" x="0.0" y="0.0" width="320" height="167"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="320" height="166.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="86u-LL-lTf">
@@ -1264,7 +1270,7 @@
                                         <rect key="frame" x="0.0" y="64" width="320" height="323"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="yzc-xJ-sAW" id="BK5-5a-cBQ">
-                                            <rect key="frame" x="0.0" y="0.0" width="320" height="323"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="320" height="322.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <button opaque="NO" contentMode="center" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Vhg-pk-Z5K" customClass="ImageButton" customModule="UIToolKit">
@@ -1299,7 +1305,7 @@
                                         <rect key="frame" x="0.0" y="387" width="320" height="44"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="yip-GN-Xuy" id="2qL-9r-J4d">
-                                            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="320" height="43.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="WPU-Dh-Uwy">
@@ -1323,7 +1329,7 @@
                                         <rect key="frame" x="0.0" y="431" width="320" height="167"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="Mol-WU-gV1" id="GfQ-Zr-Dt5">
-                                            <rect key="frame" x="0.0" y="0.0" width="320" height="167"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="320" height="166.5"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
                                                 <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="ANl-xf-RQi">
@@ -1414,6 +1420,7 @@
         </scene>
     </scenes>
     <resources>
+        <image name="Add" width="38" height="38"/>
         <image name="BatteryPlaceholder" width="320" height="320"/>
         <image name="CopterPlaceholder" width="320" height="320"/>
         <image name="iconFlightLog" width="29" height="31"/>

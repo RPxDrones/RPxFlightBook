@@ -48,6 +48,19 @@ class FlightTrackerViewController: UIViewController {
         }
     }
 
+    @IBAction func selectModel() {
+        toggleQuickSelection()
+    }
+
+    private func toggleQuickSelection() {
+        UIView.animateWithDuration(0.3) {
+            self.quickSelectionCollectionView.hidden = !self.quickSelectionCollectionView.hidden
+        }
+    }
+
+    @IBAction func selectBattery() {
+    }
+
     override func preferredStatusBarStyle() -> UIStatusBarStyle {
         return .LightContent;
     }
