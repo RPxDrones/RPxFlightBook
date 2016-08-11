@@ -9,7 +9,7 @@ class FlightTrackerViewModel {
 
     typealias ButtonAction = Action<Void, Void, NoError>
 
-    var currentTime = MutableProperty<String>("")
+    var currentTime = MutableProperty<String?>("")
     var pauseResumeTitle = MutableProperty<String>("")
     var startStopTitle = MutableProperty<String>("")
     var flightLog = MutableProperty<String>("")

@@ -98,28 +98,26 @@ class NewThingTableViewController: UITableViewController,
         presentViewController(imagePicker, animated: true, completion: nil)
     }
 
-    private var imagePickerController: ImagePickerController!
-
     private func takePhoto() {
-        self.imagePickerController = ImagePickerController()
-        self.imagePickerController.delegate = self
-        self.imagePickerController.imageLimit = 1
+        let imagePickerController = ImagePickerController()
+        imagePickerController.delegate = self
+        imagePickerController.imageLimit = 1
 
-        presentViewController(self.imagePickerController, animated: true, completion: nil)
+        presentViewController(imagePickerController, animated: true, completion: nil)
     }
 
-    func wrapperDidPress(images: [UIImage]) {
+    func wrapperDidPress(imagePicker: ImagePickerController, images: [UIImage]) {
         self.selectedImage = images.first
-        self.imagePickerController.dismissViewControllerAnimated(true, completion: nil)
+        imagePicker.dismissViewControllerAnimated(true, completion: nil)
     }
 
-    func doneButtonDidPress(images: [UIImage]) {
+    func doneButtonDidPress(imagePicker: ImagePickerController, images: [UIImage]) {
         self.selectedImage = images.first
-        self.imagePickerController.dismissViewControllerAnimated(true, completion: nil)
+        imagePicker.dismissViewControllerAnimated(true, completion: nil)
     }
 
-    func cancelButtonDidPress() {
-        self.imagePickerController.dismissViewControllerAnimated(true, completion: nil)
+    func cancelButtonDidPress(imagePicker: ImagePickerController) {
+        imagePicker.dismissViewControllerAnimated(true, completion: nil)
     }
 
     private func imagePickerController(_ picker: UIImagePickerController!, didFinishPickingMediaWithInfo info: [String:AnyObject]) {
