@@ -3,13 +3,17 @@ platform :ios, '9.0'
 inhibit_all_warnings!
 use_frameworks!
 
-target 'RPxFlightBook' do
+def toolkit_common
   pod 'Masonry'
   pod 'CocoaLumberjack/Swift'
   pod 'BlocksKit', :git => "https://github.com/anton-matosov/BlocksKit.git", :branch => 'next'
 
   pod 'ReactiveCocoa', "4.1.0"
   pod 'Rex'
+end
+
+target 'RPxFlightBook' do
+  toolkit_common
 
   pod 'UITextView+Placeholder'
   pod 'UICollectionViewRightAlignedLayout'
@@ -52,14 +56,26 @@ target 'RPxFlightBook' do
   pod "ImagePickerSheetController"
 end
 
-target 'RPxFlightBookTests' do
+
+target 'UIToolKit' do
+  toolkit_common
+end
+
+target 'UtilsKit' do
+
+end
+
+def common_test
   pod 'OCMock'
   pod 'Expecta'
 end
 
+target 'RPxFlightBookTests' do
+  common_test
+end
+
 target 'RPxFlightBookUITests' do
-  pod 'OCMock'
-  pod 'Expecta'
+  common_test
 end
 
 post_install do |installer|
