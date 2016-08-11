@@ -19,6 +19,7 @@ class FlightTrackerViewController: UIViewController {
     @IBOutlet weak var selectBatteryButton: UIButton!
     @IBOutlet weak var topControlsArea: UIView!
     @IBOutlet weak var quickSelectionCollectionView: UICollectionView!
+    @IBOutlet weak var quickSelectionSeparator: UIView!
 
     private var viewModel = FlightTrackerViewModel()
 
@@ -26,6 +27,7 @@ class FlightTrackerViewController: UIViewController {
         super.viewDidLoad()
 
         self.quickSelectionCollectionView.hidden = true
+        self.quickSelectionSeparator.hidden = true
 
         self.timeLabel.rex_text <~ self.viewModel.currentTime
         self.pauseTimerButton.rex_title <~ self.viewModel.pauseResumeTitle
@@ -53,8 +55,10 @@ class FlightTrackerViewController: UIViewController {
     }
 
     private func toggleQuickSelection() {
-        UIView.animateWithDuration(0.3) {
+        UIView.animateWithDuration(0.2) {
             self.quickSelectionCollectionView.hidden = !self.quickSelectionCollectionView.hidden
+
+            self.quickSelectionSeparator.hidden = self.quickSelectionCollectionView.hidden
         }
     }
 
