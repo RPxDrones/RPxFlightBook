@@ -29,34 +29,34 @@ PODS:
   - CocoaLumberjack/Swift (2.3.0):
     - CocoaLumberjack/Extensions
   - COSTouchVisualizer (1.0.6)
-  - Crashlytics (3.7.2):
+  - Crashlytics (3.7.3):
     - Fabric (~> 1.6.3)
   - Expecta (1.0.5)
-  - Fabric (1.6.7)
+  - Fabric (1.6.8)
   - FBDigitalFont (0.0.4)
-  - Firebase (3.3.0):
-    - Firebase/Core (= 3.3.0)
-  - Firebase/Analytics (3.3.0):
-    - FirebaseAnalytics (= 3.2.1)
-  - Firebase/Core (3.3.0):
-    - Firebase/Analytics (= 3.3.0)
-  - FirebaseAnalytics (3.2.1):
+  - Firebase (3.4.0):
+    - Firebase/Core (= 3.4.0)
+  - Firebase/Analytics (3.4.0):
+    - FirebaseAnalytics (~> 3.3)
+  - Firebase/Core (3.4.0):
+    - Firebase/Analytics
+  - FirebaseAnalytics (3.3.0):
     - FirebaseInstanceID (~> 1.0)
     - GoogleInterchangeUtilities (~> 1.2)
     - GoogleSymbolUtilities (~> 1.1)
-    - GoogleUtilities (~> 1.3)
-  - FirebaseInstanceID (1.0.7)
-  - Google-Mobile-Ads-SDK (7.8.1)
+    - GoogleUtilities (~> 1.2)
+  - FirebaseInstanceID (1.0.8)
+  - Google-Mobile-Ads-SDK (7.9.1)
   - GoogleInterchangeUtilities (1.2.1):
     - GoogleSymbolUtilities (~> 1.0)
   - GoogleSymbolUtilities (1.1.1)
   - GoogleUtilities (1.3.1):
     - GoogleSymbolUtilities (~> 1.0)
-  - ImagePicker (1.3.0)
+  - ImagePicker (1.4.0)
   - ImagePickerSheetController (0.9.1)
-  - Lookback (1.3.0):
+  - Lookback (1.4.0):
     - PDKTZipArchive
-  - LookbackSafe (1.3.0):
+  - LookbackSafe (1.4.0):
     - PDKTZipArchive
   - MagicalRecord (2.3.0):
     - MagicalRecord/CocoaLumberjack (= 2.3.0)
@@ -83,7 +83,7 @@ PODS:
   - ReactiveCocoa/UI (4.1.0):
     - ReactiveCocoa/Core
     - Result (~> 2.0)
-  - Result (2.1.2)
+  - Result (2.1.3)
   - Rex (0.10.0):
     - ReactiveCocoa (~> 4.1)
   - SDWebImage (3.8.1):
@@ -164,21 +164,21 @@ SPEC CHECKSUMS:
   BlocksKit: 0c4933333a6e730c5af41128d0abb08e36a199a8
   CocoaLumberjack: 97fab7ee5f507fe54445cca7ea80f926729cfd15
   COSTouchVisualizer: a398089327a6c02897823614d7447ccc97198997
-  Crashlytics: 130ab943f8c78cda7a814b434f270b2e2c8a3cba
+  Crashlytics: 76f6beaff70acf226139582c09c78461597c2b98
   Expecta: e1c022fcd33910b6be89c291d2775b3fe27a89fe
-  Fabric: caf7580c725e64db144f610ac65cd60956911dc7
+  Fabric: 5755268d0171435ab167e3d0878a28a777deaf10
   FBDigitalFont: 20a6c7d54b1302aa77facca9cd6be2bc4e3342d4
-  Firebase: 6250071f0e2440a5c4c67b8cb6b868f868237ac3
-  FirebaseAnalytics: 0fd6532cb2c3d03cd5cf26ad295ccb091efd3104
-  FirebaseInstanceID: a9d923f3d0b6fbf9fac89310860357aaadc34be5
-  Google-Mobile-Ads-SDK: 3c2a6656117989469bfe7645640aa1de024a4c6c
+  Firebase: 754562547af419cc2f4b15247fee419081924bc2
+  FirebaseAnalytics: 228be2991cb28efb96cdafc4d62f64680e615c69
+  FirebaseInstanceID: ba1e640935235e5fac39dfa816fe7660e72e1a8a
+  Google-Mobile-Ads-SDK: 575583d7eae25793bb81ad8673737d1b4ecbedc5
   GoogleInterchangeUtilities: def8415a862effc67d549d5b5b0b9c7a2f97d4de
   GoogleSymbolUtilities: 33117db1b5f290c6fbf259585e4885b4c84b98d7
   GoogleUtilities: 56c5ac05b7aa5dc417a1bb85221a9516e04d7032
-  ImagePicker: ed649bfeb850b2b8715c9e95a35725c730b5f627
+  ImagePicker: 6659ccdd4737bfa14ed3b4aa7ffe18b193d92a0c
   ImagePickerSheetController: 3c58c9fee6dcf36485222358a021f6b734f997ba
-  Lookback: e126cf9ea6e916cba0b9105eafea701741789e4c
-  LookbackSafe: 8d1baf227c472b76cff7b9071b53291ee9cf5194
+  Lookback: 4e01e75f142f967ba661864caa1cee548b1df919
+  LookbackSafe: be7762014df07cf4eb0da0b3e268a3e8d9d4c9af
   MagicalRecord: a29f08ef7700c697e718a2cfbf0e1cdff72322bf
   Masonry: a1a931a0d08870ed8ae415a2ea5ea68ebcac77df
   mopub-ios-sdk: e46b277cdb77b1745567b419742f77fed6865262
@@ -187,7 +187,7 @@ SPEC CHECKSUMS:
   pop: f667631a5108a2e60d9e8797c9b32ddaf2080bce
   RDHCollectionViewGridLayout: 93f663dd0a195dd2fceaa5f962d95ac2be2a3131
   ReactiveCocoa: d70004d7a366a7b8e87e60ce2347182c77701949
-  Result: 6e722d4a66b1408680dbfcdf51c0b1c4b706316a
+  Result: 18e1a7597fbcca5923c565b40a25a98afafdee02
   Rex: e7e002297c0eee11e57b20177151f758e91741ad
   SDWebImage: 35f9627a3e44b4f292a8a8ce6a531fa488239b91
   StylingKit: d079992d107232ba0bf1e0a329861ff9bcb42060
