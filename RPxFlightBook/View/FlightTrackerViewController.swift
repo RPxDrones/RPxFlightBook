@@ -18,7 +18,8 @@ class FlightTrackerViewController: UIViewController {
     @IBOutlet weak var selectModelButton: UIButton!
     @IBOutlet weak var selectBatteryButton: UIButton!
     @IBOutlet weak var topControlsArea: UIView!
-    @IBOutlet weak var quickSelectionCollectionView: UICollectionView!
+    @IBOutlet weak var modelQuickSelection: UIView!
+    @IBOutlet weak var batteryQuickSelection: UIView!
     @IBOutlet weak var quickSelectionSeparator: UIView!
 
     private var viewModel = FlightTrackerViewModel()
@@ -26,7 +27,8 @@ class FlightTrackerViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
 
-        self.quickSelectionCollectionView.hidden = true
+        self.modelQuickSelection.hidden = true
+        self.batteryQuickSelection.hidden = true
         self.quickSelectionSeparator.hidden = true
 
         self.timeLabel.rex_text <~ self.viewModel.currentTime
@@ -51,18 +53,21 @@ class FlightTrackerViewController: UIViewController {
     }
 
     @IBAction func selectModel() {
-        toggleQuickSelection()
-    }
-
-    private func toggleQuickSelection() {
         UIView.animateWithDuration(0.2) {
-            self.quickSelectionCollectionView.hidden = !self.quickSelectionCollectionView.hidden
+            self.batteryQuickSelection.hidden = true
+            self.modelQuickSelection.hidden = !self.modelQuickSelection.hidden
 
-            self.quickSelectionSeparator.hidden = self.quickSelectionCollectionView.hidden
+            self.quickSelectionSeparator.hidden = self.modelQuickSelection.hidden
         }
     }
 
     @IBAction func selectBattery() {
+        UIView.animateWithDuration(0.2) {
+            self.modelQuickSelection.hidden = true
+            self.batteryQuickSelection.hidden = !self.batteryQuickSelection.hidden
+
+            self.quickSelectionSeparator.hidden = self.batteryQuickSelection.hidden
+        }
     }
 
     override func preferredStatusBarStyle() -> UIStatusBarStyle {

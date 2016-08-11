@@ -20,7 +20,7 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="N0Y-eS-W6E">
-                                <rect key="frame" x="0.0" y="20" width="600" height="598"/>
+                                <rect key="frame" x="0.0" y="20" width="600" height="698"/>
                                 <subviews>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="02:43.37" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" minimumScaleFactor="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="JKp-dq-WJf">
                                         <rect key="frame" x="0.0" y="0.0" width="600" height="85"/>
@@ -47,7 +47,7 @@
                                                 <rect key="frame" x="0.0" y="0.0" width="600" height="60"/>
                                                 <subviews>
                                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nki-54-BQE">
-                                                        <rect key="frame" x="0.0" y="6" width="300" height="49"/>
+                                                        <rect key="frame" x="0.0" y="5.5" width="300" height="49"/>
                                                         <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
                                                         <fontDescription key="fontDescription" type="system" pointSize="24"/>
                                                         <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
@@ -59,7 +59,7 @@
                                                         </userDefinedRuntimeAttributes>
                                                     </button>
                                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="0Vd-WZ-h5h">
-                                                        <rect key="frame" x="300" y="6" width="300" height="49"/>
+                                                        <rect key="frame" x="300" y="5.5" width="300" height="49"/>
                                                         <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
                                                         <fontDescription key="fontDescription" type="system" pointSize="24"/>
                                                         <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
@@ -182,102 +182,33 @@
                                             <constraint firstAttribute="height" constant="1" id="peY-lg-XfS"/>
                                         </constraints>
                                     </view>
-                                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" delaysContentTouches="NO" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="tDU-hV-alK" customClass="QuickSelectionCollectionView" customModule="RPxFlightBook" customModuleProvider="target">
+                                    <containerView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="iFv-T0-hUw" customClass="AutolayoutContainerView" customModule="UIToolKit">
                                         <rect key="frame" x="0.0" y="447" width="600" height="100"/>
                                         <constraints>
-                                            <constraint firstAttribute="height" priority="999" constant="100" id="TIQ-c8-PLt"/>
+                                            <constraint firstAttribute="height" constant="100" id="ssh-Rd-GlS"/>
                                         </constraints>
-                                        <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="10" id="Ohu-vj-CjQ">
-                                            <size key="itemSize" width="100" height="100"/>
-                                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
-                                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
-                                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
-                                        </collectionViewFlowLayout>
-                                        <cells>
-                                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="QuickSelectCell" id="N4Q-6h-AdQ" customClass="QuickSelectionCollectionViewCell" customModule="RPxFlightBook" customModuleProvider="target">
-                                                <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
-                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                                <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
-                                                    <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
-                                                    <autoresizingMask key="autoresizingMask"/>
-                                                    <subviews>
-                                                        <imageView userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="UW3-3k-U1h">
-                                                            <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
-                                                        </imageView>
-                                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="1Il-jd-GdJ" userLabel="top-gradient">
-                                                            <rect key="frame" x="0.0" y="0.0" width="100" height="50"/>
-                                                            <color key="backgroundColor" white="0.36065995070000001" alpha="0.39461043070000001" colorSpace="calibratedWhite"/>
-                                                            <userDefinedRuntimeAttributes>
-                                                                <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="gradient top"/>
-                                                            </userDefinedRuntimeAttributes>
-                                                        </view>
-                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="3" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="BEA-53-LLu">
-                                                            <rect key="frame" x="6" y="6" width="88" height="21"/>
-                                                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                                            <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
-                                                            <nil key="highlightedColor"/>
-                                                            <userDefinedRuntimeAttributes>
-                                                                <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="h4"/>
-                                                            </userDefinedRuntimeAttributes>
-                                                        </label>
-                                                    </subviews>
-                                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
-                                                </view>
-                                                <constraints>
-                                                    <constraint firstItem="1Il-jd-GdJ" firstAttribute="leading" secondItem="N4Q-6h-AdQ" secondAttribute="leading" id="1t4-gg-LUE"/>
-                                                    <constraint firstAttribute="trailing" secondItem="1Il-jd-GdJ" secondAttribute="trailing" id="3Pk-Sf-sQL"/>
-                                                    <constraint firstItem="BEA-53-LLu" firstAttribute="leading" secondItem="N4Q-6h-AdQ" secondAttribute="leading" constant="6" id="C8U-32-t6u"/>
-                                                    <constraint firstItem="UW3-3k-U1h" firstAttribute="leading" secondItem="N4Q-6h-AdQ" secondAttribute="leading" id="TbT-wK-sQS"/>
-                                                    <constraint firstItem="1Il-jd-GdJ" firstAttribute="top" secondItem="N4Q-6h-AdQ" secondAttribute="top" id="VgJ-T0-ZRk"/>
-                                                    <constraint firstAttribute="bottom" secondItem="UW3-3k-U1h" secondAttribute="bottom" id="XgP-uY-kAo"/>
-                                                    <constraint firstItem="BEA-53-LLu" firstAttribute="top" secondItem="N4Q-6h-AdQ" secondAttribute="top" constant="6" id="YRS-PQ-xfq"/>
-                                                    <constraint firstAttribute="trailing" secondItem="BEA-53-LLu" secondAttribute="trailing" constant="6" id="deI-O5-enH"/>
-                                                    <constraint firstAttribute="trailing" secondItem="UW3-3k-U1h" secondAttribute="trailing" id="iYX-It-5L4"/>
-                                                    <constraint firstItem="1Il-jd-GdJ" firstAttribute="height" secondItem="UW3-3k-U1h" secondAttribute="height" multiplier="1:2" id="pK8-5f-YIw"/>
-                                                    <constraint firstItem="UW3-3k-U1h" firstAttribute="top" secondItem="N4Q-6h-AdQ" secondAttribute="top" id="pcp-zO-7tS"/>
-                                                </constraints>
-                                                <connections>
-                                                    <outlet property="image" destination="UW3-3k-U1h" id="qL4-bp-1Nj"/>
-                                                </connections>
-                                            </collectionViewCell>
-                                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="QuickSelectAddNewCell" id="P5T-tQ-lzy" customClass="QuickSelectionCollectionViewCell" customModule="RPxFlightBook" customModuleProvider="target">
-                                                <rect key="frame" x="110" y="0.0" width="100" height="100"/>
-                                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                                <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
-                                                    <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
-                                                    <autoresizingMask key="autoresizingMask"/>
-                                                    <subviews>
-                                                        <imageView userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Add" translatesAutoresizingMaskIntoConstraints="NO" id="GHh-nt-974">
-                                                            <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
-                                                            <color key="tintColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
-                                                        </imageView>
-                                                    </subviews>
-                                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
-                                                </view>
-                                                <constraints>
-                                                    <constraint firstAttribute="trailing" secondItem="GHh-nt-974" secondAttribute="trailing" id="9Rv-05-x3q"/>
-                                                    <constraint firstItem="GHh-nt-974" firstAttribute="top" secondItem="P5T-tQ-lzy" secondAttribute="top" id="cY1-54-AUp"/>
-                                                    <constraint firstItem="GHh-nt-974" firstAttribute="leading" secondItem="P5T-tQ-lzy" secondAttribute="leading" id="dbA-IH-yQB"/>
-                                                    <constraint firstAttribute="bottom" secondItem="GHh-nt-974" secondAttribute="bottom" id="z63-vr-cak"/>
-                                                </constraints>
-                                                <connections>
-                                                    <outlet property="image" destination="GHh-nt-974" id="Lis-Hk-Cih"/>
-                                                </connections>
-                                            </collectionViewCell>
-                                        </cells>
-                                        <userDefinedRuntimeAttributes>
-                                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="collection-view"/>
-                                        </userDefinedRuntimeAttributes>
-                                    </collectionView>
+                                        <connections>
+                                            <segue destination="P0E-ro-1Hg" kind="embed" id="jeG-8O-Sai"/>
+                                        </connections>
+                                    </containerView>
+                                    <containerView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="HjU-de-sDf" customClass="AutolayoutContainerView" customModule="UIToolKit">
+                                        <rect key="frame" x="0.0" y="547" width="600" height="100"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="100" id="fXO-0R-5tm"/>
+                                        </constraints>
+                                        <connections>
+                                            <segue destination="P0E-ro-1Hg" kind="embed" id="zth-Gx-ZMs"/>
+                                        </connections>
+                                    </containerView>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="oxH-8Y-4V8" userLabel="Separator">
-                                        <rect key="frame" x="0.0" y="547" width="600" height="1"/>
+                                        <rect key="frame" x="0.0" y="647" width="600" height="1"/>
                                         <color key="backgroundColor" red="0.58431375029999999" green="0.64705884459999996" blue="0.65098041299999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                         <constraints>
                                             <constraint firstAttribute="height" priority="999" constant="1" id="udU-y2-RPB"/>
                                         </constraints>
                                     </view>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="roundedRect" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rIA-1N-5yI">
-                                        <rect key="frame" x="0.0" y="548" width="600" height="49"/>
+                                        <rect key="frame" x="0.0" y="648" width="600" height="49"/>
                                         <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="24"/>
                                         <inset key="contentEdgeInsets" minX="10" minY="10" maxX="10" maxY="10"/>
@@ -295,7 +226,7 @@
                                         </variation>
                                     </button>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="NwS-ly-LNn" userLabel="Separator">
-                                        <rect key="frame" x="0.0" y="597" width="600" height="1"/>
+                                        <rect key="frame" x="0.0" y="697" width="600" height="1"/>
                                         <color key="backgroundColor" red="0.58431375029999999" green="0.64705884459999996" blue="0.65098041299999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                         <constraints>
                                             <constraint firstAttribute="height" constant="1" id="h2y-XK-qxQ"/>
@@ -303,8 +234,8 @@
                                     </view>
                                 </subviews>
                             </stackView>
-                            <containerView opaque="NO" contentMode="scaleToFill" misplaced="YES" translatesAutoresizingMaskIntoConstraints="NO" id="zrm-j3-Wgx" customClass="AutolayoutContainerView" customModule="UIToolKit">
-                                <rect key="frame" x="0.0" y="623" width="600" height="128"/>
+                            <containerView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="zrm-j3-Wgx" customClass="AutolayoutContainerView" customModule="UIToolKit">
+                                <rect key="frame" x="0.0" y="724" width="600" height="27"/>
                                 <connections>
                                     <segue destination="mOk-fF-z9N" kind="embed" id="3sJ-Ff-t60"/>
                                 </connections>
@@ -328,8 +259,9 @@
                     <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
                     <size key="freeformSize" width="600" height="800"/>
                     <connections>
+                        <outlet property="batteryQuickSelection" destination="HjU-de-sDf" id="A7p-Iv-RBz"/>
+                        <outlet property="modelQuickSelection" destination="iFv-T0-hUw" id="hOP-GX-9f5"/>
                         <outlet property="pauseTimerButton" destination="nki-54-BQE" id="fSi-ow-TPZ"/>
-                        <outlet property="quickSelectionCollectionView" destination="tDU-hV-alK" id="hQw-jQ-Sm2"/>
                         <outlet property="quickSelectionSeparator" destination="oxH-8Y-4V8" id="m6z-3S-OG2"/>
                         <outlet property="resetTimerButton" destination="0Vd-WZ-h5h" id="f0f-ra-cTW"/>
                         <outlet property="selectBatteryButton" destination="qBY-n3-NC8" id="b2o-14-a6w"/>
@@ -344,6 +276,104 @@
                 <placeholder placeholderIdentifier="IBFirstResponder" id="W5J-7L-Pyd" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="750" y="-466"/>
+        </scene>
+        <!--Quick Selection Collection View Controller-->
+        <scene sceneID="7Q6-LH-zZq">
+            <objects>
+                <collectionViewController id="P0E-ro-1Hg" customClass="QuickSelectionCollectionViewController" customModule="RPxFlightBook" customModuleProvider="target" sceneMemberID="viewController">
+                    <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" id="5yf-Em-OhQ">
+                        <rect key="frame" x="0.0" y="0.0" width="600" height="100"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="0.0" minimumInteritemSpacing="0.0" id="kvQ-uh-5AO">
+                            <size key="itemSize" width="100" height="100"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                        <cells>
+                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="QuickSelectCell" id="qMf-WL-tPg" customClass="QuickSelectionCollectionViewCell" customModule="RPxFlightBook" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                                    <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <imageView userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Y7E-nu-iyZ">
+                                            <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                        </imageView>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="YuB-Ry-wAX" userLabel="top-gradient">
+                                            <rect key="frame" x="0.0" y="0.0" width="100" height="50"/>
+                                            <color key="backgroundColor" white="0.36065995070000001" alpha="0.39461043070000001" colorSpace="calibratedWhite"/>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="gradient top"/>
+                                            </userDefinedRuntimeAttributes>
+                                        </view>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="3" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Bhp-ox-dFi">
+                                            <rect key="frame" x="6" y="6" width="88" height="21"/>
+                                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                            <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                            <nil key="highlightedColor"/>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="h4"/>
+                                            </userDefinedRuntimeAttributes>
+                                        </label>
+                                    </subviews>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                </view>
+                                <constraints>
+                                    <constraint firstItem="Y7E-nu-iyZ" firstAttribute="leading" secondItem="qMf-WL-tPg" secondAttribute="leading" id="2Tk-Pk-WUw"/>
+                                    <constraint firstAttribute="bottom" secondItem="Y7E-nu-iyZ" secondAttribute="bottom" id="3EH-tK-Alz"/>
+                                    <constraint firstAttribute="trailing" secondItem="Y7E-nu-iyZ" secondAttribute="trailing" id="ITT-gt-eqs"/>
+                                    <constraint firstItem="Bhp-ox-dFi" firstAttribute="leading" secondItem="qMf-WL-tPg" secondAttribute="leading" constant="6" id="ROU-WS-VNM"/>
+                                    <constraint firstAttribute="trailing" secondItem="Bhp-ox-dFi" secondAttribute="trailing" constant="6" id="SCX-cM-ojB"/>
+                                    <constraint firstItem="YuB-Ry-wAX" firstAttribute="height" secondItem="Y7E-nu-iyZ" secondAttribute="height" multiplier="1:2" id="Zjf-at-kOo"/>
+                                    <constraint firstItem="YuB-Ry-wAX" firstAttribute="leading" secondItem="qMf-WL-tPg" secondAttribute="leading" id="eIZ-cC-xOJ"/>
+                                    <constraint firstItem="YuB-Ry-wAX" firstAttribute="top" secondItem="qMf-WL-tPg" secondAttribute="top" id="jMI-7B-dKz"/>
+                                    <constraint firstItem="Y7E-nu-iyZ" firstAttribute="top" secondItem="qMf-WL-tPg" secondAttribute="top" id="jaw-8x-yz3"/>
+                                    <constraint firstItem="Bhp-ox-dFi" firstAttribute="top" secondItem="qMf-WL-tPg" secondAttribute="top" constant="6" id="rYV-9x-Nse"/>
+                                    <constraint firstAttribute="trailing" secondItem="YuB-Ry-wAX" secondAttribute="trailing" id="tPe-Tg-W1u"/>
+                                </constraints>
+                                <connections>
+                                    <outlet property="image" destination="Y7E-nu-iyZ" id="neO-oy-gvF"/>
+                                </connections>
+                            </collectionViewCell>
+                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="QuickSelectAddNewCell" id="siN-Yh-qhK" customClass="QuickSelectionCollectionViewCell" customModule="RPxFlightBook" customModuleProvider="target">
+                                <rect key="frame" x="100" y="0.0" width="100" height="100"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                                    <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <imageView userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Add" translatesAutoresizingMaskIntoConstraints="NO" id="hJX-oA-5dn">
+                                            <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                            <color key="tintColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                        </imageView>
+                                    </subviews>
+                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                                </view>
+                                <constraints>
+                                    <constraint firstItem="hJX-oA-5dn" firstAttribute="top" secondItem="siN-Yh-qhK" secondAttribute="top" id="SXR-Fn-WNH"/>
+                                    <constraint firstAttribute="bottom" secondItem="hJX-oA-5dn" secondAttribute="bottom" id="XXw-R4-sb1"/>
+                                    <constraint firstAttribute="trailing" secondItem="hJX-oA-5dn" secondAttribute="trailing" id="ZiA-Pq-I3D"/>
+                                    <constraint firstItem="hJX-oA-5dn" firstAttribute="leading" secondItem="siN-Yh-qhK" secondAttribute="leading" id="hv8-LT-UCv"/>
+                                </constraints>
+                                <connections>
+                                    <outlet property="image" destination="hJX-oA-5dn" id="t45-sQ-1A1"/>
+                                </connections>
+                            </collectionViewCell>
+                        </cells>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="collection-view"/>
+                        </userDefinedRuntimeAttributes>
+                        <connections>
+                            <outlet property="dataSource" destination="P0E-ro-1Hg" id="8hS-vF-0gv"/>
+                            <outlet property="delegate" destination="P0E-ro-1Hg" id="jh0-kj-DX8"/>
+                        </connections>
+                    </collectionView>
+                </collectionViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Q2P-eg-clR" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1504" y="-235"/>
         </scene>
         <!--New Battery-->
         <scene sceneID="xoz-ca-fH4">
@@ -1423,6 +1453,245 @@
                     </connections>
                 </navigationController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="3F9-6z-Mfe" userLabel="First Responder" sceneMemberID="firstResponder"/>
+                <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" delaysContentTouches="NO" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="paN-Lb-1u8" customClass="QuickSelectionCollectionView" customModule="RPxFlightBook" customModuleProvider="target">
+                    <rect key="frame" x="0.0" y="0.0" width="600" height="100"/>
+                    <constraints>
+                        <constraint firstAttribute="height" priority="999" constant="100" id="maH-LP-VPh"/>
+                    </constraints>
+                    <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="10" id="EA7-lz-N2C">
+                        <size key="itemSize" width="100" height="100"/>
+                        <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                        <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                        <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                    </collectionViewFlowLayout>
+                    <cells>
+                        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="QuickSelectCell" id="xU6-gd-lDR" customClass="QuickSelectionCollectionViewCell" customModule="RPxFlightBook" customModuleProvider="target">
+                            <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                                <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <subviews>
+                                    <imageView userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="AdU-1a-P1M">
+                                        <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                    </imageView>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="wh9-ZP-VhU" userLabel="top-gradient">
+                                        <rect key="frame" x="0.0" y="0.0" width="100" height="50"/>
+                                        <color key="backgroundColor" white="0.36065995070000001" alpha="0.39461043070000001" colorSpace="calibratedWhite"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="gradient top"/>
+                                        </userDefinedRuntimeAttributes>
+                                    </view>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="3" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JL4-I2-vRb">
+                                        <rect key="frame" x="6" y="6" width="88" height="21"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                        <nil key="highlightedColor"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="h4"/>
+                                        </userDefinedRuntimeAttributes>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                            </view>
+                            <constraints>
+                                <constraint firstAttribute="bottom" secondItem="AdU-1a-P1M" secondAttribute="bottom" id="1gM-Sy-rCT"/>
+                                <constraint firstAttribute="trailing" secondItem="AdU-1a-P1M" secondAttribute="trailing" id="2Bc-xo-3gA"/>
+                                <constraint firstItem="wh9-ZP-VhU" firstAttribute="leading" secondItem="xU6-gd-lDR" secondAttribute="leading" id="76M-cV-CuY"/>
+                                <constraint firstAttribute="trailing" secondItem="JL4-I2-vRb" secondAttribute="trailing" constant="6" id="7rg-lA-nE4"/>
+                                <constraint firstItem="wh9-ZP-VhU" firstAttribute="top" secondItem="xU6-gd-lDR" secondAttribute="top" id="GKb-pE-UVR"/>
+                                <constraint firstItem="AdU-1a-P1M" firstAttribute="leading" secondItem="xU6-gd-lDR" secondAttribute="leading" id="Gv9-fC-PGf"/>
+                                <constraint firstItem="JL4-I2-vRb" firstAttribute="leading" secondItem="xU6-gd-lDR" secondAttribute="leading" constant="6" id="Vq1-sv-3ub"/>
+                                <constraint firstItem="wh9-ZP-VhU" firstAttribute="height" secondItem="AdU-1a-P1M" secondAttribute="height" multiplier="1:2" id="fMA-GO-KZS"/>
+                                <constraint firstItem="JL4-I2-vRb" firstAttribute="top" secondItem="xU6-gd-lDR" secondAttribute="top" constant="6" id="jLu-KX-BqO"/>
+                                <constraint firstItem="AdU-1a-P1M" firstAttribute="top" secondItem="xU6-gd-lDR" secondAttribute="top" id="oHZ-C9-70J"/>
+                                <constraint firstAttribute="trailing" secondItem="wh9-ZP-VhU" secondAttribute="trailing" id="zsa-71-U2T"/>
+                            </constraints>
+                            <connections>
+                                <outlet property="image" destination="AdU-1a-P1M" id="eB7-gY-tBt"/>
+                            </connections>
+                        </collectionViewCell>
+                        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="QuickSelectAddNewCell" id="8I2-PQ-GsQ" customClass="QuickSelectionCollectionViewCell" customModule="RPxFlightBook" customModuleProvider="target">
+                            <rect key="frame" x="110" y="0.0" width="100" height="100"/>
+                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                                <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <subviews>
+                                    <imageView userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Add" translatesAutoresizingMaskIntoConstraints="NO" id="dx6-Qc-42o">
+                                        <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                            </view>
+                            <constraints>
+                                <constraint firstItem="dx6-Qc-42o" firstAttribute="leading" secondItem="8I2-PQ-GsQ" secondAttribute="leading" id="8Kz-Qd-1sz"/>
+                                <constraint firstAttribute="bottom" secondItem="dx6-Qc-42o" secondAttribute="bottom" id="HCf-Nc-lv9"/>
+                                <constraint firstAttribute="trailing" secondItem="dx6-Qc-42o" secondAttribute="trailing" id="L2T-ef-dwC"/>
+                                <constraint firstItem="dx6-Qc-42o" firstAttribute="top" secondItem="8I2-PQ-GsQ" secondAttribute="top" id="Sn5-6j-cu0"/>
+                            </constraints>
+                            <connections>
+                                <outlet property="image" destination="dx6-Qc-42o" id="N8u-KC-IVX"/>
+                            </connections>
+                        </collectionViewCell>
+                    </cells>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="collection-view"/>
+                    </userDefinedRuntimeAttributes>
+                </collectionView>
+                <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="QuickSelectAddNewCell" id="ZnW-l8-ztA" customClass="QuickSelectionCollectionViewCell" customModule="RPxFlightBook" customModuleProvider="target">
+                    <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                    <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                        <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <subviews>
+                            <imageView userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Add" translatesAutoresizingMaskIntoConstraints="NO" id="UXq-c7-jdC">
+                                <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                    </view>
+                    <constraints>
+                        <constraint firstAttribute="bottom" secondItem="UXq-c7-jdC" secondAttribute="bottom" id="0d5-QG-2LK"/>
+                        <constraint firstItem="UXq-c7-jdC" firstAttribute="top" secondItem="ZnW-l8-ztA" secondAttribute="top" id="0dK-lt-VDB"/>
+                        <constraint firstItem="UXq-c7-jdC" firstAttribute="leading" secondItem="ZnW-l8-ztA" secondAttribute="leading" id="JCK-k5-4pu"/>
+                        <constraint firstAttribute="trailing" secondItem="UXq-c7-jdC" secondAttribute="trailing" id="hvI-RI-cfj"/>
+                    </constraints>
+                    <connections>
+                        <outlet property="image" destination="UXq-c7-jdC" id="WWa-TN-u3E"/>
+                    </connections>
+                </collectionViewCell>
+                <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="QuickSelectCell" id="e7V-OU-Yrm" customClass="QuickSelectionCollectionViewCell" customModule="RPxFlightBook" customModuleProvider="target">
+                    <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                    <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                        <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <subviews>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="fwF-g3-uEu">
+                                <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                            </imageView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gRY-kq-5Th" userLabel="top-gradient">
+                                <rect key="frame" x="0.0" y="0.0" width="100" height="50"/>
+                                <color key="backgroundColor" white="0.36065995070000001" alpha="0.39461043070000001" colorSpace="calibratedWhite"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="gradient top"/>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="3" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VsI-6b-vLQ">
+                                <rect key="frame" x="6" y="6" width="88" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="h4"/>
+                                </userDefinedRuntimeAttributes>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                    </view>
+                    <constraints>
+                        <constraint firstItem="gRY-kq-5Th" firstAttribute="top" secondItem="e7V-OU-Yrm" secondAttribute="top" id="4WE-2A-pI5"/>
+                        <constraint firstItem="gRY-kq-5Th" firstAttribute="height" secondItem="fwF-g3-uEu" secondAttribute="height" multiplier="1:2" id="B6G-eq-4ti"/>
+                        <constraint firstAttribute="trailing" secondItem="VsI-6b-vLQ" secondAttribute="trailing" constant="6" id="F9H-Dp-se7"/>
+                        <constraint firstItem="VsI-6b-vLQ" firstAttribute="top" secondItem="e7V-OU-Yrm" secondAttribute="top" constant="6" id="FFO-8H-Mle"/>
+                        <constraint firstItem="fwF-g3-uEu" firstAttribute="leading" secondItem="e7V-OU-Yrm" secondAttribute="leading" id="FjX-30-spr"/>
+                        <constraint firstAttribute="bottom" secondItem="fwF-g3-uEu" secondAttribute="bottom" id="Gny-Im-P2b"/>
+                        <constraint firstItem="VsI-6b-vLQ" firstAttribute="leading" secondItem="e7V-OU-Yrm" secondAttribute="leading" constant="6" id="It7-uH-OMN"/>
+                        <constraint firstAttribute="trailing" secondItem="gRY-kq-5Th" secondAttribute="trailing" id="SRp-4q-cqL"/>
+                        <constraint firstAttribute="trailing" secondItem="fwF-g3-uEu" secondAttribute="trailing" id="hLP-9q-ors"/>
+                        <constraint firstItem="fwF-g3-uEu" firstAttribute="top" secondItem="e7V-OU-Yrm" secondAttribute="top" id="r9V-BV-uhL"/>
+                        <constraint firstItem="gRY-kq-5Th" firstAttribute="leading" secondItem="e7V-OU-Yrm" secondAttribute="leading" id="vL7-oE-FIg"/>
+                    </constraints>
+                    <connections>
+                        <outlet property="image" destination="fwF-g3-uEu" id="7Nf-N3-VRA"/>
+                    </connections>
+                </collectionViewCell>
+                <collectionViewFlowLayout scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="10" id="ypA-Tv-Ltu">
+                    <size key="itemSize" width="100" height="100"/>
+                    <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                    <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                    <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                </collectionViewFlowLayout>
+                <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="QuickSelectAddNewCell" id="rhJ-J3-tIh" customClass="QuickSelectionCollectionViewCell" customModule="RPxFlightBook" customModuleProvider="target">
+                    <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                    <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                        <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <subviews>
+                            <imageView userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Add" translatesAutoresizingMaskIntoConstraints="NO" id="omV-dX-d1i">
+                                <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                    </view>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="omV-dX-d1i" secondAttribute="trailing" id="Hfc-sg-wYG"/>
+                        <constraint firstAttribute="bottom" secondItem="omV-dX-d1i" secondAttribute="bottom" id="T5K-Wz-8qP"/>
+                        <constraint firstItem="omV-dX-d1i" firstAttribute="top" secondItem="rhJ-J3-tIh" secondAttribute="top" id="edI-3a-TL5"/>
+                        <constraint firstItem="omV-dX-d1i" firstAttribute="leading" secondItem="rhJ-J3-tIh" secondAttribute="leading" id="snR-gy-w32"/>
+                    </constraints>
+                    <connections>
+                        <outlet property="image" destination="omV-dX-d1i" id="Pbc-3A-N3E"/>
+                    </connections>
+                </collectionViewCell>
+                <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="QuickSelectCell" id="5eK-UG-Cge" customClass="QuickSelectionCollectionViewCell" customModule="RPxFlightBook" customModuleProvider="target">
+                    <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                    <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                        <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <subviews>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Kn4-F4-vT5">
+                                <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                            </imageView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="7lS-eQ-7zG" userLabel="top-gradient">
+                                <rect key="frame" x="0.0" y="0.0" width="100" height="50"/>
+                                <color key="backgroundColor" white="0.36065995070000001" alpha="0.39461043070000001" colorSpace="calibratedWhite"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="gradient top"/>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="252" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="3" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="FoK-yh-rKo">
+                                <rect key="frame" x="6" y="6" width="88" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="h4"/>
+                                </userDefinedRuntimeAttributes>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
+                    </view>
+                    <constraints>
+                        <constraint firstItem="FoK-yh-rKo" firstAttribute="top" secondItem="5eK-UG-Cge" secondAttribute="top" constant="6" id="1bi-Mi-NAE"/>
+                        <constraint firstAttribute="trailing" secondItem="Kn4-F4-vT5" secondAttribute="trailing" id="B3O-LF-zix"/>
+                        <constraint firstAttribute="trailing" secondItem="FoK-yh-rKo" secondAttribute="trailing" constant="6" id="FDM-yw-NJl"/>
+                        <constraint firstAttribute="bottom" secondItem="Kn4-F4-vT5" secondAttribute="bottom" id="LJe-Sm-qJg"/>
+                        <constraint firstItem="Kn4-F4-vT5" firstAttribute="leading" secondItem="5eK-UG-Cge" secondAttribute="leading" id="MGh-ZC-9Md"/>
+                        <constraint firstAttribute="trailing" secondItem="7lS-eQ-7zG" secondAttribute="trailing" id="PXs-R8-oxC"/>
+                        <constraint firstItem="7lS-eQ-7zG" firstAttribute="top" secondItem="5eK-UG-Cge" secondAttribute="top" id="Q2s-MU-1kZ"/>
+                        <constraint firstItem="7lS-eQ-7zG" firstAttribute="leading" secondItem="5eK-UG-Cge" secondAttribute="leading" id="QvP-FF-vFm"/>
+                        <constraint firstItem="7lS-eQ-7zG" firstAttribute="height" secondItem="Kn4-F4-vT5" secondAttribute="height" multiplier="1:2" id="XG6-vR-baY"/>
+                        <constraint firstItem="FoK-yh-rKo" firstAttribute="leading" secondItem="5eK-UG-Cge" secondAttribute="leading" constant="6" id="lfs-0T-Ki7"/>
+                        <constraint firstItem="Kn4-F4-vT5" firstAttribute="top" secondItem="5eK-UG-Cge" secondAttribute="top" id="pIR-fu-5G1"/>
+                    </constraints>
+                    <connections>
+                        <outlet property="image" destination="Kn4-F4-vT5" id="3ck-Ro-mBQ"/>
+                    </connections>
+                </collectionViewCell>
+                <collectionViewFlowLayout scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="10" id="5MY-G8-Pnz">
+                    <size key="itemSize" width="100" height="100"/>
+                    <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                    <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                    <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                </collectionViewFlowLayout>
             </objects>
             <point key="canvasLocation" x="1882" y="-1794"/>
         </scene>
@@ -1434,4 +1703,7 @@
         <image name="iconFlightLog" width="29" height="31"/>
         <image name="iconStopwatch" width="24" height="31"/>
     </resources>
+    <inferredMetricsTieBreakers>
+        <segue reference="jeG-8O-Sai"/>
+    </inferredMetricsTieBreakers>
 </document>
