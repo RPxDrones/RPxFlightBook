@@ -20,7 +20,7 @@ echo "Updating tools"
 if [[ $TRAVIS != true && $BITRISE != true ]]; then
 	brew_install rbenv ruby-build
 
-	RUBY_VERSION="2.2.4"
+	RUBY_VERSION="2.2.5"
 
 	# Add rbenv to bash so that it loads every time you open a terminal
 	RBENV_CONF='if which rbenv > /dev/null; then eval "$(rbenv init -)"; fi'
@@ -48,7 +48,7 @@ gem environment
 #    exit $?
 #fi
 
-gem install cocoapods --version 0.39.0
+gem install cocoapods
 
 brew_install libxml2 # required by storyboardlint
 gem install storyboardlint
