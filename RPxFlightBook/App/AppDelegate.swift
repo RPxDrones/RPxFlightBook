@@ -20,10 +20,10 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
     func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject:AnyObject]?) -> Bool {
 #if !DEBUG
-        Fabric.with([Crashlytics.self]) // start crash tracking at first instance
-#endif
+        Fabric.with([Crashlytics.self], [MoPub.self]) // start crash tracking at first instance
+#else
         Fabric.with([MoPub.self])
-
+#endif
         self.setupStyling()
 
         print("Home director: {}", NSHomeDirectory())
