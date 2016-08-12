@@ -69,6 +69,7 @@
 		A0942C46778E84583F4E52BC /* NewModelViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942D0188F367D792EA2325 /* NewModelViewController.swift */; };
 		A0942C5B18191E7C995444F3 /* UIView+Inspectables.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094247AF23E4F184CBB90EE /* UIView+Inspectables.swift */; };
 		A0942C75638A7B1CEC753607 /* QuickSelectionCollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09428EB754BD860FA955473 /* QuickSelectionCollectionView.swift */; };
+		A0942C7721DA21049977178B /* ImageTitleButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942A4B5115FC49CEF93748 /* ImageTitleButton.swift */; };
 		A0942D130FA2915E737C8B61 /* RPxRCModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942A854A8501AA0BCFCE8C /* RPxRCModel.swift */; };
 		A0942D4441876A190A6A422D /* _RPxBattery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942962BFC6BF19ADB258F2 /* _RPxBattery.swift */; };
 		A0942DA69560E8454338CCA0 /* RPxBattery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942E137D422C36D9937809 /* RPxBattery.swift */; };
@@ -251,6 +252,7 @@
 		A09429D6D780594A2993CC3E /* FlightTrackerViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightTrackerViewModel.swift; sourceTree = "<group>"; };
 		A09429E066ABEC061A8DAA83 /* custom.scss */ = {isa = PBXFileReference; lastKnownFileType = file.scss; path = custom.scss; sourceTree = "<group>"; };
 		A0942A012FA41BE8CC6D8D7E /* FlightLogViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightLogViewModel.swift; sourceTree = "<group>"; };
+		A0942A4B5115FC49CEF93748 /* ImageTitleButton.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ImageTitleButton.swift; sourceTree = "<group>"; };
 		A0942A51D9F66D68337A8327 /* GlassView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GlassView.swift; sourceTree = "<group>"; };
 		A0942A854A8501AA0BCFCE8C /* RPxRCModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxRCModel.swift; sourceTree = "<group>"; };
 		A0942B449F6A6F6B737552EA /* _RPxFlightLogRecord.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = _RPxFlightLogRecord.swift; sourceTree = "<group>"; };
@@ -427,6 +429,7 @@
 				A094255DD890519B78374E05 /* UITableView+Extensions.swift */,
 				A09421E1ED6B05C0D205F1D4 /* NavigationBar.swift */,
 				A09423D20DAA4519849511F0 /* ImageButton.swift */,
+				A0942A4B5115FC49CEF93748 /* ImageTitleButton.swift */,
 			);
 			path = UIToolKit;
 			sourceTree = "<group>";
@@ -1212,6 +1215,7 @@
 				A0942B6498775F18F4716367 /* NavigationController.swift in Sources */,
 				A094214F3A57A70CCA53F277 /* GlassView.swift in Sources */,
 				A0942E477FB3F53377DAEBF8 /* GlassViewController.swift in Sources */,
+				A0942C7721DA21049977178B /* ImageTitleButton.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
