@@ -59,7 +59,6 @@ gem install storyboardlint
 
 gem install match
 gem install fastlane
-fastlane enable_crash_reporting
 
 gem install sass
 

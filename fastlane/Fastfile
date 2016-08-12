@@ -82,6 +82,42 @@ platform :ios do
   lane :release do
     tests
   end
+  lane :bootstrap do
+    # The primary goal of this plugin is to disable the original Fix Issue button, as it has side effects,
+    # like sometimes revoking your certificates and with it all its provisioning profiles.
+    # for more details see https://github.com/neonichu/FixCode
+    install_xcode_plugin(
+      url: "https://github.com/fastlane/FixCode/releases/download/0.2.0/FixCode.xcplugin.zip"
+    )
+
+    match(type: "development")
+    match(type: "adhoc")
+    match(type: "appstore")
+  end
+
+  private_lane :refresh_devices do
+    register_devices(
+      devices_file: "fastlane/devices.txt"
+    )
+  end
+
+  lane :refresh_adhoc_provision do
+    refresh_devices
+
+    ENV["MATCH_READONLY"] = "false"
+    ENV["MATCH_FORCE_FOR_NEW_DEVICES"] = "true"
+
+    match(type: "adhoc")
+    match(type: "development")
+  end
+  
+  lane :refresh_provision do
+    ENV["MATCH_READONLY"] = "false"
+    ENV["MATCH_FORCE"] = "true"
+    refresh_adhoc_provision
+
+    match(type: "appstore")
+  end
 
   after_all do |lane|
     if ENV["SLACK_URL"] && ENV["ENABLE_SLACK_NOTIFICATIONS"]
