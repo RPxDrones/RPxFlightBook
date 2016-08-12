@@ -48,7 +48,11 @@ gem environment
 #    exit $?
 #fi
 
-gem install cocoapods
+
+if [[ $TRAVIS != true ]]; then # Required for Bitrise
+	gem install cocoapods
+	pod repo update
+fi
 
 brew_install libxml2 # required by storyboardlint
 gem install storyboardlint
