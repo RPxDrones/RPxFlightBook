@@ -54,7 +54,10 @@ class FlightTrackerViewController: UIViewController {
 
     @IBAction func selectModel() {
         UIView.animateWithDuration(0.2) {
-            self.batteryQuickSelection.hidden = true
+            if !self.batteryQuickSelection.hidden {
+                self.batteryQuickSelection.hidden = true
+            }
+
             self.modelQuickSelection.hidden = !self.modelQuickSelection.hidden
 
             self.quickSelectionSeparator.hidden = self.modelQuickSelection.hidden
@@ -63,7 +66,10 @@ class FlightTrackerViewController: UIViewController {
 
     @IBAction func selectBattery() {
         UIView.animateWithDuration(0.2) {
-            self.modelQuickSelection.hidden = true
+            if !self.modelQuickSelection.hidden {
+                self.modelQuickSelection.hidden = true
+            }
+
             self.batteryQuickSelection.hidden = !self.batteryQuickSelection.hidden
 
             self.quickSelectionSeparator.hidden = self.batteryQuickSelection.hidden
