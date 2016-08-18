@@ -11,7 +11,8 @@
 		5EEF3084BF58D6FB4A51A531 /* Pods_UtilsKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2A63E220946F92726EA28FC5 /* Pods_UtilsKit.framework */; };
 		7C35ABD41BB681CF007F136A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C35ABD31BB681CF007F136A /* Assets.xcassets */; };
 		7C35ABE21BB681CF007F136A /* RPxFlightBookTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C35ABE11BB681CF007F136A /* RPxFlightBookTests.swift */; };
-		7C47896C1D658E5500AE1C32 /* QuickSelectionItemCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7C47896B1D658E5500AE1C32 /* QuickSelectionItemCell.xib */; };
+		7C47896F1D6591D100AE1C32 /* QuickSelectAddNewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7C47896D1D6591D100AE1C32 /* QuickSelectAddNewCell.xib */; };
+		7C4789701D6591D100AE1C32 /* QuickSelectCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7C47896E1D6591D100AE1C32 /* QuickSelectCell.xib */; };
 		7C73CD201D5B7D5D005DB60B /* ImageButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09423D20DAA4519849511F0 /* ImageButton.swift */; };
 		7C8547F31C5575F8006C800B /* AlertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942C6881B3CE230F68F798 /* AlertView.swift */; };
 		7C8547F41C5575FC006C800B /* AlertWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942025FC04F2EB2AD50B4E /* AlertWindow.swift */; };
@@ -47,6 +48,7 @@
 		A094221AB16AE4450CF936BC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A09429ECFEC3790D3DFBA7D6 /* LaunchScreen.storyboard */; };
 		A0942261BC70B552DA63B824 /* AutolayoutContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942FA4CD666CA7A5622339 /* AutolayoutContainerView.swift */; };
 		A09422641A1F3ABDBAB8682A /* QuickSelectionPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09423811B09A46FBCF4CC45 /* QuickSelectionPresenter.swift */; };
+		A0942268FAF414AC5F8124C9 /* UICollectionView+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942C93310D0F81099635D3 /* UICollectionView+Extensions.swift */; };
 		A09422BC9AF25C92095C927D /* UITableView+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094255DD890519B78374E05 /* UITableView+Extensions.swift */; };
 		A09422F49C5E73CE0B18FD71 /* NewThingTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09420040BD68F3CB93AC3E4 /* NewThingTableViewController.swift */; };
 		A09423201FA5E737EA44138C /* FlightLogViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942A012FA41BE8CC6D8D7E /* FlightLogViewModel.swift */; };
@@ -177,7 +179,8 @@
 		7C35ABE31BB681CF007F136A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.info; path = Info.plist; sourceTree = "<group>"; };
 		7C35ABEC1BB681CF007F136A /* RPxFlightBookUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RPxFlightBookUITests.swift; sourceTree = "<group>"; };
 		7C35ABEE1BB681CF007F136A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.info; path = Info.plist; sourceTree = "<group>"; };
-		7C47896B1D658E5500AE1C32 /* QuickSelectionItemCell.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = QuickSelectionItemCell.xib; sourceTree = "<group>"; };
+		7C47896D1D6591D100AE1C32 /* QuickSelectAddNewCell.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = QuickSelectAddNewCell.xib; sourceTree = "<group>"; };
+		7C47896E1D6591D100AE1C32 /* QuickSelectCell.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = QuickSelectCell.xib; sourceTree = "<group>"; };
 		7C5014351BEC941A007FE5B7 /* BlocksKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = BlocksKit.framework; path = "Pods/../build/Debug-iphoneos/BlocksKit.framework"; sourceTree = "<group>"; };
 		7C50144C1BEDF883007FE5B7 /* Masonry.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Masonry.framework; path = "Pods/../build/Debug-iphoneos/Masonry.framework"; sourceTree = "<group>"; };
 		7C5014641BEE9EE1007FE5B7 /* RPxFlightBook.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RPxFlightBook.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -261,6 +264,7 @@
 		A0942BC1F415EA578B0244CE /* BatteryViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BatteryViewModel.swift; sourceTree = "<group>"; };
 		A0942C0DEE82FE4A5DE37BFE /* Base */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = Base; path = RPxFlightBook/Base.lproj/Main.storyboard; sourceTree = SOURCE_ROOT; };
 		A0942C6881B3CE230F68F798 /* AlertView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AlertView.swift; sourceTree = "<group>"; };
+		A0942C93310D0F81099635D3 /* UICollectionView+Extensions.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UICollectionView+Extensions.swift"; sourceTree = "<group>"; };
 		A0942CB2167CC1FCB329E307 /* RPxFlightBook-Bridging-Header.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "RPxFlightBook-Bridging-Header.h"; sourceTree = "<group>"; };
 		A0942D0188F367D792EA2325 /* NewModelViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NewModelViewController.swift; sourceTree = "<group>"; };
 		A0942DB2250113DD5836F3BC /* RPxFlightLogRecord.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RPxFlightLogRecord.swift; sourceTree = "<group>"; };
@@ -432,6 +436,7 @@
 				A09421E1ED6B05C0D205F1D4 /* NavigationBar.swift */,
 				A09423D20DAA4519849511F0 /* ImageButton.swift */,
 				A0942A4B5115FC49CEF93748 /* ImageTitleButton.swift */,
+				A0942C93310D0F81099635D3 /* UICollectionView+Extensions.swift */,
 			);
 			path = UIToolKit;
 			sourceTree = "<group>";
@@ -513,9 +518,10 @@
 		A09424BAC684BC7BEE90AA3D /* View */ = {
 			isa = PBXGroup;
 			children = (
+				7C47896D1D6591D100AE1C32 /* QuickSelectAddNewCell.xib */,
+				7C47896E1D6591D100AE1C32 /* QuickSelectCell.xib */,
 				A09429ECFEC3790D3DFBA7D6 /* LaunchScreen.storyboard */,
 				A0942BC1694B05DE4D2227AB /* Main.storyboard */,
-				7C47896B1D658E5500AE1C32 /* QuickSelectionItemCell.xib */,
 				A094218F3CC92A09B3F6689A /* FlightTrackerViewController.swift */,
 				A094259A2F3239DAA2B283E5 /* FlightBookViewController.swift */,
 				A094285572E614D8061327C8 /* FlightBookCell.swift */,
@@ -863,10 +869,11 @@
 			files = (
 				7C8548111C558542006C800B /* Favicon_filled.svg in Resources */,
 				7C8548131C558556006C800B /* Favicon_empty.svg in Resources */,
+				7C4789701D6591D100AE1C32 /* QuickSelectCell.xib in Resources */,
+				7C47896F1D6591D100AE1C32 /* QuickSelectAddNewCell.xib in Resources */,
 				7C35ABD41BB681CF007F136A /* Assets.xcassets in Resources */,
 				A09420204D8F271824C1C1CD /* Settings.bundle in Resources */,
 				A094221AB16AE4450CF936BC /* LaunchScreen.storyboard in Resources */,
-				7C47896C1D658E5500AE1C32 /* QuickSelectionItemCell.xib in Resources */,
 				A0942038ACD57CF854255FFB /* Main.storyboard in Resources */,
 				A0942165299009ED659804C6 /* GoogleService-Info.plist in Resources */,
 			);
@@ -1220,6 +1227,7 @@
 				A094214F3A57A70CCA53F277 /* GlassView.swift in Sources */,
 				A0942E477FB3F53377DAEBF8 /* GlassViewController.swift in Sources */,
 				A0942C7721DA21049977178B /* ImageTitleButton.swift in Sources */,
+				A0942268FAF414AC5F8124C9 /* UICollectionView+Extensions.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
