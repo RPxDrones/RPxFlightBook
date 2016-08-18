@@ -299,9 +299,6 @@
                             <outlet property="delegate" destination="P0E-ro-1Hg" id="jh0-kj-DX8"/>
                         </connections>
                     </collectionView>
-                    <userDefinedRuntimeAttributes>
-                        <userDefinedRuntimeAttribute type="boolean" keyPath="rightToLeft" value="YES"/>
-                    </userDefinedRuntimeAttributes>
                 </collectionViewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="Q2P-eg-clR" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
@@ -329,9 +326,6 @@
                             <outlet property="delegate" destination="9sJ-Qe-aOh" id="UOp-2d-LOD"/>
                         </connections>
                     </collectionView>
-                    <userDefinedRuntimeAttributes>
-                        <userDefinedRuntimeAttribute type="boolean" keyPath="rightToLeft" value="YES"/>
-                    </userDefinedRuntimeAttributes>
                 </collectionViewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="iVv-5x-f1H" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
