@@ -46,7 +46,7 @@ class FlightTrackerViewController: UIViewController {
         self.view.addGestureRecognizer(endEditingTap)
     }
 
-    private func handleTap(sender: UITapGestureRecognizer) {
+    func handleTap(sender: UITapGestureRecognizer) {
         if sender.state == .Ended {
             self.view.endEditing(true)
         }
