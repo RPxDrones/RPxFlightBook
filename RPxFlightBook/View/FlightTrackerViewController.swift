@@ -46,13 +46,13 @@ class FlightTrackerViewController: UIViewController {
         self.view.addGestureRecognizer(endEditingTap)
     }
 
-    func handleTap(sender: UITapGestureRecognizer) {
+    private func handleTap(sender: UITapGestureRecognizer) {
         if sender.state == .Ended {
             self.view.endEditing(true)
         }
     }
 
-    @IBAction func selectModel() {
+    @IBAction private func selectModel() {
         UIView.animateWithDuration(0.2) {
             if !self.batteryQuickSelection.hidden {
                 self.batteryQuickSelection.hidden = true
@@ -64,7 +64,7 @@ class FlightTrackerViewController: UIViewController {
         }
     }
 
-    @IBAction func selectBattery() {
+    @IBAction private func selectBattery() {
         UIView.animateWithDuration(0.2) {
             if !self.modelQuickSelection.hidden {
                 self.modelQuickSelection.hidden = true
