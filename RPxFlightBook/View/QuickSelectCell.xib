@@ -54,32 +54,5 @@
                 <outlet property="title" destination="zN9-HE-2Uj" id="IUq-Pc-fpQ"/>
             </connections>
         </collectionViewCell>
-        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="QuickSelectAddNewCell" id="hWA-oU-hgv" customClass="QuickSelectionCollectionViewCell" customModule="RPxFlightBook" customModuleProvider="target">
-            <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
-            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
-                <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
-                <autoresizingMask key="autoresizingMask"/>
-                <subviews>
-                    <imageView userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Add" translatesAutoresizingMaskIntoConstraints="NO" id="68v-Hk-xmS">
-                        <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
-                        <color key="tintColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
-                    </imageView>
-                </subviews>
-                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="calibratedWhite"/>
-            </view>
-            <constraints>
-                <constraint firstItem="68v-Hk-xmS" firstAttribute="leading" secondItem="hWA-oU-hgv" secondAttribute="leading" id="Co6-Fu-kWu"/>
-                <constraint firstItem="68v-Hk-xmS" firstAttribute="top" secondItem="hWA-oU-hgv" secondAttribute="top" id="kaV-jS-xzv"/>
-                <constraint firstAttribute="trailing" secondItem="68v-Hk-xmS" secondAttribute="trailing" id="ofH-zj-pZW"/>
-                <constraint firstAttribute="bottom" secondItem="68v-Hk-xmS" secondAttribute="bottom" id="rii-Rj-Oxl"/>
-            </constraints>
-            <connections>
-                <outlet property="image" destination="68v-Hk-xmS" id="rea-e9-7PE"/>
-            </connections>
-        </collectionViewCell>
     </objects>
-    <resources>
-        <image name="Add" width="38" height="38"/>
-    </resources>
 </document>

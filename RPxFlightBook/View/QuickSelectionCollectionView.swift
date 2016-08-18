@@ -14,26 +14,8 @@ class QuickSelectionCollectionViewController : UICollectionViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
 
-//        self.collectionView?.register
-
-        if let collectionView = self.collectionView {
-            let layout = UICollectionViewRightAlignedLayout()
-
-            if let sourceLayout = collectionView.collectionViewLayout as? UICollectionViewFlowLayout {
-                layout.minimumLineSpacing = sourceLayout.minimumLineSpacing
-                layout.minimumInteritemSpacing = sourceLayout.minimumInteritemSpacing
-                layout.itemSize = sourceLayout.itemSize
-                layout.estimatedItemSize = sourceLayout.estimatedItemSize
-                layout.scrollDirection = sourceLayout.scrollDirection
-                layout.headerReferenceSize = sourceLayout.headerReferenceSize
-                layout.footerReferenceSize = sourceLayout.footerReferenceSize
-                layout.sectionInset = sourceLayout.sectionInset
-                layout.sectionHeadersPinToVisibleBounds = sourceLayout.sectionHeadersPinToVisibleBounds
-                layout.sectionFootersPinToVisibleBounds = sourceLayout.sectionFootersPinToVisibleBounds
-            }
-
-            self.collectionView?.collectionViewLayout = layout
-        }
+        self.collectionView?.register(nibWithCellNamed: "QuickSelectCell")
+        self.collectionView?.register(nibWithCellNamed: "QuickSelectAddNewCell")
     }
 
     override func collectionView(_ collectionView: UICollectionView!, didSelectItemAtIndexPath indexPath: NSIndexPath!) {
