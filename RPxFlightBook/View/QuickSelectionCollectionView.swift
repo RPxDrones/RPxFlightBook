@@ -4,9 +4,37 @@
 //
 
 import UIKit
+import UICollectionViewRightAlignedLayout
 
 class QuickSelectionCollectionViewController : UICollectionViewController {
     var presenter = QuickSelectionPresenter()
+
+    @IBInspectable var rightToLeft: Bool = false
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+
+//        self.collectionView?.register
+
+        if let collectionView = self.collectionView {
+            let layout = UICollectionViewRightAlignedLayout()
+
+            if let sourceLayout = collectionView.collectionViewLayout as? UICollectionViewFlowLayout {
+                layout.minimumLineSpacing = sourceLayout.minimumLineSpacing
+                layout.minimumInteritemSpacing = sourceLayout.minimumInteritemSpacing
+                layout.itemSize = sourceLayout.itemSize
+                layout.estimatedItemSize = sourceLayout.estimatedItemSize
+                layout.scrollDirection = sourceLayout.scrollDirection
+                layout.headerReferenceSize = sourceLayout.headerReferenceSize
+                layout.footerReferenceSize = sourceLayout.footerReferenceSize
+                layout.sectionInset = sourceLayout.sectionInset
+                layout.sectionHeadersPinToVisibleBounds = sourceLayout.sectionHeadersPinToVisibleBounds
+                layout.sectionFootersPinToVisibleBounds = sourceLayout.sectionFootersPinToVisibleBounds
+            }
+
+            self.collectionView?.collectionViewLayout = layout
+        }
+    }
 
     override func collectionView(_ collectionView: UICollectionView!, didSelectItemAtIndexPath indexPath: NSIndexPath!) {
         print("selected item \(indexPath)")
@@ -21,7 +49,9 @@ class QuickSelectionCollectionViewController : UICollectionViewController {
         {
             let cell = collectionView.dequeueReusableCellWithReuseIdentifier("QuickSelectCell", forIndexPath: indexPath) as! QuickSelectionCollectionViewCell
 
-            cell.image.image = self.presenter.items[indexPath.row].image
+            let item = self.presenter.items[indexPath.row];
+            cell.image.image = item.image
+            cell.title.text  = item.name
             return cell
         }
         else

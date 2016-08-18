@@ -7,6 +7,7 @@ import UIKit
 
 class QuickSelectionCollectionViewCell: UICollectionViewCell {
     @IBOutlet weak var image: UIImageView!
+    @IBOutlet weak var title: UILabel!
 
     override var highlighted: Bool {
         didSet {
