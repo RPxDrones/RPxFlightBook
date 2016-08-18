@@ -19,10 +19,10 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
 
     func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject:AnyObject]?) -> Bool {
-#if !DEBUG
-        Fabric.with([Crashlytics.self], [MoPub.self]) // start crash tracking at first instance
-#else
+#if DEBUG
         Fabric.with([MoPub.self])
+#else
+        Fabric.with([Crashlytics.self, MoPub.self]) // start crash tracking at first instance
 #endif
         self.setupStyling()
 
