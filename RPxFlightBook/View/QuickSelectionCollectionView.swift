@@ -9,8 +9,6 @@ import UICollectionViewRightAlignedLayout
 class QuickSelectionCollectionViewController : UICollectionViewController {
     var presenter = QuickSelectionPresenter()
 
-    @IBInspectable var rightToLeft: Bool = false
-
     override func viewDidLoad() {
         super.viewDidLoad()
 
@@ -20,6 +18,12 @@ class QuickSelectionCollectionViewController : UICollectionViewController {
 
     override func collectionView(_ collectionView: UICollectionView!, didSelectItemAtIndexPath indexPath: NSIndexPath!) {
         print("selected item \(indexPath)")
+
+        if indexPath.row == self.presenter.items.count {
+            self.presenter.addNewItem()
+
+            self.collectionView?.reloadData()
+        }
     }
 
     override func collectionView(_ collectionView: UICollectionView!, numberOfItemsInSection section: Int) -> Int {

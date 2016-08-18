@@ -10,7 +10,7 @@ protocol QuickSelectionItem {
     var name: String { get }
 }
 
-struct QuickItem : QuickSelectionItem {
+struct QuickItem: QuickSelectionItem {
     var image: UIImage?
     var name: String
 
@@ -20,5 +20,14 @@ struct QuickItem : QuickSelectionItem {
 }
 
 class QuickSelectionPresenter {
-    var items = [QuickItem(name: "Item 1"), QuickItem(name: "Item 2")]
+    var items = [QuickSelectionItem]()
+
+    init() {
+        addNewItem()
+        addNewItem()
+    }
+
+    func addNewItem() {
+        items.append(QuickItem(name: "Item \(items.count + 1)"))
+    }
 }
