@@ -4,6 +4,7 @@
 //
 
 import Foundation
+import ReactiveCocoa
 
 protocol QuickSelectionItem {
     var image: UIImage? { get }
@@ -20,7 +21,7 @@ struct QuickItem: QuickSelectionItem {
 }
 
 class QuickSelectionPresenter {
-    var items = [QuickSelectionItem]()
+    var items = MutableProperty<[QuickSelectionItem]>([])
 
     init() {
         addNewItem()
@@ -28,6 +29,8 @@ class QuickSelectionPresenter {
     }
 
     func addNewItem() {
-        items.append(QuickItem(name: "Item \(items.count + 1)"))
+        var newItems = items.value
+        newItems.append(QuickItem(name: "Item \(newItems.count + 1)"))
+        items.value = newItems
     }
 }

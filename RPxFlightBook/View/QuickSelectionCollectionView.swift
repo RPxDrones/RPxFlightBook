@@ -6,7 +6,7 @@
 import UIKit
 import UICollectionViewRightAlignedLayout
 
-class QuickSelectionCollectionViewController : UICollectionViewController {
+class QuickSelectionCollectionViewController: UICollectionViewController {
     var presenter = QuickSelectionPresenter()
 
     override func viewDidLoad() {
@@ -14,34 +14,35 @@ class QuickSelectionCollectionViewController : UICollectionViewController {
 
         self.collectionView?.register(nibWithCellNamed: "QuickSelectCell")
         self.collectionView?.register(nibWithCellNamed: "QuickSelectAddNewCell")
+
+        presenter.items.producer.startWithNext({ _ in
+            self.collectionView?.reloadData()
+//            self.collectionView?.performBatchUpdates({
+//            }, completion: nil);
+        })
     }
 
     override func collectionView(_ collectionView: UICollectionView!, didSelectItemAtIndexPath indexPath: NSIndexPath!) {
         print("selected item \(indexPath)")
 
-        if indexPath.row == self.presenter.items.count {
+        if indexPath.row == self.presenter.items.value.count {
             self.presenter.addNewItem()
-
-            self.collectionView?.reloadData()
         }
     }
 
     override func collectionView(_ collectionView: UICollectionView!, numberOfItemsInSection section: Int) -> Int {
-        return self.presenter.items.count + 1
+        return self.presenter.items.value.count + 1
     }
 
     override func collectionView(_ collectionView: UICollectionView!, cellForItemAtIndexPath indexPath: NSIndexPath!) -> UICollectionViewCell {
-        if indexPath.row < self.presenter.items.count
-        {
+        if indexPath.row < self.presenter.items.value.count {
             let cell = collectionView.dequeueReusableCellWithReuseIdentifier("QuickSelectCell", forIndexPath: indexPath) as! QuickSelectionCollectionViewCell
 
-            let item = self.presenter.items[indexPath.row];
+            let item = self.presenter.items.value[indexPath.row];
             cell.image.image = item.image
-            cell.title.text  = item.name
+            cell.title.text = item.name
             return cell
-        }
-        else
-        {
+        } else {
             return collectionView.dequeueReusableCellWithReuseIdentifier("QuickSelectAddNewCell", forIndexPath: indexPath)
         }
     }
