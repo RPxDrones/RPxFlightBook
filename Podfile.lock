@@ -95,7 +95,6 @@ PODS:
   - TLIndexPathTools (0.4.3)
   - TPKeyboardAvoiding (1.3)
   - Tweaks (2.0.0)
-  - UICollectionViewRightAlignedLayout (0.0.3)
   - UITextView+Placeholder (1.2.0)
   - VTAcknowledgementsViewController (1.1)
 
@@ -127,7 +126,6 @@ DEPENDENCIES:
   - TLIndexPathTools
   - TPKeyboardAvoiding
   - Tweaks
-  - UICollectionViewRightAlignedLayout
   - UITextView+Placeholder
   - VTAcknowledgementsViewController
 
@@ -186,10 +184,9 @@ SPEC CHECKSUMS:
   TLIndexPathTools: 3996139c3aa221b184f6e8958f6d4f70d478a90d
   TPKeyboardAvoiding: a5138f318c06fb3e151f886e18ce4a72695d9cbe
   Tweaks: 524fa47636cce3bf3a4d9156e980f10ae9480e81
-  UICollectionViewRightAlignedLayout: 823eef8c567eba4a44c21bc2ffcb0d0d5f361e2d
   UITextView+Placeholder: 77680995fcdd07c3f52ec92fe1150874a2ac89ff
   VTAcknowledgementsViewController: 44da49d57a1dbf414e653688793a130d24af151e
 
-PODFILE CHECKSUM: 983a2d12c56b135ac44da27e2ec9b39c33509965
+PODFILE CHECKSUM: dc395bc51cb62f638db5e1a91328f13839be661d
 
 COCOAPODS: 1.0.1

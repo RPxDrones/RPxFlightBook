@@ -19,7 +19,6 @@ target 'RPxFlightBook' do
   toolkit_common
 
   pod 'UITextView+Placeholder'
-  pod 'UICollectionViewRightAlignedLayout'
 
   pod 'TLIndexPathTools'
   pod 'RDHCollectionViewGridLayout'
