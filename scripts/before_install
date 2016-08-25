@@ -49,7 +49,7 @@ gem environment
 #fi
 
 
-if [[ $TRAVIS != true ]]; then # Required for Bitrise
+if [[ $TRAVIS != true && $BITRISE != true ]]; then
 	gem install cocoapods
 	pod repo update
 fi
