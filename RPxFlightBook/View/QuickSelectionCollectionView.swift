@@ -15,8 +15,12 @@ class QuickSelectionCollectionViewController: UICollectionViewController {
         self.collectionView?.register(nibWithCellNamed: "QuickSelectCell")
         self.collectionView?.register(nibWithCellNamed: "QuickSelectAddNewCell")
 
-        presenter.items.producer.startWithNext({ _ in
+        presenter.items.producer.startWithNext({newItems in
             self.collectionView?.reloadData()
+            let newItem = NSIndexPath(forItem: newItems.count - 1, inSection: 0)
+            self.collectionView?.scrollToItemAtIndexPath(newItem,
+                    atScrollPosition:[.CenteredHorizontally],
+                    animated:false)
 //            self.collectionView?.performBatchUpdates({
 //            }, completion: nil);
         })
@@ -27,6 +31,8 @@ class QuickSelectionCollectionViewController: UICollectionViewController {
 
         if indexPath.row == self.presenter.items.value.count {
             self.presenter.addNewItem()
+        } else {
+
         }
     }
 
