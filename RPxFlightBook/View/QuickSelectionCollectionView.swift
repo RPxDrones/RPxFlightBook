@@ -4,10 +4,11 @@
 //
 
 import UIKit
-import UICollectionViewRightAlignedLayout
 
 class QuickSelectionCollectionViewController: UICollectionViewController {
     var presenter = QuickSelectionPresenter()
+
+    var itemSelected: (Int -> Void)?
 
     override func viewDidLoad() {
         super.viewDidLoad()

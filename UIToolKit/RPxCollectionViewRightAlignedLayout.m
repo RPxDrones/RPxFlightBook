@@ -121,9 +121,11 @@
 - (CGFloat)evaluatedMinimumInteritemSpacingForItemAtIndex:(NSInteger)index
 {
     if ([self.collectionView.delegate respondsToSelector:@selector(collectionView:layout:minimumInteritemSpacingForSectionAtIndex:)]) {
-        id<UICollectionViewDelegateRightAlignedLayout> delegate = (id<UICollectionViewDelegateRightAlignedLayout>)self.collectionView.delegate;
+        id<UICollectionViewDelegateFlowLayout> delegate = (id<UICollectionViewDelegateFlowLayout>)self.collectionView.delegate;
 
-        return [delegate collectionView:self.collectionView layout:self minimumInteritemSpacingForSectionAtIndex:index];
+        return [delegate collectionView:self.collectionView
+                                 layout:self
+minimumInteritemSpacingForSectionAtIndex:index];
     } else {
         return self.minimumInteritemSpacing;
     }
