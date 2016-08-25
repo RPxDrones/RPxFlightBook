@@ -8,8 +8,6 @@ import UIKit
 class QuickSelectionCollectionViewController: UICollectionViewController {
     var presenter = QuickSelectionPresenter()
 
-    var itemSelected: (Int -> Void)?
-
     override func viewDidLoad() {
         super.viewDidLoad()
 
@@ -33,7 +31,7 @@ class QuickSelectionCollectionViewController: UICollectionViewController {
         if indexPath.row == self.presenter.items.value.count {
             self.presenter.addNewItem()
         } else {
-
+            presenter.selectedItem(atIndex: indexPath.row)
         }
     }
 

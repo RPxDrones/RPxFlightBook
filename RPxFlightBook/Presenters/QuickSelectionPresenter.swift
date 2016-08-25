@@ -21,7 +21,8 @@ struct QuickItem: QuickSelectionItem {
 }
 
 class QuickSelectionPresenter {
-    var items = MutableProperty<[QuickSelectionItem]>([])
+    let items = MutableProperty<[QuickSelectionItem]>([])
+    let selectedIndex = MutableProperty<Int>(-1)
 
     init() {
         addNewItem()
@@ -32,5 +33,9 @@ class QuickSelectionPresenter {
         var newItems = items.value
         newItems.append(QuickItem(name: "Item \(newItems.count + 1)"))
         items.value = newItems
+    }
+
+    func selectedItem(atIndex index: Int) {
+        self.selectedIndex.value = index
     }
 }
