@@ -7,17 +7,23 @@ if [ -z $(which brew) ] ;then
 	ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 fi
 
-brew_install()
+function brew_install()
 {
-	brew outdated $1 || brew upgrade $1 || brew install $1
+    brew list $1 > /dev/null || brew install $1
+    brew outdated $1 || brew upgrade $1
 }
 
-echo "Updating homebrew database"
-brew update
+function gem_install()
+{
+	gem install "$@" --no-document
+}
 
-echo "Updating tools"
+echo "Updating runtimes..."
 
 if [[ $TRAVIS != true && $BITRISE != true ]]; then
+	echo "Updating homebrew database"
+	brew update
+
 	brew_install rbenv ruby-build
 
 	RUBY_VERSION="2.2.5"
@@ -34,10 +40,11 @@ if [[ $TRAVIS != true && $BITRISE != true ]]; then
 	rbenv global "$RUBY_VERSION" --skip-existing
 fi
 
-
 which ruby
 ruby --version
 gem environment
+
+echo "Installing build tools..."
 
 # using custom build from https://github.com/anton-matosov/mogenerator
 #brew install mogenerator 
@@ -50,15 +57,15 @@ gem environment
 
 
 if [[ $TRAVIS != true && $BITRISE != true ]]; then
-	gem install cocoapods
+	gem_install cocoapods
 	pod repo update
+
+	gem_install match
+	gem_install fastlane
 fi
 
 brew_install libxml2 # required by storyboardlint
-gem install storyboardlint
+gem_install storyboardlint
 
-gem install match
-gem install fastlane
-
-gem install sass
+gem_install sass
 

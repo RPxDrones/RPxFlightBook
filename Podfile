@@ -1,4 +1,5 @@
-platform :ios, '9.0'
+
+ios_version = '9.0'
 
 inhibit_all_warnings!
 use_frameworks!
@@ -56,13 +57,13 @@ target 'RPxFlightBook' do
   pod "ImagePickerSheetController"
 end
 
-
 target 'UIToolKit' do
+  platform :ios, ios_version
   toolkit_common
 end
 
 target 'UtilsKit' do
-
+  platform :ios, ios_version
 end
 
 def common_test
@@ -70,11 +71,24 @@ def common_test
   pod 'Expecta'
 end
 
+target 'UIToolKitTests' do
+  platform :ios, ios_version
+  toolkit_common
+  common_test
+end
+
+target 'UtilsKitTests' do
+  platform :ios, ios_version
+  common_test
+end
+
 target 'RPxFlightBookTests' do
+  platform :ios, ios_version
   common_test
 end
 
 target 'RPxFlightBookUITests' do
+  platform :ios, ios_version
   common_test
 end
 
