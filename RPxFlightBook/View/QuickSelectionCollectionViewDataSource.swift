@@ -5,28 +5,28 @@
 
 import UIKit
 
-class QuickSelectionCollectionViewController: UICollectionViewController {
-    var presenter = QuickSelectionPresenter()
+class QuickSelectionCollectionViewDataSource: NSObject, UICollectionViewDataSource {
 
-    override func viewDidLoad() {
-        super.viewDidLoad()
+    weak var presenter: QuickSelectionPresenter!
+    @IBOutlet weak var collectionView: UICollectionView!
 
-        self.collectionView?.register(nibWithCellNamed: "QuickSelectCell")
-        self.collectionView?.register(nibWithCellNamed: "QuickSelectAddNewCell")
+    override init() {
+        super.init()
+
+        self.collectionView.register(nibWithCellNamed: "QuickSelectCell")
+        self.collectionView.register(nibWithCellNamed: "QuickSelectAddNewCell")
 
         presenter.items.producer.startWithNext({
             newItems in
-            self.collectionView?.reloadData()
+            self.collectionView.reloadData()
             let newItem = NSIndexPath(forItem: newItems.count - 1, inSection: 0)
-            self.collectionView?.scrollToItemAtIndexPath(newItem,
+            self.collectionView.scrollToItemAtIndexPath(newItem,
                     atScrollPosition: [.CenteredHorizontally],
                     animated: false)
-//            self.collectionView?.performBatchUpdates({
-//            }, completion: nil);
         })
     }
 
-    override func collectionView(_ collectionView: UICollectionView!, didSelectItemAtIndexPath indexPath: NSIndexPath!) {
+    func collectionView(_ collectionView: UICollectionView!, didSelectItemAtIndexPath indexPath: NSIndexPath!) {
         print("selected item \(indexPath)")
 
         if indexPath.row == self.presenter.items.value.count {
@@ -36,11 +36,11 @@ class QuickSelectionCollectionViewController: UICollectionViewController {
         }
     }
 
-    override func collectionView(_ collectionView: UICollectionView!, numberOfItemsInSection section: Int) -> Int {
+    func collectionView(_ collectionView: UICollectionView!, numberOfItemsInSection section: Int) -> Int {
         return self.presenter.items.value.count + 1
     }
 
-    override func collectionView(_ collectionView: UICollectionView!, cellForItemAtIndexPath indexPath: NSIndexPath!) -> UICollectionViewCell {
+    func collectionView(_ collectionView: UICollectionView!, cellForItemAtIndexPath indexPath: NSIndexPath!) -> UICollectionViewCell {
         if indexPath.row < self.presenter.items.value.count {
             let cell = collectionView.dequeueReusableCellWithReuseIdentifier("QuickSelectCell", forIndexPath: indexPath) as! QuickSelectionCollectionViewCell
 
@@ -52,4 +52,6 @@ class QuickSelectionCollectionViewController: UICollectionViewController {
             return collectionView.dequeueReusableCellWithReuseIdentifier("QuickSelectAddNewCell", forIndexPath: indexPath)
         }
     }
+
+
 }

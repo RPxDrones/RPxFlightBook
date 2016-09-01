@@ -182,24 +182,38 @@
                                             <constraint firstAttribute="height" constant="1" id="peY-lg-XfS"/>
                                         </constraints>
                                     </view>
-                                    <containerView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="iFv-T0-hUw" customClass="AutolayoutContainerView" customModule="UIToolKit">
+                                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="5yf-Em-OhQ">
                                         <rect key="frame" x="0.0" y="447" width="600" height="100"/>
                                         <constraints>
-                                            <constraint firstAttribute="height" priority="999" constant="100" id="ssh-Rd-GlS"/>
+                                            <constraint firstAttribute="height" priority="999" constant="100" id="Mc0-1A-WK0"/>
                                         </constraints>
-                                        <connections>
-                                            <segue destination="P0E-ro-1Hg" kind="embed" id="jeG-8O-Sai"/>
-                                        </connections>
-                                    </containerView>
-                                    <containerView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="HjU-de-sDf" customClass="AutolayoutContainerView" customModule="UIToolKit">
+                                        <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="0.0" minimumInteritemSpacing="0.0" id="kvQ-uh-5AO">
+                                            <size key="itemSize" width="100" height="100"/>
+                                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                        </collectionViewFlowLayout>
+                                        <cells/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="collection-view"/>
+                                        </userDefinedRuntimeAttributes>
+                                    </collectionView>
+                                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="tOP-zD-jFy">
                                         <rect key="frame" x="0.0" y="547" width="600" height="100"/>
                                         <constraints>
-                                            <constraint firstAttribute="height" priority="999" constant="100" id="fXO-0R-5tm"/>
+                                            <constraint firstAttribute="height" priority="999" constant="100" id="MXb-38-IZc"/>
                                         </constraints>
-                                        <connections>
-                                            <segue destination="9sJ-Qe-aOh" kind="embed" id="MBV-5r-bFB"/>
-                                        </connections>
-                                    </containerView>
+                                        <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="0.0" minimumInteritemSpacing="0.0" id="RLJ-bo-om5" customClass="RPxCollectionViewRightAlignedLayout">
+                                            <size key="itemSize" width="100" height="100"/>
+                                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                        </collectionViewFlowLayout>
+                                        <cells/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="collection-view"/>
+                                        </userDefinedRuntimeAttributes>
+                                    </collectionView>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="oxH-8Y-4V8" userLabel="Separator">
                                         <rect key="frame" x="0.0" y="647" width="600" height="1"/>
                                         <color key="backgroundColor" red="0.58431375029999999" green="0.64705884459999996" blue="0.65098041299999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
@@ -259,8 +273,8 @@
                     <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
                     <size key="freeformSize" width="600" height="800"/>
                     <connections>
-                        <outlet property="batteryQuickSelection" destination="HjU-de-sDf" id="A7p-Iv-RBz"/>
-                        <outlet property="modelQuickSelection" destination="iFv-T0-hUw" id="hOP-GX-9f5"/>
+                        <outlet property="batteryQuickSelection" destination="tOP-zD-jFy" id="WJg-bN-e6K"/>
+                        <outlet property="modelQuickSelection" destination="5yf-Em-OhQ" id="M8k-Yo-YJe"/>
                         <outlet property="pauseTimerButton" destination="nki-54-BQE" id="fSi-ow-TPZ"/>
                         <outlet property="quickSelectionSeparator" destination="oxH-8Y-4V8" id="m6z-3S-OG2"/>
                         <outlet property="resetTimerButton" destination="0Vd-WZ-h5h" id="f0f-ra-cTW"/>
@@ -276,60 +290,6 @@
                 <placeholder placeholderIdentifier="IBFirstResponder" id="W5J-7L-Pyd" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="750" y="-466"/>
-        </scene>
-        <!--Quick Selection Collection View Controller-->
-        <scene sceneID="7Q6-LH-zZq">
-            <objects>
-                <collectionViewController id="P0E-ro-1Hg" customClass="QuickSelectionCollectionViewController" customModule="RPxFlightBook" customModuleProvider="target" sceneMemberID="viewController">
-                    <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" id="5yf-Em-OhQ">
-                        <rect key="frame" x="0.0" y="0.0" width="600" height="100"/>
-                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="0.0" minimumInteritemSpacing="0.0" id="kvQ-uh-5AO">
-                            <size key="itemSize" width="100" height="100"/>
-                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
-                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
-                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
-                        </collectionViewFlowLayout>
-                        <cells/>
-                        <userDefinedRuntimeAttributes>
-                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="collection-view"/>
-                        </userDefinedRuntimeAttributes>
-                        <connections>
-                            <outlet property="dataSource" destination="P0E-ro-1Hg" id="8hS-vF-0gv"/>
-                            <outlet property="delegate" destination="P0E-ro-1Hg" id="jh0-kj-DX8"/>
-                        </connections>
-                    </collectionView>
-                </collectionViewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="Q2P-eg-clR" userLabel="First Responder" sceneMemberID="firstResponder"/>
-            </objects>
-            <point key="canvasLocation" x="1504" y="-250"/>
-        </scene>
-        <!--Battery quick select-->
-        <scene sceneID="gcu-7r-4iB">
-            <objects>
-                <collectionViewController title="Battery quick select" id="9sJ-Qe-aOh" customClass="QuickSelectionCollectionViewController" customModule="RPxFlightBook" customModuleProvider="target" sceneMemberID="viewController">
-                    <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" id="tOP-zD-jFy">
-                        <rect key="frame" x="0.0" y="0.0" width="600" height="100"/>
-                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="0.0" minimumInteritemSpacing="0.0" id="RLJ-bo-om5" customClass="RPxCollectionViewRightAlignedLayout">
-                            <size key="itemSize" width="100" height="100"/>
-                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
-                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
-                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
-                        </collectionViewFlowLayout>
-                        <cells/>
-                        <userDefinedRuntimeAttributes>
-                            <userDefinedRuntimeAttribute type="string" keyPath="styleClass" value="collection-view"/>
-                        </userDefinedRuntimeAttributes>
-                        <connections>
-                            <outlet property="dataSource" destination="9sJ-Qe-aOh" id="n3v-Ak-PGj"/>
-                            <outlet property="delegate" destination="9sJ-Qe-aOh" id="UOp-2d-LOD"/>
-                        </connections>
-                    </collectionView>
-                </collectionViewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="iVv-5x-f1H" userLabel="First Responder" sceneMemberID="firstResponder"/>
-            </objects>
-            <point key="canvasLocation" x="1491" y="-91"/>
         </scene>
         <!--New Battery-->
         <scene sceneID="xoz-ca-fH4">

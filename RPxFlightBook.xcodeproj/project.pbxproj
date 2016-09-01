@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		088CDA5EDA201AAD7CDD0AB2 /* Pods_UIToolKitTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C9BFE3002F69019E42B3C846 /* Pods_UIToolKitTests.framework */; };
 		3B92221A1C18E40BCCB04888 /* Pods_UIToolKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ACD575FD7D58824F58C27C3B /* Pods_UIToolKit.framework */; };
 		5EEF3084BF58D6FB4A51A531 /* Pods_UtilsKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2A63E220946F92726EA28FC5 /* Pods_UtilsKit.framework */; };
 		7C35ABD41BB681CF007F136A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C35ABD31BB681CF007F136A /* Assets.xcassets */; };
@@ -72,7 +73,7 @@
 		A0942C25EB6D61252A38D4B7 /* AppDelegate-PushNotifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09425FA70B33D77F4029F5F /* AppDelegate-PushNotifications.swift */; };
 		A0942C46778E84583F4E52BC /* NewModelViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942D0188F367D792EA2325 /* NewModelViewController.swift */; };
 		A0942C5B18191E7C995444F3 /* UIView+Inspectables.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094247AF23E4F184CBB90EE /* UIView+Inspectables.swift */; };
-		A0942C75638A7B1CEC753607 /* QuickSelectionCollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09428EB754BD860FA955473 /* QuickSelectionCollectionView.swift */; };
+		A0942C75638A7B1CEC753607 /* QuickSelectionCollectionViewDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09428EB754BD860FA955473 /* QuickSelectionCollectionViewDataSource.swift */; };
 		A0942C7721DA21049977178B /* ImageTitleButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942A4B5115FC49CEF93748 /* ImageTitleButton.swift */; };
 		A0942D130FA2915E737C8B61 /* RPxRCModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942A854A8501AA0BCFCE8C /* RPxRCModel.swift */; };
 		A0942D4441876A190A6A422D /* _RPxBattery.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942962BFC6BF19ADB258F2 /* _RPxBattery.swift */; };
@@ -86,6 +87,7 @@
 		A0942F642CA0C76F944BAF71 /* RPxFlightLogRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942DB2250113DD5836F3BC /* RPxFlightLogRecord.swift */; };
 		A0942F9AF2BA6BE3D64DF42A /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942788B822F26C19CE02A5 /* Formatters.swift */; };
 		AF4E96C557BF608F37FF456C /* Pods_RPxFlightBook.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 344D083542226FB2855E2D42 /* Pods_RPxFlightBook.framework */; };
+		CAD4AFBFA75E9AF94301FE0D /* Pods_UtilsKitTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B4C47F50BC65C53CF694F038 /* Pods_UtilsKitTests.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -169,8 +171,10 @@
 		3BDD778CF9B8B6AF37F29EE6 /* Pods-UIToolKit.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UIToolKit.debug.xcconfig"; path = "Pods/Target Support Files/Pods-UIToolKit/Pods-UIToolKit.debug.xcconfig"; sourceTree = "<group>"; };
 		4494A3344A25A32F71BC62F4 /* Pods-RPxFlightBookUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RPxFlightBookUITests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-RPxFlightBookUITests/Pods-RPxFlightBookUITests.debug.xcconfig"; sourceTree = "<group>"; };
 		49C2C9ECFBF8E61335B11928 /* Pods.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		506B8C9379D74E025DF37692 /* Pods-UIToolKitTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UIToolKitTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-UIToolKitTests/Pods-UIToolKitTests.debug.xcconfig"; sourceTree = "<group>"; };
 		5BF2ED959612987D5E5CEB8C /* Pods-RPxFlightBookUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RPxFlightBookUITests.release.xcconfig"; path = "Pods/Target Support Files/Pods-RPxFlightBookUITests/Pods-RPxFlightBookUITests.release.xcconfig"; sourceTree = "<group>"; };
 		5CCFD5D842D6BC9CF56FA51A /* Pods-UtilsKit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UtilsKit.release.xcconfig"; path = "Pods/Target Support Files/Pods-UtilsKit/Pods-UtilsKit.release.xcconfig"; sourceTree = "<group>"; };
+		60ACF67EB29E22C1A57582BF /* Pods-UtilsKitTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UtilsKitTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-UtilsKitTests/Pods-UtilsKitTests.debug.xcconfig"; sourceTree = "<group>"; };
 		771C6C38A8F45FE7847C149B /* Pods-RPxFlightBookTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RPxFlightBookTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-RPxFlightBookTests/Pods-RPxFlightBookTests.debug.xcconfig"; sourceTree = "<group>"; };
 		794403406D76D37828AE831E /* Pods-RPxFlightBook.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RPxFlightBook.debug.xcconfig"; path = "Pods/Target Support Files/Pods-RPxFlightBook/Pods-RPxFlightBook.debug.xcconfig"; sourceTree = "<group>"; };
 		7C35ABC71BB681CF007F136A /* RPxFlightBook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RPxFlightBook.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -253,7 +257,7 @@
 		A094280B7E2D57593D3A9A7C /* RPxFlightBookModel.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = RPxFlightBookModel.xcdatamodel; sourceTree = "<group>"; };
 		A094285572E614D8061327C8 /* FlightBookCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightBookCell.swift; sourceTree = "<group>"; };
 		A09428C8391CBFDE9BC519C9 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		A09428EB754BD860FA955473 /* QuickSelectionCollectionView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = QuickSelectionCollectionView.swift; sourceTree = "<group>"; };
+		A09428EB754BD860FA955473 /* QuickSelectionCollectionViewDataSource.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = QuickSelectionCollectionViewDataSource.swift; sourceTree = "<group>"; };
 		A09429146978F599576536EF /* Battery.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Battery.swift; sourceTree = "<group>"; };
 		A0942962BFC6BF19ADB258F2 /* _RPxBattery.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = _RPxBattery.swift; sourceTree = "<group>"; };
 		A09429D6D780594A2993CC3E /* FlightTrackerViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightTrackerViewModel.swift; sourceTree = "<group>"; };
@@ -277,8 +281,12 @@
 		A0942F8AA10CBA19BE2DC63D /* FlightLogCoreDataStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightLogCoreDataStore.swift; sourceTree = "<group>"; };
 		A0942FA4CD666CA7A5622339 /* AutolayoutContainerView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AutolayoutContainerView.swift; sourceTree = "<group>"; };
 		A0942FC8C3DEF2E5758C31AD /* NewBatteryViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NewBatteryViewController.swift; sourceTree = "<group>"; };
+		A32A2CFAB2A3608531C183C0 /* Pods-UtilsKitTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UtilsKitTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-UtilsKitTests/Pods-UtilsKitTests.release.xcconfig"; sourceTree = "<group>"; };
 		A5AD6F2C801C787CD2EA991F /* Pods-RPxFlightBookTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RPxFlightBookTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-RPxFlightBookTests/Pods-RPxFlightBookTests.release.xcconfig"; sourceTree = "<group>"; };
 		ACD575FD7D58824F58C27C3B /* Pods_UIToolKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_UIToolKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B4C47F50BC65C53CF694F038 /* Pods_UtilsKitTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_UtilsKitTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C9BFE3002F69019E42B3C846 /* Pods_UIToolKitTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_UIToolKitTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC60580B442F8D7970CAB4E3 /* Pods-UIToolKitTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UIToolKitTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-UIToolKitTests/Pods-UIToolKitTests.release.xcconfig"; sourceTree = "<group>"; };
 		E9173FB2A6842FA9CA928ABF /* Pods-RPxFlightBook.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RPxFlightBook.release.xcconfig"; path = "Pods/Target Support Files/Pods-RPxFlightBook/Pods-RPxFlightBook.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -322,6 +330,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				7C98F71C1BB9347A0010F40F /* UIToolKit.framework in Frameworks */,
+				088CDA5EDA201AAD7CDD0AB2 /* Pods_UIToolKitTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -338,6 +347,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				7CB904771C13997600C259E1 /* UtilsKit.framework in Frameworks */,
+				CAD4AFBFA75E9AF94301FE0D /* Pods_UtilsKitTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -487,6 +497,10 @@
 				834966768F3B2ECCDC634FA4 /* Pods-UIToolKit.release.xcconfig */,
 				9D5D56195762DD0D57716F88 /* Pods-UtilsKit.debug.xcconfig */,
 				5CCFD5D842D6BC9CF56FA51A /* Pods-UtilsKit.release.xcconfig */,
+				506B8C9379D74E025DF37692 /* Pods-UIToolKitTests.debug.xcconfig */,
+				CC60580B442F8D7970CAB4E3 /* Pods-UIToolKitTests.release.xcconfig */,
+				60ACF67EB29E22C1A57582BF /* Pods-UtilsKitTests.debug.xcconfig */,
+				A32A2CFAB2A3608531C183C0 /* Pods-UtilsKitTests.release.xcconfig */,
 			);
 			name = Pods;
 			sourceTree = "<group>";
@@ -533,7 +547,7 @@
 				A0942FC8C3DEF2E5758C31AD /* NewBatteryViewController.swift */,
 				A0942D0188F367D792EA2325 /* NewModelViewController.swift */,
 				A09420040BD68F3CB93AC3E4 /* NewThingTableViewController.swift */,
-				A09428EB754BD860FA955473 /* QuickSelectionCollectionView.swift */,
+				A09428EB754BD860FA955473 /* QuickSelectionCollectionViewDataSource.swift */,
 				A0942256B9702CA3AC1DB61B /* QuickSelectionCollectionViewCell.swift */,
 			);
 			path = View;
@@ -631,6 +645,8 @@
 				8F014D9931CF70A887F27E21 /* Pods_RPxFlightBookUITests.framework */,
 				ACD575FD7D58824F58C27C3B /* Pods_UIToolKit.framework */,
 				2A63E220946F92726EA28FC5 /* Pods_UtilsKit.framework */,
+				C9BFE3002F69019E42B3C846 /* Pods_UIToolKitTests.framework */,
+				B4C47F50BC65C53CF694F038 /* Pods_UtilsKitTests.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -748,9 +764,12 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 7C98F72C1BB9347B0010F40F /* Build configuration list for PBXNativeTarget "UIToolKitTests" */;
 			buildPhases = (
+				13858088EA09743BA06EF4E8 /* [CP] Check Pods Manifest.lock */,
 				7C98F7171BB9347A0010F40F /* Sources */,
 				7C98F7181BB9347A0010F40F /* Frameworks */,
 				7C98F7191BB9347A0010F40F /* Resources */,
+				5F06F30E0ACB19AC66ECB491 /* [CP] Embed Pods Frameworks */,
+				894D07DF984B9B80703012D3 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -787,9 +806,12 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 7CB904871C13997600C259E1 /* Build configuration list for PBXNativeTarget "UtilsKitTests" */;
 			buildPhases = (
+				26D622164873140EC54378A8 /* [CP] Check Pods Manifest.lock */,
 				7CB904721C13997600C259E1 /* Sources */,
 				7CB904731C13997600C259E1 /* Frameworks */,
 				7CB904741C13997600C259E1 /* Resources */,
+				F5D7267CDD6D8A173DEEE557 /* [CP] Embed Pods Frameworks */,
+				A19585067BA3C54A77470556 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -960,6 +982,36 @@
 			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-RPxFlightBookTests/Pods-RPxFlightBookTests-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
+		13858088EA09743BA06EF4E8 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [[ $? != 0 ]] ; then\n    cat << EOM\nerror: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\nEOM\n    exit 1\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+		26D622164873140EC54378A8 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [[ $? != 0 ]] ; then\n    cat << EOM\nerror: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\nEOM\n    exit 1\nfi\n";
+			showEnvVarsInLog = 0;
+		};
 		455B6DFA0730C1F45FF60678 /* [CP] Copy Pods Resources */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
@@ -1003,6 +1055,21 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-UIToolKit/Pods-UIToolKit-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		5F06F30E0ACB19AC66ECB491 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-UIToolKitTests/Pods-UIToolKitTests-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		6BAF4BF73F0E1999FDEF2193 /* [CP] Copy Pods Resources */ = {
@@ -1076,6 +1143,36 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [[ $? != 0 ]] ; then\n    cat << EOM\nerror: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\nEOM\n    exit 1\nfi\n";
+			showEnvVarsInLog = 0;
+		};
+		894D07DF984B9B80703012D3 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-UIToolKitTests/Pods-UIToolKitTests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A19585067BA3C54A77470556 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-UtilsKitTests/Pods-UtilsKitTests-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		B5879FE922CCC8A5CD99432D /* [CP] Copy Pods Resources */ = {
@@ -1153,6 +1250,21 @@
 			shellScript = "diff \"${PODS_ROOT}/../Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [[ $? != 0 ]] ; then\n    cat << EOM\nerror: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\nEOM\n    exit 1\nfi\n";
 			showEnvVarsInLog = 0;
 		};
+		F5D7267CDD6D8A173DEEE557 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-UtilsKitTests/Pods-UtilsKitTests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -1193,7 +1305,7 @@
 				A09422F49C5E73CE0B18FD71 /* NewThingTableViewController.swift in Sources */,
 				A09422BC9AF25C92095C927D /* UITableView+Extensions.swift in Sources */,
 				A094210CBACE940B6DF2352E /* NavigationBar.swift in Sources */,
-				A0942C75638A7B1CEC753607 /* QuickSelectionCollectionView.swift in Sources */,
+				A0942C75638A7B1CEC753607 /* QuickSelectionCollectionViewDataSource.swift in Sources */,
 				A0942B1E37B6C2B45F3314FB /* QuickSelectionCollectionViewCell.swift in Sources */,
 				A09422641A1F3ABDBAB8682A /* QuickSelectionPresenter.swift in Sources */,
 				A0942705157A57E9E72A3FD4 /* RPxCollectionViewRightAlignedLayout.m in Sources */,
@@ -1559,6 +1671,7 @@
 		};
 		7C98F72D1BB9347B0010F40F /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 506B8C9379D74E025DF37692 /* Pods-UIToolKitTests.debug.xcconfig */;
 			buildSettings = {
 				INFOPLIST_FILE = UIToolKitTests/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
@@ -1570,6 +1683,7 @@
 		};
 		7C98F72E1BB9347B0010F40F /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = CC60580B442F8D7970CAB4E3 /* Pods-UIToolKitTests.release.xcconfig */;
 			buildSettings = {
 				INFOPLIST_FILE = UIToolKitTests/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
@@ -1628,6 +1742,7 @@
 		};
 		7CB904881C13997600C259E1 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 60ACF67EB29E22C1A57582BF /* Pods-UtilsKitTests.debug.xcconfig */;
 			buildSettings = {
 				INFOPLIST_FILE = UtilsKitTests/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 9.1;
@@ -1640,6 +1755,7 @@
 		};
 		7CB904891C13997600C259E1 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = A32A2CFAB2A3608531C183C0 /* Pods-UtilsKitTests.release.xcconfig */;
 			buildSettings = {
 				INFOPLIST_FILE = UtilsKitTests/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 9.1;
