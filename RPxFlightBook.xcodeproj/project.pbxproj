@@ -853,7 +853,6 @@
 					};
 					7C98F71A1BB9347A0010F40F = {
 						CreatedOnToolsVersion = 7.0;
-						TestTargetID = 7C35ABC61BB681CF007F136A;
 					};
 					7CB9046C1C13997600C259E1 = {
 						CreatedOnToolsVersion = 7.1.1;
@@ -861,7 +860,6 @@
 					};
 					7CB904751C13997600C259E1 = {
 						CreatedOnToolsVersion = 7.1.1;
-						TestTargetID = 7C35ABC61BB681CF007F136A;
 					};
 				};
 			};
@@ -1564,7 +1562,6 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 771C6C38A8F45FE7847C149B /* Pods-RPxFlightBookTests.debug.xcconfig */;
 			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
 				INFOPLIST_FILE = RPxFlightBookTests/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxFlightBookTests;
@@ -1577,7 +1574,6 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = A5AD6F2C801C787CD2EA991F /* Pods-RPxFlightBookTests.release.xcconfig */;
 			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
 				INFOPLIST_FILE = RPxFlightBookTests/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxFlightBookTests;
@@ -1677,7 +1673,6 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.UIToolKitTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RPxFlightBook.app/RPxFlightBook";
 			};
 			name = Debug;
 		};
@@ -1689,7 +1684,6 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.UIToolKitTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RPxFlightBook.app/RPxFlightBook";
 			};
 			name = Release;
 		};
@@ -1749,7 +1743,6 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.rpxcopter.UtilsKitTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RPxFlightBook.app/RPxFlightBook";
 			};
 			name = Debug;
 		};
@@ -1762,7 +1755,6 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.rpxcopter.UtilsKitTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RPxFlightBook.app/RPxFlightBook";
 			};
 			name = Release;
 		};
