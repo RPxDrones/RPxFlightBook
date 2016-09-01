@@ -18,14 +18,16 @@ class RCModel: Entity, Hashable {
     var purchaseDate: NSDate?
 
     var hashValue: Int {
-        return (self.image?.hashValue)! ^
+        return self.id.hashValue ^
+                (self.image?.hashValue)! ^
                 self.name.hashValue ^
                 (self.purchaseDate?.hashValue ?? 0)
     }
 }
 
 func ==(lhs: RCModel, rhs: RCModel) -> Bool {
-    return lhs.image == rhs.image &&
+    return lhs.id == rhs.id &&
+            lhs.image == rhs.image &&
             lhs.name == rhs.name &&
             lhs.purchaseDate == rhs.purchaseDate
 }

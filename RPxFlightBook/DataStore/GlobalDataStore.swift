@@ -7,4 +7,6 @@ import Foundation
 
 class GlobalDataStore {
     static var flightBook: FlightBookDataStore?
+//    static var rcModels: FlightBookDataStore?
+//    static var batteries: FlightBookDataStore?
 }
