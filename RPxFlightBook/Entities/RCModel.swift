@@ -11,27 +11,21 @@ class RCModel: Entity, Hashable {
         self.image = image
     }
 
+    var id = ""
     var name: String
     var image: UIImage?
 
     var purchaseDate: NSDate?
 
-    var batteries: Set<Battery>?
-    var logRecords: Set<FlightBookRecord>?
-
     var hashValue: Int {
         return (self.image?.hashValue)! ^
                 self.name.hashValue ^
-                (self.purchaseDate?.hashValue)! ^
-                (self.batteries?.hashValue ?? 0) ^
-                (self.logRecords?.hashValue ?? 0)
+                (self.purchaseDate?.hashValue ?? 0)
     }
 }
 
 func ==(lhs: RCModel, rhs: RCModel) -> Bool {
     return lhs.image == rhs.image &&
             lhs.name == rhs.name &&
-            lhs.purchaseDate == rhs.purchaseDate &&
-            lhs.batteries == rhs.batteries &&
-            lhs.logRecords == rhs.logRecords;
+            lhs.purchaseDate == rhs.purchaseDate
 }

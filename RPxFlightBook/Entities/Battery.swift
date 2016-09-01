@@ -5,7 +5,7 @@
 
 import Foundation
 
-class Battery: Entity, Hashable {
+class Battery: Entity {
 
     init(name: String, capacity: Int, image: UIImage?) {
         self.name = name
@@ -13,26 +13,19 @@ class Battery: Entity, Hashable {
         self.image = image
     }
 
+    var id = ""
     var name: String
     var image: UIImage?
 
     var capacity: Int
-    var purchaseDate: NSDate? = nil
-
-    var models: Set<RCModel>?
-    var logRecords: Set<FlightBookRecord>?
+    var purchaseDate: NSDate?
 
     var hashValue: Int {
-        // Error: expression was too complex to be solved in reasonable time; consider breaking up the expression into distinct sub-expressions
-        let hash1 = (self.image?.hashValue ?? 0) ^
+        return (self.image?.hashValue ?? 0) ^
+                self.id.hashValue ^
                 self.name.hashValue ^
-                self.capacity
-
-        let hash2 = (self.purchaseDate?.hashValue ?? 0) ^
-                (self.models?.hashValue ?? 0) ^
-                (self.logRecords?.hashValue ?? 0)
-
-        return hash1 ^ hash2
+                self.capacity ^
+                (self.purchaseDate?.hashValue ?? 0)
     }
 }
 
@@ -40,7 +33,5 @@ func ==(lhs: Battery, rhs: Battery) -> Bool {
     return lhs.image == rhs.image &&
             lhs.name == rhs.name &&
             lhs.capacity == rhs.capacity &&
-            lhs.purchaseDate == rhs.purchaseDate &&
-            lhs.models == rhs.models &&
-            lhs.logRecords == rhs.logRecords;
+            lhs.purchaseDate == rhs.purchaseDate
 }

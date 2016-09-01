@@ -5,6 +5,6 @@
 
 import Foundation
 
-class Entity {
-    var id = ""
+protocol Entity: Hashable {
+    var id: String { get }
 }
