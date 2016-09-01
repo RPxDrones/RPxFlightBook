@@ -4,7 +4,15 @@
 //
 
 import Foundation
+import ReactiveCocoa
+import Result
 
-protocol FlightBookDataStore: EntityDataStore {
+protocol FlightBookDataStore {
 
+    var entries: MutableProperty<[FlightBookRecord]> { get }
+    func saveEntry(record: FlightBookRecord) -> SignalProducer<Void, NoError>
+
+    func fetchAllEntries()
+
+    func populateWithTestData()
 }

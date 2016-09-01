@@ -8,25 +8,25 @@ import Foundation
 import ReactiveCocoa
 import Result
 
-class FlightBookInMemoryDataStore: FlightBookDataStore {
-    var records = MutableProperty([Entity]())
+class FlightBookInMemoryDataStore: FlightBookDataStore, EntityDataStore {
+    var entries = MutableProperty([FlightBookRecord]())
 
     init () {
-        fetchAllRecords()
+        fetchAllEntries()
     }
 
-    func fetchAllRecords() {
+    func fetchAllEntries() {
         self.populateWithTestData()
     }
 
-    func saveRecord(record: Entity) -> SignalProducer<Void, NoError> {
+    func saveEntry(record: FlightBookRecord) -> SignalProducer<Void, NoError> {
 
         return SignalProducer {
             observer, _ in
 
-            var newRecords = self.records.value
+            var newRecords = self.entries.value
             newRecords.insert(record, atIndex:0)
-            self.records.value = newRecords
+            self.entries.value = newRecords
 
             observer.sendNext()
             observer.sendCompleted()
@@ -38,13 +38,12 @@ class FlightBookInMemoryDataStore: FlightBookDataStore {
         let model = RCModel(name: "Sample Model", image: UIImage(named: "CopterSample"))
         let battery = Battery(name: "Sample battery", capacity: 2300, image: UIImage(named: "BatterySample"))
 
-        var records = [Entity]()
+        var records = [FlightBookRecord]()
         for _ in 0 ... 7 {
             let record = FlightBookRecord(model: model, battery: battery, stopwatch: Stopwatch(startTime: NSDate(), timeElapsed: 500.1234))
 
             records.append(record)
         }
-        self.records.value = records
+        self.entries.value = records
     }
 }
-

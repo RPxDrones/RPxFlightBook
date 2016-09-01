@@ -8,11 +8,9 @@ import ReactiveCocoa
 import Result
 
 protocol EntityDataStore {
+    associatedtype EntityType
 
-    func fetchAllRecords()
+    var entries: MutableProperty<[EntityType]> { get }
+    func saveEntry(record: EntityType) -> SignalProducer<Void, NoError>
 
-    var records: MutableProperty<[Entity]> { get }
-    func saveRecord(record: Entity) -> SignalProducer<Void, NoError>
-
-    func populateWithTestData()
 }

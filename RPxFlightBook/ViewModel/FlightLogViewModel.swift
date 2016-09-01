@@ -17,11 +17,11 @@ class FlightLogViewModel {
     init() {
         self.flightBookDataStore = GlobalDataStore.flightBook!
 
-        self.flightBookDataStore.records.producer.start {
+        self.flightBookDataStore.entries.producer.start {
             records in
 
             var newEntries = [FlightLogEntryViewModel]()
-            for record in records.value as! [FlightBookRecord] {
+            for record in records.value! {
                 newEntries += [FlightLogEntryViewModel(record: record)]
             }
             self.logEntries.value = newEntries
