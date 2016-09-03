@@ -22,6 +22,11 @@ struct ImageEntity: Entity, Hashable {
         format = .png
         name = named
     }
+    init(data: NSData?, format: ImageFormat = .png) {
+        self.name = ""
+        self.data = data
+        self.format = format
+    }
 
     var hashValue: Int {
         return self.id.hashValue ^ self.name.hashValue
@@ -35,3 +40,21 @@ func ==(lhs: ImageEntity, rhs: ImageEntity) -> Bool {
             lhs.data == rhs.data
 }
 
+extension UIKit.UIImage {
+    func asPngImageEntity() -> ImageEntity {
+        return ImageEntity(data: UIImagePNGRepresentation(self), format: .png)
+    }
+
+    func asJpegImageEntity(withQuality quality: Float = 0.9) -> ImageEntity {
+        return ImageEntity(data: UIImageJPEGRepresentation(self, CGFloat(quality)), format: .jpeg)
+    }
+}
+
+extension ImageEntity {
+    func asUIImage() -> UIKit.UIImage? {
+        guard let data = self.data else {
+            return nil
+        }
+        return UIKit.UIImage(data: data)
+    }
+}

@@ -7,7 +7,7 @@ import Foundation
 
 class Battery: Entity, Hashable {
 
-    init(name: String, capacity: Int, image: UIImage?) {
+    init(name: String, capacity: Int, image: ImageEntity?) {
         self.name = name
         self.capacity = capacity
         self.image = image
@@ -15,7 +15,7 @@ class Battery: Entity, Hashable {
 
     private(set) var id = ""
     var name: String
-    var image: UIImage?
+    var image: ImageEntity?
 
     var capacity: Int
     var purchaseDate: NSDate?
