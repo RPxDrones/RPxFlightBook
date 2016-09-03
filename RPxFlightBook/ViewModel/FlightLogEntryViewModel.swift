@@ -8,8 +8,12 @@ class FlightLogEntryViewModel {
     var durationTime: String
 
     init(record: FlightBookRecord) {
-        self.batteryImage = record.battery.image?.asUIImage()
-        self.modelImage = record.model.image?.asUIImage()
+        if let image = record.battery.image {
+            self.batteryImage = UIImage(image:image)
+        }
+        if let image = record.model.image {
+            self.modelImage = UIImage(image:image)
+        }
         self.startDateTime = Formatters.sharedInstance.formatDateTime(record.startTime)
         self.durationTime = Formatters.sharedInstance.formatDuration(record.duration)
     }

@@ -15,21 +15,20 @@ struct ImageEntity: Entity, Hashable {
     private(set) var id = ""
 
     var format: ImageFormat
-    var name: String
-    var data: NSData?
+    var name: String?
+    private var data: NSData?
 
     init(named: String) {
         format = .png
         name = named
     }
     init(data: NSData?, format: ImageFormat = .png) {
-        self.name = ""
         self.data = data
         self.format = format
     }
 
     var hashValue: Int {
-        return self.id.hashValue ^ self.name.hashValue
+        return self.id.hashValue ^ (self.name?.hashValue ?? 0)
     }
 }
 
@@ -41,20 +40,21 @@ func ==(lhs: ImageEntity, rhs: ImageEntity) -> Bool {
 }
 
 extension UIKit.UIImage {
-    func asPngImageEntity() -> ImageEntity {
-        return ImageEntity(data: UIImagePNGRepresentation(self), format: .png)
-    }
-
-    func asJpegImageEntity(withQuality quality: Float = 0.9) -> ImageEntity {
-        return ImageEntity(data: UIImageJPEGRepresentation(self, CGFloat(quality)), format: .jpeg)
+    convenience init?(image: ImageEntity) {
+        guard let data = image.data else {
+            return nil
+        }
+        self.init(data: data)
     }
 }
 
 extension ImageEntity {
-    func asUIImage() -> UIKit.UIImage? {
-        guard let data = self.data else {
-            return nil
+    init(image: UIKit.UIImage, format: ImageFormat = .png, quality: Float = 0.9) {
+        switch (format) {
+        case .png, .gif:
+            self.init(data: UIImagePNGRepresentation(image), format: .png)
+        case .jpeg:
+            self.init(data: UIImageJPEGRepresentation(image, CGFloat(quality)), format: .jpeg)
         }
-        return UIKit.UIImage(data: data)
     }
 }
