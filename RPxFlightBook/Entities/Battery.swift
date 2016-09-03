@@ -13,7 +13,7 @@ class Battery: Entity, Hashable {
         self.image = image
     }
 
-    var id = ""
+    private(set) var id = ""
     var name: String
     var image: UIImage?
 

@@ -21,7 +21,7 @@ class FlightBookInMemoryDataStore: FlightBookDataStore, EntityDataStore, InMemor
     }
 
     func populateWithTestData() {
-        let model = RCModel(name: "Sample Model", image: UIImage(named: "CopterSample"))
+        let model = RCModel(name: "Sample Model", image: ImageEntity(named: "CopterSample"))
         let battery = Battery(name: "Sample battery", capacity: 2300, image: UIImage(named: "BatterySample"))
 
         var records = [FlightBookRecord]()

@@ -6,14 +6,14 @@
 import Foundation
 
 class RCModel: Entity, Hashable {
-    init(name: String, image: UIImage?) {
+    init(name: String, image: ImageEntity?) {
         self.name = name
         self.image = image
     }
 
-    var id = ""
+    private(set) var id = ""
     var name: String
-    var image: UIImage?
+    var image: ImageEntity?
 
     var purchaseDate: NSDate?
 
