@@ -49,8 +49,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     }
 
     private func setupInjections() {
-//        GlobalDataStore.flightLog = FlightBookCoreDataStore()
         GlobalDataStore.flightBook = FlightBookInMemoryDataStore()
+        GlobalDataStore.rcModels = RCModelsInMemoryDataStore()
+        GlobalDataStore.batteries = BatteriesInMemoryDataStore()
     }
 }
 

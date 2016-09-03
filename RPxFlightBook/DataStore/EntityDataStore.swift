@@ -11,6 +11,6 @@ protocol EntityDataStore {
     associatedtype EntityType
 
     var entries: MutableProperty<[EntityType]> { get }
-    func saveEntry(record: EntityType) -> SignalProducer<Void, NoError>
-//    func deleteEntry(record: EntityType) -> SignalProducer<Void, NoError>
+    func saveEntry(record: EntityType) -> Signal<Void, NoError>
+//    func deleteEntry(record: EntityType) -> Signal<Void, NoError>
 }

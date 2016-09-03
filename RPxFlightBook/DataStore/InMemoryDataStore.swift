@@ -12,9 +12,9 @@ protocol InMemoryDataStore: EntityDataStore {
 
 extension InMemoryDataStore {
 
-    func saveEntry(record: EntityType) -> SignalProducer<Void, NoError> {
-        return SignalProducer {
-            observer, _ in
+    func saveEntry(record: EntityType) -> Signal<Void, NoError> {
+        return Signal {
+            observer in
 
             var newRecords = self.entries.value
             newRecords.insert(record, atIndex:0)
@@ -22,6 +22,8 @@ extension InMemoryDataStore {
 
             observer.sendNext()
             observer.sendCompleted()
+
+            return nil
         }
     }
 }
