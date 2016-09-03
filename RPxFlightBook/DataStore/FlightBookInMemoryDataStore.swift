@@ -25,11 +25,13 @@ class FlightBookInMemoryDataStore: FlightBookDataStore, EntityDataStore, InMemor
         let battery = Battery(name: "Sample battery", capacity: 2300, image: ImageEntity(named: "BatterySample"))
 
         var records = [FlightBookRecord]()
-        for _ in 0 ... 7 {
+        for id in 0 ... 7 {
             let record = FlightBookRecord(model: model, battery: battery, stopwatch: Stopwatch(startTime: NSDate(), timeElapsed: 500.1234))
 
+//            record.id = id.description
             records.append(record)
         }
+
         self.entries.value = records
     }
 }

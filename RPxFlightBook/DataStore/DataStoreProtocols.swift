@@ -33,3 +33,12 @@ protocol BatteriesDataStore {
     func fetchAllEntries()
     func populateWithTestData()
 }
+
+protocol ImagesDataStore {
+
+    var entries: MutableProperty<[ImageEntity]> { get }
+    func saveEntry(record: ImageEntity) -> Signal<Void, NoError>
+
+    func fetchAllEntries()
+    func populateWithTestData()
+}

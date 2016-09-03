@@ -8,22 +8,30 @@ import ReactiveCocoa
 import Result
 
 protocol InMemoryDataStore: EntityDataStore {
+    func assignIds()
 }
 
-extension InMemoryDataStore {
+extension InMemoryDataStore where EntityType: Entity {
 
-    func saveEntry(record: EntityType) -> Signal<Void, NoError> {
+    func saveEntry(var record: EntityType) -> Signal<Void, NoError> {
         return Signal {
             observer in
 
             var newRecords = self.entries.value
-            newRecords.insert(record, atIndex:0)
+            newRecords.append(record)
+            record.id = newRecords.count.description
             self.entries.value = newRecords
 
             observer.sendNext()
             observer.sendCompleted()
 
             return nil
+        }
+    }
+
+    func assignIds() {
+        for var (index, entity) in self.entries.value.enumerate() {
+            entity.id = index.description
         }
     }
 }

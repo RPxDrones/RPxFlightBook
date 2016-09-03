@@ -19,5 +19,7 @@ class RCModelsInMemoryDataStore: RCModelsDataStore, EntityDataStore, InMemoryDat
 
     func populateWithTestData() {
         self.entries.value = [RCModel(name: "Sample Model", image: ImageEntity(named: "CopterSample"))]
+
+        self.assignIds()
     }
 }

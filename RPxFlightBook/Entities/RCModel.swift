@@ -11,7 +11,7 @@ class RCModel: Entity, Hashable {
         self.image = image
     }
 
-    private(set) var id = ""
+    var id = ""
     var name: String
     var image: ImageEntity?
 

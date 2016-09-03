@@ -6,5 +6,5 @@
 import Foundation
 
 protocol Entity {
-    var id: String { get }
+    var id: String { get set }
 }

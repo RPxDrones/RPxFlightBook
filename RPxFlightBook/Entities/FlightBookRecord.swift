@@ -14,7 +14,7 @@ class FlightBookRecord: Entity, Hashable {
         self.duration = stopwatch.timeElapsed.value
     }
 
-    private(set) var id = ""
+    var id = ""
     var duration: NSTimeInterval
     var startTime: NSDate
     var battery: Battery

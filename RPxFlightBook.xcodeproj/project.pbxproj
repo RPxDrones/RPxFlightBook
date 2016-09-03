@@ -90,6 +90,7 @@
 		A0942E477FB3F53377DAEBF8 /* GlassViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09427D09B1F5845715B4CC2 /* GlassViewController.swift */; };
 		A0942E5C0440B2DEA7FB4372 /* Stopwatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942552B6F1513B552F8650 /* Stopwatch.swift */; };
 		A0942EAE3D5519430D8C51A5 /* FlightTrackerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09429D6D780594A2993CC3E /* FlightTrackerViewModel.swift */; };
+		A0942EC0ADDCBE2C9024D6F8 /* ImagesInMemoryDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09429267F187DBE067025F5 /* ImagesInMemoryDataStore.swift */; };
 		A0942F07A820719890EE46DE /* InMemoryDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094263344EFA5E18ABE38E1 /* InMemoryDataStore.swift */; };
 		A0942F1E0DF0429C7F5A010E /* GlobalDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09424365B1224752BCC1495 /* GlobalDataStore.swift */; };
 		A0942F48641F2CA72DFE03D7 /* DataStoreProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09421E926528A59223608B6 /* DataStoreProtocols.swift */; };
@@ -318,6 +319,7 @@
 		A09428C8391CBFDE9BC519C9 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A09428EB754BD860FA955473 /* QuickSelectionCollectionViewDataSource.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = QuickSelectionCollectionViewDataSource.swift; sourceTree = "<group>"; };
 		A09429146978F599576536EF /* Battery.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Battery.swift; sourceTree = "<group>"; };
+		A09429267F187DBE067025F5 /* ImagesInMemoryDataStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ImagesInMemoryDataStore.swift; sourceTree = "<group>"; };
 		A09429B4D85DA34EF9EDD69E /* RPxFlightBook.entitlements */ = {isa = PBXFileReference; lastKnownFileType = file.entitlements; path = RPxFlightBook.entitlements; sourceTree = "<group>"; };
 		A09429D6D780594A2993CC3E /* FlightTrackerViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightTrackerViewModel.swift; sourceTree = "<group>"; };
 		A09429E066ABEC061A8DAA83 /* custom.scss */ = {isa = PBXFileReference; lastKnownFileType = file.scss; path = custom.scss; sourceTree = "<group>"; };
@@ -686,6 +688,7 @@
 				A094263344EFA5E18ABE38E1 /* InMemoryDataStore.swift */,
 				A0942F64EBCB39D0E63B74CC /* RCModelsInMemoryDataStore.swift */,
 				A09420545FF1A8F28D03A61A /* BatteriesInMemoryDataStore.swift */,
+				A09429267F187DBE067025F5 /* ImagesInMemoryDataStore.swift */,
 			);
 			path = DataStore;
 			sourceTree = "<group>";
@@ -1468,6 +1471,7 @@
 				A09425612CB3A7C055596736 /* ImageEntity.swift in Sources */,
 				A0942C59C46B5D5564ED9C2F /* RCModelsInMemoryDataStore.swift in Sources */,
 				A0942331A25E6D0CB15C8F84 /* BatteriesInMemoryDataStore.swift in Sources */,
+				A0942EC0ADDCBE2C9024D6F8 /* ImagesInMemoryDataStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -19,5 +19,7 @@ class BatteriesInMemoryDataStore: BatteriesDataStore, EntityDataStore, InMemoryD
 
     func populateWithTestData() {
         self.entries.value = [Battery(name: "Sample battery", capacity: 2300, image: ImageEntity(named: "BatterySample"))]
+
+        self.assignIds()
     }
 }

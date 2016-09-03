@@ -12,7 +12,7 @@ enum ImageFormat {
 }
 
 struct ImageEntity: Entity, Hashable {
-    private(set) var id = ""
+    var id = ""
 
     var format: ImageFormat
     var name: String?
