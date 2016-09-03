@@ -3,6 +3,9 @@
 <plist version="1.0">
 <dict>
 	<key>com.apple.developer.associated-domains</key>
-	<array/>
+	<array>
+		<string>activitycontinuation:nodejs-deviost.rhcloud.com</string>
+		<string>applinks:nodejs-deviost.rhcloud.com</string>
+	</array>
 </dict>
 </plist>
