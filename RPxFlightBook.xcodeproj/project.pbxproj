@@ -349,6 +349,13 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		0A57B2CAF2D0BD4C88A8C414 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		7C01FE1E1D7AA6FF00EC3BFD /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -765,6 +772,7 @@
 			buildPhases = (
 				7C01FE131D7AA6FF00EC3BFD /* Resources */,
 				7C01FE3B1D7AA6FF00EC3BFD /* Embed App Extensions */,
+				0A57B2CAF2D0BD4C88A8C414 /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -2027,6 +2035,7 @@
 				7C01FE3A1D7AA6FF00EC3BFD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 		7C01FE3C1D7AA6FF00EC3BFD /* Build configuration list for PBXNativeTarget "RPxFlightBook-watch" */ = {
 			isa = XCConfigurationList;
@@ -2035,6 +2044,7 @@
 				7C01FE3E1D7AA6FF00EC3BFD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
 		};
 		7C35ABC21BB681CF007F136A /* Build configuration list for PBXProject "RPxFlightBook" */ = {
 			isa = XCConfigurationList;
