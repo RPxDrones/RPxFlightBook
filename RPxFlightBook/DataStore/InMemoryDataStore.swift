@@ -57,17 +57,17 @@ extension InMemoryDataStore where EntityType: Entity {
         }
     }
 
-    func delete(id id: String) -> Signal<Void, NoError> {
+    func delete(id id: String) -> Signal<Bool, NoError> {
         return Signal {
             observer in
 
             if let index = Int(id)
             where index < self.entries.value.count {
                 self.entries.value.removeAtIndex(index)
-                observer.sendNext()
+                observer.sendNext(true)
             }
             else {
-//                observer.sendFailed(NoError)
+                observer.sendNext(false)
             }
 
             observer.sendCompleted()

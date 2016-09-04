@@ -12,23 +12,23 @@ protocol EntityDataStore {
 
     var entries: MutableProperty<[EntityType]> { get }
 
-//    func fetch(id id: String) -> Signal<EntityType, NoError>
-//    func isOutdated(id id: String) -> Signal<Bool, NoError>
-//    func isOutdated(entry entry: EntityType) -> Signal<Bool, NoError>
-//
-//    func save(entry entry: EntityType) -> Signal<EntityType, NoError>
-//
-//    func delete(entry entry: EntityType) -> Signal<Bool, NoError>
-//    func delete(id id: String) -> Signal<Bool, NoError>
+    func fetch(id id: String) -> Signal<EntityType, NoError>
+    func isOutdated(id id: String) -> Signal<Bool, NoError>
+    func isOutdated(entry entry: EntityType) -> Signal<Bool, NoError>
+
+    func save(entry entry: EntityType) -> Signal<EntityType, NoError>
+
+    func delete(entry entry: EntityType) -> Signal<Bool, NoError>
+    func delete(id id: String) -> Signal<Bool, NoError>
 }
 
 extension EntityDataStore where EntityType: Entity {
 
-//    func isOutdated(entry entry: EntityType) -> Signal<Bool, NoError> {
-//        return self.isOutdated(id: entry.id)
-//    }
-//
-//    func delete(entry entry: EntityType) -> Signal<Bool, NoError> {
-//        return self.delete(id: entry.id)
-//    }
+    func isOutdated(entry entry: EntityType) -> Signal<Bool, NoError> {
+        return self.isOutdated(id: entry.id)
+    }
+
+    func delete(entry entry: EntityType) -> Signal<Bool, NoError> {
+        return self.delete(id: entry.id)
+    }
 }
