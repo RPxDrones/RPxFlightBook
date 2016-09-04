@@ -10,7 +10,7 @@ import Result
 protocol FlightBookDataStore {
 
     var entries: MutableProperty<[FlightBookRecord]> { get }
-    func saveEntry(record: FlightBookRecord) -> Signal<Void, NoError>
+    func save(entry entry: FlightBookRecord) -> Signal<FlightBookRecord, NoError>
 
     func fetchAllEntries()
     func populateWithTestData()
@@ -19,7 +19,7 @@ protocol FlightBookDataStore {
 protocol RCModelsDataStore {
 
     var entries: MutableProperty<[RCModel]> { get }
-    func saveEntry(record: RCModel) -> Signal<Void, NoError>
+    func save(entry entry: RCModel) -> Signal<RCModel, NoError>
 
     func fetchAllEntries()
     func populateWithTestData()
@@ -28,7 +28,7 @@ protocol RCModelsDataStore {
 protocol BatteriesDataStore {
 
     var entries: MutableProperty<[Battery]> { get }
-    func saveEntry(record: Battery) -> Signal<Void, NoError>
+    func save(entry entry: Battery) -> Signal<Battery, NoError>
 
     func fetchAllEntries()
     func populateWithTestData()
@@ -37,7 +37,7 @@ protocol BatteriesDataStore {
 protocol ImagesDataStore {
 
     var entries: MutableProperty<[ImageEntity]> { get }
-    func saveEntry(record: ImageEntity) -> Signal<Void, NoError>
+    func save(entry entry: ImageEntity) -> Signal<ImageEntity, NoError>
 
     func fetchAllEntries()
     func populateWithTestData()
