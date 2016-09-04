@@ -12,11 +12,11 @@
 # opt_out_usage
 
 # If you want to automatically update fastlane if a new version is available:
-update_fastlane
+# update_fastlane
 
 # This is the minimum version number required.
 # Update this, if you use features of a newer version
-fastlane_version "1.51.0"
+fastlane_version "1.101.0"
 
 default_platform :ios
 
@@ -47,7 +47,7 @@ platform :ios do
 
   desc "Runs all the tests"
   lane :tests do
-    scan(scheme: "RPxFlightBook", device: 'iPhone 6s (9.2)')
+    scan(scheme: "RPxFlightBook", device: 'iPhone 6s (9.3)')
     # snapshot
   end
 
