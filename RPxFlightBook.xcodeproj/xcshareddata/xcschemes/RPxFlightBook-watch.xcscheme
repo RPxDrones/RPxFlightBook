@@ -15,7 +15,7 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "7C01FE141D7AA6FF00EC3BFD"
-               BuildableName = "RPxFlightBook-watch"
+               BuildableName = "RPxFlightBook-watch.app"
                BlueprintName = "RPxFlightBook-watch"
                ReferencedContainer = "container:RPxFlightBook.xcodeproj">
             </BuildableReference>
