@@ -4,24 +4,26 @@ import Rex
 
 class FlightLogViewModel {
 
-    var logEntries = MutableProperty<[FlightLogEntryViewModel]>([FlightLogEntryViewModel]())
-    var inEditMode = MutableProperty<Bool>(false)
-    var editButtonTitle = MutableProperty<NSString>("")
-    var sortButtonTitle = MutableProperty<NSString>("")
-    var filterButtonTitle = MutableProperty<NSString>("")
-    var groupButtonTitle = MutableProperty<NSString>("")
-    var deleteAllButtonTitle = MutableProperty<NSString>("")
+    var logEntries = MutableProperty([FlightLogEntryViewModel]())
+    var inEditMode = MutableProperty(false)
+    var editButtonTitle = MutableProperty("")
+    var sortButtonTitle = MutableProperty("")
+    var filterButtonTitle = MutableProperty("")
+    var groupButtonTitle = MutableProperty("")
+    var deleteAllButtonTitle = MutableProperty("")
 
     private let flightBookDataStore: FlightBookDataStore
+    var records =  MutableProperty([FlightBookRecord]())
 
     init() {
         self.flightBookDataStore = GlobalDataStore.flightBook!
 
-        self.flightBookDataStore.entries.producer.start {
+        self.flightBookDataStore.fetch(offset: 0, count: 10).observeNext {
             records in
+            self.records.value = records
 
             var newEntries = [FlightLogEntryViewModel]()
-            for record in records.value! {
+            for record in records {
                 newEntries += [FlightLogEntryViewModel(record: record)]
             }
             self.logEntries.value = newEntries

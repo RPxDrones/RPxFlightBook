@@ -6,15 +6,11 @@
 import Foundation
 import ReactiveCocoa
 
-class RCModelsInMemoryDataStore: RCModelsDataStore, EntityDataStore, InMemoryDataStore {
-    var entries = MutableProperty([RCModel]())
+class RCModelsInMemoryDataStore: InMemoryDataStore<RCModel> {
 
-    init () {
-        fetchAllEntries()
-    }
-
-    func fetchAllEntries() {
-        self.populateWithTestData()
+    override init () {
+        super.init()
+        populateWithTestData()
     }
 
     func populateWithTestData() {

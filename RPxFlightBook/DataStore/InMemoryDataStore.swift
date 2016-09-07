@@ -7,18 +7,39 @@ import Foundation
 import ReactiveCocoa
 import Result
 
-protocol InMemoryDataStore: EntityDataStore {
-    func assignIds()
-}
+//protocol InMemoryDataStore: EntityDataStore {
+//    var entries = MutableProperty([EntityType]())
+//
+//    func assignIds()
+//}
 
-extension InMemoryDataStore where EntityType: Entity {
+class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
+    var entries = MutableProperty([T]())
 
-    func fetch(id id: String) -> Signal<EntityType, NoError> {
+    override func fetch(id id: String) -> Signal<EntityType, NoError> {
         return Signal {
             observer in
 
-            if let index = Int(id) where index < self.entries.value.count {
-                observer.sendNext(self.entries.value[index])
+            if let index = UInt(id) where index < UInt(self.entries.value.count) {
+                observer.sendNext(self.entries.value[Int(index)])
+            }
+            else {
+//                observer.sendFailed(NSError())
+            }
+
+            observer.sendCompleted()
+
+            return nil
+        }
+    }
+    func fetch(offset offset: UInt, count: UInt) -> Signal<[EntityType], NoError>{
+        return Signal {
+            observer in
+
+            let intOffset = Int(offset)
+            if intOffset < self.entries.value.count {
+                let lastIndex = max(intOffset + Int(count), self.entries.value.count)
+                observer.sendNext(Array(self.entries.value[intOffset..<lastIndex]))
             }
             else {
 //                observer.sendFailed(NSError())
@@ -30,7 +51,7 @@ extension InMemoryDataStore where EntityType: Entity {
         }
     }
 
-    func isOutdated(id id: String) -> Signal<Bool, NoError> {
+    override func isOutdated(id id: String) -> Signal<Bool, NoError> {
         return Signal {
             observer in
 
@@ -41,7 +62,7 @@ extension InMemoryDataStore where EntityType: Entity {
         }
     }
 
-    func save(var entry record: EntityType) -> Signal<EntityType, NoError> {
+    override func save(var entry record: EntityType) -> Signal<EntityType, NoError> {
         return Signal {
             observer in
 
@@ -57,7 +78,7 @@ extension InMemoryDataStore where EntityType: Entity {
         }
     }
 
-    func delete(id id: String) -> Signal<Bool, NoError> {
+    override func delete(id id: String) -> Signal<Bool, NoError> {
         return Signal {
             observer in
 

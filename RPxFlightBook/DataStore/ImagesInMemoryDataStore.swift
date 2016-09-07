@@ -6,15 +6,11 @@
 import Foundation
 import ReactiveCocoa
 
-class ImagesInMemoryDataStore: ImagesDataStore, EntityDataStore, InMemoryDataStore {
-    var entries = MutableProperty([ImageEntity]())
+class ImagesInMemoryDataStore: InMemoryDataStore<ImageEntity> {
 
-    init () {
-        fetchAllEntries()
-    }
-
-    func fetchAllEntries() {
-        self.populateWithTestData()
+    override init () {
+        super.init()
+        populateWithTestData()
     }
 
     func populateWithTestData() {

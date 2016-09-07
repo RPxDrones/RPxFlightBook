@@ -7,10 +7,16 @@ import UIKit
 import ReactiveCocoa
 import Rex
 import UIToolKit
+import UtilsKit
+
+
+postfix func --> <P: PropertyType>(property: P) -> P.Value {
+    return property.value
+}
 
 class FlightBookViewController: UICollectionViewController {
 
-    private lazy var flightBook = GlobalDataStore.flightBook!
+    private lazy var flightBook = FlightLogViewModel()
     @IBOutlet weak var flowLayout: UICollectionViewFlowLayout!
 
     override func viewWillAppear(animated: Bool) {
@@ -29,7 +35,7 @@ class FlightBookViewController: UICollectionViewController {
     }
 
     override func collectionView(collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int {
-        return self.flightBook.entries.value.count
+        return self.flightBook.records-->.count
     }
 
     override func collectionView(collectionView: UICollectionView, cellForItemAtIndexPath indexPath: NSIndexPath) -> UICollectionViewCell {

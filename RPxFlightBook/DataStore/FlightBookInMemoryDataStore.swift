@@ -9,17 +9,12 @@ import ReactiveCocoa
 import Result
 
 
-class FlightBookInMemoryDataStore: FlightBookDataStore, InMemoryDataStore {
-    var entries = MutableProperty([FlightBookRecord]())
+class FlightBookInMemoryDataStore: InMemoryDataStore<FlightBookRecord> {
+    override init () {
+        super.init()
 
-    init () {
-        fetchAllEntries()
-    }
-
-    func fetchAllEntries() {
         self.populateWithTestData()
     }
-
 
     func populateWithTestData() {
         let model = RCModel(name: "Sample Model", image: ImageEntity(named: "CopterSample"))

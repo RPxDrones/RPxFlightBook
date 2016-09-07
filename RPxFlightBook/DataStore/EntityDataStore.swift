@@ -7,26 +7,22 @@ import Foundation
 import ReactiveCocoa
 import Result
 
-protocol EntityDataStore {
+protocol EntityDataStoreProtocol {
     associatedtype EntityType
 
-    var entries: MutableProperty<[EntityType]> { get }
-
     func fetch(id id: String) -> Signal<EntityType, NoError>
+    func fetch(offset offset: Int, count: Int) -> Signal<[EntityType], NoError>
 
     func isOutdated(id id: String) -> Signal<Bool, NoError>
-
     func isOutdated(entry entry: EntityType) -> Signal<Bool, NoError>
 
     func save(entry entry: EntityType) -> Signal<EntityType, NoError>
 
     func delete(entry entry: EntityType) -> Signal<Bool, NoError>
-
     func delete(id id: String) -> Signal<Bool, NoError>
 }
 
-extension EntityDataStore where EntityType: Entity {
-
+extension EntityDataStoreProtocol where EntityType: Entity {
     func isOutdated(entry entry: EntityType) -> Signal<Bool, NoError> {
         return self.isOutdated(id: entry.id)
     }
@@ -36,50 +32,36 @@ extension EntityDataStore where EntityType: Entity {
     }
 }
 
-class EntityDataStoreClass<T:Entity>: EntityDataStore {
+// Temporary workaround for limitation of the generic protocols which work only with associatedtype/self requirement
+// which disallows usage of them as type placeholder
+class EntityDataStore<T:Entity>: EntityDataStoreProtocol {
     typealias EntityType = T
 
-    var entries = MutableProperty<[EntityType]>([EntityType]())
-
     func fetch(id id: String) -> Signal<EntityType, NoError> {
-        return Signal {
-            _ in
-            return nil
-        }
+        notImplemented()
+    }
+
+    func fetch(offset offset: Int, count: Int) -> Signal<[EntityType], NoError> {
+        notImplemented()
     }
 
     func isOutdated(id id: String) -> Signal<Bool, NoError> {
-        return Signal {
-            _ in
-            return nil
-        }
+        notImplemented()
     }
 
     func isOutdated(entry entry: EntityType) -> Signal<Bool, NoError> {
-        return Signal {
-            _ in
-            return nil
-        }
+        notImplemented()
     }
 
     func save(entry entry: EntityType) -> Signal<EntityType, NoError> {
-        return Signal {
-            _ in
-            return nil
-        }
+        notImplemented()
     }
 
     func delete(entry entry: EntityType) -> Signal<Bool, NoError> {
-        return Signal {
-            _ in
-            return nil
-        }
+        notImplemented()
     }
 
     func delete(id id: String) -> Signal<Bool, NoError> {
-        return Signal {
-            _ in
-            return nil
-        }
+        notImplemented()
     }
 }

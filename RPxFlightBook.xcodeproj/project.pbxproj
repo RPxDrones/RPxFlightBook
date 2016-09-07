@@ -91,6 +91,7 @@
 		A0942E5C0440B2DEA7FB4372 /* Stopwatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0942552B6F1513B552F8650 /* Stopwatch.swift */; };
 		A0942EAE3D5519430D8C51A5 /* FlightTrackerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09429D6D780594A2993CC3E /* FlightTrackerViewModel.swift */; };
 		A0942EC0ADDCBE2C9024D6F8 /* ImagesInMemoryDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09429267F187DBE067025F5 /* ImagesInMemoryDataStore.swift */; };
+		A0942EE7A90CF7A7CA7E3E36 /* UtilityFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094290EB32CB67EE67422FA /* UtilityFunctions.swift */; };
 		A0942F07A820719890EE46DE /* InMemoryDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A094263344EFA5E18ABE38E1 /* InMemoryDataStore.swift */; };
 		A0942F1E0DF0429C7F5A010E /* GlobalDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09424365B1224752BCC1495 /* GlobalDataStore.swift */; };
 		A0942F48641F2CA72DFE03D7 /* DataStoreProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = A09421E926528A59223608B6 /* DataStoreProtocols.swift */; };
@@ -318,6 +319,7 @@
 		A094285572E614D8061327C8 /* FlightBookCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FlightBookCell.swift; sourceTree = "<group>"; };
 		A09428C8391CBFDE9BC519C9 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A09428EB754BD860FA955473 /* QuickSelectionCollectionViewDataSource.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = QuickSelectionCollectionViewDataSource.swift; sourceTree = "<group>"; };
+		A094290EB32CB67EE67422FA /* UtilityFunctions.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UtilityFunctions.swift; sourceTree = "<group>"; };
 		A09429146978F599576536EF /* Battery.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Battery.swift; sourceTree = "<group>"; };
 		A09429267F187DBE067025F5 /* ImagesInMemoryDataStore.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ImagesInMemoryDataStore.swift; sourceTree = "<group>"; };
 		A09429B4D85DA34EF9EDD69E /* RPxFlightBook.entitlements */ = {isa = PBXFileReference; lastKnownFileType = file.entitlements; path = RPxFlightBook.entitlements; sourceTree = "<group>"; };
@@ -580,6 +582,7 @@
 				7CB9046F1C13997600C259E1 /* UtilsKit.h */,
 				7CBD3CD81C139A86001EBB11 /* RuntimeConfig.swift */,
 				7CB904711C13997600C259E1 /* Info.plist */,
+				A094290EB32CB67EE67422FA /* UtilityFunctions.swift */,
 			);
 			path = UtilsKit;
 			sourceTree = "<group>";
@@ -1480,6 +1483,7 @@
 				A0942C59C46B5D5564ED9C2F /* RCModelsInMemoryDataStore.swift in Sources */,
 				A0942331A25E6D0CB15C8F84 /* BatteriesInMemoryDataStore.swift in Sources */,
 				A0942EC0ADDCBE2C9024D6F8 /* ImagesInMemoryDataStore.swift in Sources */,
+				A0942EE7A90CF7A7CA7E3E36 /* UtilityFunctions.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1967,7 +1971,7 @@
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
 				INFOPLIST_FILE = UtilsKit/Info.plist;
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 9.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.rpxcopter.UtilsKit;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1991,7 +1995,7 @@
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
 				INFOPLIST_FILE = UtilsKit/Info.plist;
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 9.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.rpxcopter.UtilsKit;
 				PRODUCT_NAME = "$(TARGET_NAME)";

@@ -6,15 +6,11 @@
 import Foundation
 import ReactiveCocoa
 
-class BatteriesInMemoryDataStore: BatteriesDataStore, EntityDataStore, InMemoryDataStore {
-    var entries = MutableProperty([Battery]())
+class BatteriesInMemoryDataStore: InMemoryDataStore<Battery> {
 
-    init () {
-        fetchAllEntries()
-    }
-
-    func fetchAllEntries() {
-        self.populateWithTestData()
+    override init () {
+        super.init()
+        populateWithTestData()
     }
 
     func populateWithTestData() {
