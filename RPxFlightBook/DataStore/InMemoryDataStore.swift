@@ -16,55 +16,48 @@ import Result
 class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
     var entries = MutableProperty([T]())
 
-    override func fetch(id id: String) -> Signal<EntityType, NoError> {
-        return Signal {
-            observer in
+    override func fetch(id id: String) -> SignalProducer<EntityType, NoError> {
+        return SignalProducer {
+            observer, _ in
 
             if let index = UInt(id) where index < UInt(self.entries.value.count) {
                 observer.sendNext(self.entries.value[Int(index)])
-            }
-            else {
+            } else {
 //                observer.sendFailed(NSError())
             }
 
             observer.sendCompleted()
-
-            return nil
         }
     }
-    func fetch(offset offset: UInt, count: UInt) -> Signal<[EntityType], NoError>{
-        return Signal {
-            observer in
+
+    override func fetch(offset offset: UInt, count: UInt) -> SignalProducer<[EntityType], NoError> {
+        return SignalProducer {
+            observer, _ in
 
             let intOffset = Int(offset)
             if intOffset < self.entries.value.count {
-                let lastIndex = max(intOffset + Int(count), self.entries.value.count)
-                observer.sendNext(Array(self.entries.value[intOffset..<lastIndex]))
-            }
-            else {
+                let lastIndex = min(intOffset + Int(count), self.entries.value.count)
+                observer.sendNext(Array(self.entries.value[intOffset ..< lastIndex]))
+            } else {
 //                observer.sendFailed(NSError())
             }
 
             observer.sendCompleted()
-
-            return nil
         }
     }
 
-    override func isOutdated(id id: String) -> Signal<Bool, NoError> {
-        return Signal {
-            observer in
+    override func isOutdated(id id: String) -> SignalProducer<Bool, NoError> {
+        return SignalProducer {
+            observer, _ in
 
             observer.sendNext(false)
             observer.sendCompleted()
-
-            return nil
         }
     }
 
-    override func save(var entry record: EntityType) -> Signal<EntityType, NoError> {
-        return Signal {
-            observer in
+    override func save(var entry record: EntityType) -> SignalProducer<EntityType, NoError> {
+        return SignalProducer {
+            observer, _ in
 
             var newRecords = self.entries.value
             newRecords.append(record)
@@ -73,27 +66,22 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
 
             observer.sendNext(record)
             observer.sendCompleted()
-
-            return nil
         }
     }
 
-    override func delete(id id: String) -> Signal<Bool, NoError> {
-        return Signal {
-            observer in
+    override func delete(id id: String) -> SignalProducer<Bool, NoError> {
+        return SignalProducer {
+            observer, _ in
 
             if let index = Int(id)
             where index < self.entries.value.count {
                 self.entries.value.removeAtIndex(index)
                 observer.sendNext(true)
-            }
-            else {
+            } else {
                 observer.sendNext(false)
             }
 
             observer.sendCompleted()
-
-            return nil
         }
     }
 

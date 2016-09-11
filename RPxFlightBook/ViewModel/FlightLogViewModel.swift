@@ -18,7 +18,7 @@ class FlightLogViewModel {
     init() {
         self.flightBookDataStore = GlobalDataStore.flightBook!
 
-        self.flightBookDataStore.fetch(offset: 0, count: 10).observeNext {
+        self.flightBookDataStore.fetch(offset: 0, count: 10).startWithNext {
             records in
             self.records.value = records
 
