@@ -68,3 +68,4 @@ fastlane/screenshots
 fastlane/test_output
 fastlane/.build_version
 Carthage/Checkouts
+.sass-cache

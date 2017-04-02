@@ -24,6 +24,11 @@ class FlightBookViewController: UICollectionViewController {
 
         self.flowLayout.itemSize.width = self.view.frame.width;
         self.flowLayout.estimatedItemSize = self.flowLayout.itemSize
+
+        self.flightBook.records.producer.skip(1).startWithNext {
+            _ in
+            self.collectionView?.reloadData()
+        }
     }
 
     override func preferredStatusBarStyle() -> UIStatusBarStyle {
