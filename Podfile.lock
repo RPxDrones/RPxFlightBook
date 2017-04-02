@@ -18,72 +18,50 @@ PODS:
   - BlocksKit/UIKit (2.2.5):
     - BlocksKit/Core
     - BlocksKit/DynamicDelegate
-  - CocoaLumberjack (2.3.0):
-    - CocoaLumberjack/Default (= 2.3.0)
-    - CocoaLumberjack/Extensions (= 2.3.0)
-  - CocoaLumberjack/Core (2.3.0)
-  - CocoaLumberjack/Default (2.3.0):
-    - CocoaLumberjack/Core
-  - CocoaLumberjack/Extensions (2.3.0):
+  - CocoaLumberjack/Default (3.1.0)
+  - CocoaLumberjack/Swift (3.1.0):
     - CocoaLumberjack/Default
-  - CocoaLumberjack/Swift (2.3.0):
-    - CocoaLumberjack/Extensions
   - COSTouchVisualizer (1.0.6)
-  - Crashlytics (3.7.3):
+  - Crashlytics (3.8.4):
     - Fabric (~> 1.6.3)
   - Expecta (1.0.5)
-  - Fabric (1.6.8)
+  - Fabric (1.6.11)
   - FBDigitalFont (0.0.4)
-  - Firebase (3.4.0):
-    - Firebase/Core (= 3.4.0)
-  - Firebase/Analytics (3.4.0):
-    - FirebaseAnalytics (~> 3.3)
-  - Firebase/Core (3.4.0):
-    - Firebase/Analytics
-  - FirebaseAnalytics (3.3.0):
+  - Firebase (3.15.0):
+    - Firebase/Core (= 3.15.0)
+  - Firebase/Core (3.15.0):
+    - FirebaseAnalytics (= 3.7.0)
+    - FirebaseCore (= 3.5.2)
+  - FirebaseAnalytics (3.7.0):
+    - FirebaseCore (~> 3.5)
     - FirebaseInstanceID (~> 1.0)
-    - GoogleInterchangeUtilities (~> 1.2)
-    - GoogleSymbolUtilities (~> 1.1)
-    - GoogleUtilities (~> 1.2)
-  - FirebaseInstanceID (1.0.8)
-  - Google-Mobile-Ads-SDK (7.9.1)
-  - GoogleInterchangeUtilities (1.2.1):
-    - GoogleSymbolUtilities (~> 1.0)
-  - GoogleSymbolUtilities (1.1.1)
-  - GoogleUtilities (1.3.1):
-    - GoogleSymbolUtilities (~> 1.0)
-  - ImagePicker (1.4.0)
-  - ImagePickerSheetController (0.9.1)
-  - Lookback (1.4.0):
-    - PDKTZipArchive
-  - LookbackSafe (1.4.0):
-    - PDKTZipArchive
-  - MagicalRecord (2.3.0):
-    - MagicalRecord/CocoaLumberjack (= 2.3.0)
-  - MagicalRecord/CocoaLumberjack (2.3.0):
-    - CocoaLumberjack (~> 2.0)
-    - MagicalRecord/Core
-  - MagicalRecord/Core (2.3.0)
-  - Masonry (1.0.1)
-  - mopub-ios-sdk (4.7.0):
-    - mopub-ios-sdk/MoPubSDK (= 4.7.0)
-  - mopub-ios-sdk/MoPubSDK (4.7.0)
-  - OCMock (3.3.1)
-  - PDKTZipArchive (0.4.1)
+    - GoogleToolboxForMac/NSData+zlib (~> 2.1)
+  - FirebaseCore (3.5.2):
+    - GoogleToolboxForMac/NSData+zlib (~> 2.1)
+  - FirebaseInstanceID (1.0.9)
+  - Google-Mobile-Ads-SDK (7.19.0)
+  - GoogleToolboxForMac/Defines (2.1.1)
+  - GoogleToolboxForMac/NSData+zlib (2.1.1):
+    - GoogleToolboxForMac/Defines (= 2.1.1)
+  - ImagePicker (2.1.0)
+  - ImagePickerSheetController (0.9.3)
+  - Masonry (1.0.2)
+  - mopub-ios-sdk (4.13.0):
+    - mopub-ios-sdk/MoPubSDK (= 4.13.0)
+  - mopub-ios-sdk/MoPubSDK (4.13.0)
+  - OCMock (3.4)
   - pop (1.0.9)
-  - RDHCollectionViewGridLayout (1.2.4)
+  - RDHCollectionViewGridLayout (1.2.5)
   - ReactiveCocoa (4.2.1):
     - Result (~> 2.0)
   - Result (2.1.3)
   - Rex (0.11.0):
     - ReactiveCocoa (~> 4.2.1)
-  - SDWebImage (3.8.1):
-    - SDWebImage/Core (= 3.8.1)
-  - SDWebImage/Core (3.8.1)
-  - StylingKit (0.4.1):
-    - StylingKit/Main (= 0.4.1)
-  - StylingKit/Freestyle (0.4.1)
-  - StylingKit/Main (0.4.1):
+  - SDWebImage (4.0.0):
+    - SDWebImage/Core (= 4.0.0)
+  - SDWebImage/Core (4.0.0)
+  - StylingKit/Freestyle (0.4.2)
+  - StylingKit/Main (0.4.2):
     - StylingKit/Freestyle
   - StylingKitThemes (0.1.3):
     - StylingKitThemes/Core/All (= 0.1.3)
@@ -92,11 +70,11 @@ PODS:
     - StylingKitThemes/Core/Scripts
   - StylingKitThemes/Core/Icons (0.1.3)
   - StylingKitThemes/Core/Scripts (0.1.3)
-  - TLIndexPathTools (0.4.3)
-  - TPKeyboardAvoiding (1.3)
+  - TLIndexPathTools (0.4.4)
+  - TPKeyboardAvoiding (1.3.1)
   - Tweaks (2.0.0)
   - UITextView+Placeholder (1.2.0)
-  - VTAcknowledgementsViewController (1.1)
+  - VTAcknowledgementsViewController (1.2.1)
 
 DEPENDENCIES:
   - BlocksKit (from `https://github.com/anton-matosov/BlocksKit.git`, branch `next`)
@@ -110,9 +88,6 @@ DEPENDENCIES:
   - Google-Mobile-Ads-SDK (~> 7.0)
   - ImagePicker
   - ImagePickerSheetController
-  - Lookback
-  - LookbackSafe
-  - MagicalRecord (from `https://github.com/anton-matosov/MagicalRecord.git`, branch `shorthand-private-swift`)
   - Masonry
   - mopub-ios-sdk
   - OCMock
@@ -121,7 +96,7 @@ DEPENDENCIES:
   - ReactiveCocoa (= 4.2.1)
   - Rex
   - SDWebImage
-  - StylingKit (from `./LibPods/StylingKit`)
+  - StylingKit/Main (from `./LibPods/StylingKit`)
   - StylingKitThemes (from `./LibPods/StylingKitThemes`)
   - TLIndexPathTools
   - TPKeyboardAvoiding
@@ -133,9 +108,6 @@ EXTERNAL SOURCES:
   BlocksKit:
     :branch: next
     :git: https://github.com/anton-matosov/BlocksKit.git
-  MagicalRecord:
-    :branch: shorthand-private-swift
-    :git: https://github.com/anton-matosov/MagicalRecord.git
   StylingKit:
     :path: "./LibPods/StylingKit"
   StylingKitThemes:
@@ -145,48 +117,40 @@ CHECKOUT OPTIONS:
   BlocksKit:
     :commit: 024bfdafd7d379a3cb432b2a738adca9f23f19ff
     :git: https://github.com/anton-matosov/BlocksKit.git
-  MagicalRecord:
-    :commit: 50948858dbe23b1f2a031651bafab4c60cda6da3
-    :git: https://github.com/anton-matosov/MagicalRecord.git
 
 SPEC CHECKSUMS:
   BlocksKit: 0c4933333a6e730c5af41128d0abb08e36a199a8
-  CocoaLumberjack: 97fab7ee5f507fe54445cca7ea80f926729cfd15
+  CocoaLumberjack: 8311463ddf9ee86a06ef92a071dd656c89244500
   COSTouchVisualizer: a398089327a6c02897823614d7447ccc97198997
-  Crashlytics: 76f6beaff70acf226139582c09c78461597c2b98
+  Crashlytics: 79e236942ca1e7fc641df1feb9a275360a78ab6a
   Expecta: e1c022fcd33910b6be89c291d2775b3fe27a89fe
-  Fabric: 5755268d0171435ab167e3d0878a28a777deaf10
+  Fabric: 5911403591946b8228ab1c51d98f1d7137e863c6
   FBDigitalFont: 20a6c7d54b1302aa77facca9cd6be2bc4e3342d4
-  Firebase: 754562547af419cc2f4b15247fee419081924bc2
-  FirebaseAnalytics: 228be2991cb28efb96cdafc4d62f64680e615c69
-  FirebaseInstanceID: ba1e640935235e5fac39dfa816fe7660e72e1a8a
-  Google-Mobile-Ads-SDK: 575583d7eae25793bb81ad8673737d1b4ecbedc5
-  GoogleInterchangeUtilities: def8415a862effc67d549d5b5b0b9c7a2f97d4de
-  GoogleSymbolUtilities: 33117db1b5f290c6fbf259585e4885b4c84b98d7
-  GoogleUtilities: 56c5ac05b7aa5dc417a1bb85221a9516e04d7032
-  ImagePicker: 6659ccdd4737bfa14ed3b4aa7ffe18b193d92a0c
-  ImagePickerSheetController: 3c58c9fee6dcf36485222358a021f6b734f997ba
-  Lookback: 4e01e75f142f967ba661864caa1cee548b1df919
-  LookbackSafe: be7762014df07cf4eb0da0b3e268a3e8d9d4c9af
-  MagicalRecord: a29f08ef7700c697e718a2cfbf0e1cdff72322bf
-  Masonry: a1a931a0d08870ed8ae415a2ea5ea68ebcac77df
-  mopub-ios-sdk: e46b277cdb77b1745567b419742f77fed6865262
-  OCMock: f3f61e6eaa16038c30caa5798c5e49d3307b6f22
-  PDKTZipArchive: 22bbab52b49f46a3adf1acf134311fd252c43feb
+  Firebase: 2b1cdfba1cda8589f32904a697cc753322bff9d8
+  FirebaseAnalytics: 0d1b7d81d5021155be37702a94ba1ec16d45365d
+  FirebaseCore: a024587e43778508700af8c6b1209f7c4516ba02
+  FirebaseInstanceID: 2d0518b1378fe9d685ef40cbdd63d2fdc1125339
+  Google-Mobile-Ads-SDK: d1bcdbd8347a105a687345b8511701172a5074e9
+  GoogleToolboxForMac: 8e329f1b599f2512c6b10676d45736bcc2cbbeb0
+  ImagePicker: c0dd40026df3039ddd4b6f61433a96224d56d63b
+  ImagePickerSheetController: 4789b06940e299431455c61be77fda440883c36c
+  Masonry: 7c429b56da9d4ee0bbb3ed77a5ea710d6a5df39e
+  mopub-ios-sdk: ec6549145c29ea0b11d16e5db634a4d440ed11ed
+  OCMock: 35ae71d6a8fcc1b59434d561d1520b9dd4f15765
   pop: f667631a5108a2e60d9e8797c9b32ddaf2080bce
-  RDHCollectionViewGridLayout: 93f663dd0a195dd2fceaa5f962d95ac2be2a3131
+  RDHCollectionViewGridLayout: 4b4229212ed8c136aa70101d92ecd43742ca62b6
   ReactiveCocoa: 5a42745f11ea236f405bb9ce5e97c5e3b23562dd
   Result: 18e1a7597fbcca5923c565b40a25a98afafdee02
   Rex: bf8044fc6d2938c5dc24c73d4c0689b68f6d107a
-  SDWebImage: 35f9627a3e44b4f292a8a8ce6a531fa488239b91
-  StylingKit: d079992d107232ba0bf1e0a329861ff9bcb42060
+  SDWebImage: 76a6348bdc74eb5a55dd08a091ef298e56b55e41
+  StylingKit: cb4f82b8a34c5ccd83ffdba7d7fbc926d64f3ead
   StylingKitThemes: aa44797406ab67bd8a765265731d37363d40554a
-  TLIndexPathTools: 3996139c3aa221b184f6e8958f6d4f70d478a90d
-  TPKeyboardAvoiding: a5138f318c06fb3e151f886e18ce4a72695d9cbe
+  TLIndexPathTools: 956bf0686bcd5e7dc8e2c408d28e7a312ec268a1
+  TPKeyboardAvoiding: 0d6af20e95e2850f4c621841225b59ec7d8dd852
   Tweaks: 524fa47636cce3bf3a4d9156e980f10ae9480e81
   UITextView+Placeholder: 77680995fcdd07c3f52ec92fe1150874a2ac89ff
-  VTAcknowledgementsViewController: 44da49d57a1dbf414e653688793a130d24af151e
+  VTAcknowledgementsViewController: e1de80f2c0ce31cc7e1c6f1c8aaeec2770371f09
 
-PODFILE CHECKSUM: 14695e9170772d67f8712bcddfee6cd490f5c2ca
+PODFILE CHECKSUM: 228fa8a25b9ec0efaef52f385c91a0a98024d443
 
-COCOAPODS: 1.0.1
+COCOAPODS: 1.2.0

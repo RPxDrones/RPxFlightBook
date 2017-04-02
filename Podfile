@@ -12,7 +12,7 @@ def toolkit_common
   pod 'ReactiveCocoa', "4.2.1"
   pod 'Rex'
 
-  pod 'StylingKit', :path => "./LibPods/StylingKit"
+  pod 'StylingKit/Main', :path => "./LibPods/StylingKit"
   pod 'StylingKitThemes', :path => "./LibPods/StylingKitThemes"
 end
 
@@ -25,7 +25,6 @@ target 'RPxFlightBook' do
   pod 'RDHCollectionViewGridLayout'
 
   pod 'FBDigitalFont', '~> 0.0.4' # for digital stopwatch
-  pod 'MagicalRecord', :git => "https://github.com/anton-matosov/MagicalRecord.git", :branch => 'shorthand-private-swift'
 
   pod 'SDWebImage'
   # https://github.com/tranngoclinh88/CKNetworkImageComponent-SDWebImage
