@@ -34,10 +34,6 @@ target 'RPxFlightBook' do
   pod 'pop'
   pod 'Tweaks'
 
-  # Screen recording
-  pod 'Lookback', :configurations => ['Debug']
-  pod 'LookbackSafe', :configurations => ['Release']
-
   # Presentation
   pod 'COSTouchVisualizer'
 
