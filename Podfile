@@ -9,8 +9,8 @@ def toolkit_common
   pod 'CocoaLumberjack/Swift'
   pod 'BlocksKit', :git => "https://github.com/anton-matosov/BlocksKit.git", :branch => 'next'
 
-  pod 'ReactiveCocoa', "4.2.1"
-  pod 'Rex'
+  pod 'ReactiveCocoa', "~> 5"
+  # pod 'Rex'
 
   pod 'StylingKit/Main', :path => "./LibPods/StylingKit"
   pod 'StylingKitThemes', :path => "./LibPods/StylingKitThemes"

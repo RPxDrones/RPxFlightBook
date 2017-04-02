@@ -981,7 +981,7 @@
 					};
 					7C35ABC61BB681CF007F136A = {
 						CreatedOnToolsVersion = 7.0;
-						DevelopmentTeam = C58HFS8TU2;
+						DevelopmentTeam = 73K99QSXA8;
 						LastSwiftMigration = 0830;
 						SystemCapabilities = {
 							com.apple.SafariKeychain = {
@@ -1287,7 +1287,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "$SRCROOT/scripts/relink_appiconset";
+			shellScript = $SRCROOT/scripts/relink_appiconset;
 			showEnvVarsInLog = 0;
 		};
 		7C5DB9871BC1D19E00FF394F /* Compile default.css */ = {
@@ -1825,6 +1825,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = RPxFlightBook/App/RPxFlightBook.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 73K99QSXA8;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)/Pods/LookbackSafe/lookback/Safe",
@@ -1832,7 +1833,7 @@
 				);
 				INFOPLIST_FILE = RPxFlightBook/App/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxFlightBook;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rpxcopter.RPxFlightBook;
 				PRODUCT_NAME = RPxFlightBook;
 				SWIFT_OBJC_BRIDGING_HEADER = "RPxFlightBook/App/RPxFlightBook-Bridging-Header.h";
 				SWIFT_VERSION = 3.0;
@@ -1846,6 +1847,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = RPxFlightBook/App/RPxFlightBook.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 73K99QSXA8;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)/Pods/LookbackSafe/lookback/Safe",
@@ -1853,7 +1855,7 @@
 				);
 				INFOPLIST_FILE = RPxFlightBook/App/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxFlightBook;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rpxcopter.RPxFlightBook;
 				PRODUCT_NAME = RPxFlightBook;
 				SWIFT_OBJC_BRIDGING_HEADER = "RPxFlightBook/App/RPxFlightBook-Bridging-Header.h";
 				SWIFT_VERSION = 3.0;
