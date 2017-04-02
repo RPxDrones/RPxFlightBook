@@ -971,14 +971,17 @@
 					7C01FE141D7AA6FF00EC3BFD = {
 						CreatedOnToolsVersion = 7.3.1;
 						DevelopmentTeam = C58HFS8TU2;
+						LastSwiftMigration = 0830;
 					};
 					7C01FE201D7AA6FF00EC3BFD = {
 						CreatedOnToolsVersion = 7.3.1;
 						DevelopmentTeam = C58HFS8TU2;
+						LastSwiftMigration = 0830;
 					};
 					7C35ABC61BB681CF007F136A = {
 						CreatedOnToolsVersion = 7.0;
 						DevelopmentTeam = C58HFS8TU2;
+						LastSwiftMigration = 0830;
 						SystemCapabilities = {
 							com.apple.SafariKeychain = {
 								enabled = 1;
@@ -987,25 +990,31 @@
 					};
 					7C35ABDC1BB681CF007F136A = {
 						CreatedOnToolsVersion = 7.0;
+						LastSwiftMigration = 0830;
 						TestTargetID = 7C35ABC61BB681CF007F136A;
 					};
 					7C5014631BEE9EE1007FE5B7 = {
 						CreatedOnToolsVersion = 7.1;
+						LastSwiftMigration = 0830;
 						TestTargetID = 7C35ABC61BB681CF007F136A;
 					};
 					7C98F7111BB9347A0010F40F = {
 						CreatedOnToolsVersion = 7.0;
 						DevelopmentTeam = C58HFS8TU2;
+						LastSwiftMigration = 0830;
 					};
 					7C98F71A1BB9347A0010F40F = {
 						CreatedOnToolsVersion = 7.0;
+						LastSwiftMigration = 0830;
 					};
 					7CB9046C1C13997600C259E1 = {
 						CreatedOnToolsVersion = 7.1.1;
 						DevelopmentTeam = C58HFS8TU2;
+						LastSwiftMigration = 0830;
 					};
 					7CB904751C13997600C259E1 = {
 						CreatedOnToolsVersion = 7.1.1;
+						LastSwiftMigration = 0830;
 					};
 				};
 			};
@@ -1644,6 +1653,7 @@
 				PRODUCT_NAME = "${TARGET_NAME}";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 3.0;
 				TARGETED_DEVICE_FAMILY = 4;
 				WATCHOS_DEPLOYMENT_TARGET = 2.2;
 			};
@@ -1662,6 +1672,7 @@
 				PRODUCT_NAME = "${TARGET_NAME}";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 3.0;
 				TARGETED_DEVICE_FAMILY = 4;
 				WATCHOS_DEPLOYMENT_TARGET = 2.2;
 			};
@@ -1681,6 +1692,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 3.0;
 				TARGETED_DEVICE_FAMILY = 4;
 				WATCHOS_DEPLOYMENT_TARGET = 2.2;
 			};
@@ -1700,6 +1712,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 3.0;
 				TARGETED_DEVICE_FAMILY = 4;
 				WATCHOS_DEPLOYMENT_TARGET = 2.2;
 			};
@@ -1806,6 +1819,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxFlightBook;
 				PRODUCT_NAME = RPxFlightBook;
 				SWIFT_OBJC_BRIDGING_HEADER = "RPxFlightBook/App/RPxFlightBook-Bridging-Header.h";
+				SWIFT_VERSION = 3.0;
 			};
 			name = Debug;
 		};
@@ -1826,6 +1840,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxFlightBook;
 				PRODUCT_NAME = RPxFlightBook;
 				SWIFT_OBJC_BRIDGING_HEADER = "RPxFlightBook/App/RPxFlightBook-Bridging-Header.h";
+				SWIFT_VERSION = 3.0;
 			};
 			name = Release;
 		};
@@ -1837,6 +1852,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxFlightBookTests;
 				PRODUCT_NAME = RPxFlightBook;
+				SWIFT_VERSION = 3.0;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RPxFlightBook.app/RPxFlightBook";
 			};
 			name = Debug;
@@ -1849,6 +1865,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxFlightBookTests;
 				PRODUCT_NAME = RPxFlightBook;
+				SWIFT_VERSION = 3.0;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RPxFlightBook.app/RPxFlightBook";
 			};
 			name = Release;
@@ -1862,6 +1879,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.auction.RPxFlightBookUITests;
 				PRODUCT_NAME = RPxFlightBook;
+				SWIFT_VERSION = 3.0;
 				TEST_TARGET_NAME = RPxFlightBook;
 				USES_XCTRUNNER = YES;
 			};
@@ -1876,6 +1894,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.auction.RPxFlightBookUITests;
 				PRODUCT_NAME = RPxFlightBook;
+				SWIFT_VERSION = 3.0;
 				TEST_TARGET_NAME = RPxFlightBook;
 				USES_XCTRUNNER = YES;
 			};
@@ -1904,6 +1923,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 3.0;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
@@ -1931,6 +1951,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.UIToolKit;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 3.0;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
@@ -1944,6 +1965,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.UIToolKitTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 3.0;
 			};
 			name = Debug;
 		};
@@ -1955,6 +1977,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.UIToolKitTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 3.0;
 			};
 			name = Release;
 		};
@@ -1977,6 +2000,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 3.0;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
@@ -2000,6 +2024,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.rpxcopter.UtilsKit;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 3.0;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
@@ -2014,6 +2039,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.rpxcopter.UtilsKitTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 3.0;
 			};
 			name = Debug;
 		};
@@ -2026,6 +2052,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = com.rpxcopter.UtilsKitTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 3.0;
 			};
 			name = Release;
 		};

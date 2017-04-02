@@ -22,7 +22,7 @@ class FlightBookInMemoryDataStore: InMemoryDataStore<FlightBookRecord> {
 
         var records = [FlightBookRecord]()
         for id in 0 ... 7 {
-            let record = FlightBookRecord(model: model, battery: battery, stopwatch: Stopwatch(startTime: NSDate(), timeElapsed: 500.1234))
+            let record = FlightBookRecord(model: model, battery: battery, stopwatch: Stopwatch(startTime: Date(), timeElapsed: 500.1234))
 
             record.id = id.description
             records.append(record)

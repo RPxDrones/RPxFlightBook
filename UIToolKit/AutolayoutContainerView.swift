@@ -6,9 +6,9 @@
 import UIKit
 import Masonry
 
-public class AutolayoutContainerView: UIView {
+open class AutolayoutContainerView: UIView {
 
-    public override func addSubview(subview: UIView) {
+    open override func addSubview(_ subview: UIView) {
         super.addSubview(subview)
 
         subview.mas_makeConstraints {

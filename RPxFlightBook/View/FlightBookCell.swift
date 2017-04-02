@@ -20,12 +20,12 @@ class FlightBookCell: UICollectionViewCell {
     @IBOutlet weak var crashedValue: UILabel!
 
 
-    @IBAction func favoriteTapped(sender: AnyObject) {
+    @IBAction func favoriteTapped(_ sender: AnyObject) {
         self.favorite.selected = !self.favorite.selected
     }
 
     @available(iOS 8.0, *)
-    override func preferredLayoutAttributesFittingAttributes(layoutAttributes: UICollectionViewLayoutAttributes) -> UICollectionViewLayoutAttributes {
+    override func preferredLayoutAttributesFittingAttributes(_ layoutAttributes: UICollectionViewLayoutAttributes) -> UICollectionViewLayoutAttributes {
         let attributes = super.preferredLayoutAttributesFittingAttributes(layoutAttributes)
 
         let fittingSize = CGSize(width: layoutAttributes.size.width, height: 10000)

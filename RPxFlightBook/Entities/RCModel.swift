@@ -15,7 +15,7 @@ class RCModel: Entity, Hashable {
     var name: String
     var image: ImageEntity?
 
-    var purchaseDate: NSDate?
+    var purchaseDate: Date?
 
     var hashValue: Int {
         return self.id.hashValue ^

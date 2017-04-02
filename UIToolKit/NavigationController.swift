@@ -8,32 +8,32 @@ import UIKit
 class NavigationController: UINavigationController {
 
     @available(iOS 7.0, *)
-    override func preferredStatusBarStyle() -> UIStatusBarStyle {
+    override var preferredStatusBarStyle : UIStatusBarStyle {
         return self.topViewController!.preferredStatusBarStyle()
     }
 
     @available(iOS 7.0, *)
-    override func prefersStatusBarHidden() -> Bool {
+    override var prefersStatusBarHidden : Bool {
         return self.topViewController!.prefersStatusBarHidden()
     }
 
     @available(iOS 7.0, *)
-    override func preferredStatusBarUpdateAnimation() -> UIStatusBarAnimation {
+    override var preferredStatusBarUpdateAnimation : UIStatusBarAnimation {
         return self.topViewController!.preferredStatusBarUpdateAnimation()
     }
 
     @available(iOS 6.0, *)
-    override internal func shouldAutorotate() -> Bool {
+    override internal var shouldAutorotate : Bool {
         return self.topViewController!.shouldAutorotate()
     }
 
     @available(iOS 6.0, *)
-    override internal func supportedInterfaceOrientations() -> UIInterfaceOrientationMask {
+    override internal var supportedInterfaceOrientations : UIInterfaceOrientationMask {
         return self.topViewController!.supportedInterfaceOrientations()
     }
 
     @available(iOS 6.0, *)
-    override internal func preferredInterfaceOrientationForPresentation() -> UIInterfaceOrientation {
+    override internal var preferredInterfaceOrientationForPresentation : UIInterfaceOrientation {
         return self.topViewController!.preferredInterfaceOrientationForPresentation()
     }
 }

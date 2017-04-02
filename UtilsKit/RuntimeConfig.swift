@@ -6,14 +6,14 @@
 import Foundation
 
 enum AppConfiguration {
-    case Debug
-    case TestFlight
-    case AppStore
+    case debug
+    case testFlight
+    case appStore
 }
 
 public struct RuntimeConfig {
-    private static let isTestFlight = NSBundle.mainBundle().appStoreReceiptURL?.lastPathComponent == "sandboxReceipt"
-    private static let hasEmbeddedProvisionProfile = NSBundle.mainBundle().pathForResource("embedded", ofType: "mobileprovision") != nil
+    fileprivate static let isTestFlight = Bundle.main.appStoreReceiptURL?.lastPathComponent == "sandboxReceipt"
+    fileprivate static let hasEmbeddedProvisionProfile = Bundle.main.path(forResource: "embedded", ofType: "mobileprovision") != nil
 
     // This can be used to add debug statements.
     static var isDebug: Bool {
@@ -26,11 +26,11 @@ public struct RuntimeConfig {
 
     static var appConfiguration: AppConfiguration {
         if self.isDebug {
-            return .Debug
+            return .debug
         } else if self.isTestFlight || self.hasEmbeddedProvisionProfile {
-            return .TestFlight
+            return .testFlight
         } else {
-            return .AppStore
+            return .appStore
         }
     }
 }

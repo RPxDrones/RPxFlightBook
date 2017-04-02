@@ -6,7 +6,7 @@
 import UIKit
 
 @IBDesignable
-public class NibDesignable: UIView {
+open class NibDesignable: UIView {
 
     @IBInspectable var bundleIdentifier: String?
 
@@ -27,10 +27,10 @@ public class NibDesignable: UIView {
     /**
         Called in init(frame:) and init(aDecoder:) to load the nib and add it as a subview.
     */
-    private func setupNib() {
+    fileprivate func setupNib() {
         let view = self.loadNib()
         view.frame = self.bounds
-        view.autoresizingMask = [.FlexibleWidth, .FlexibleHeight]
+        view.autoresizingMask = [.flexibleWidth, .flexibleHeight]
         self.addSubview(view)
 
         self.initView()
@@ -46,9 +46,9 @@ public class NibDesignable: UIView {
 
         - returns: UIView instance loaded from a nib file.
     */
-    public func loadNib() -> UIView {
-        var bundle: NSBundle
-        bundle = NSBundle(forClass: self.classForCoder)
+    open func loadNib() -> UIView {
+        var bundle: Bundle
+        bundle = Bundle(for: self.classForCoder)
         let nibName = self.nibName()
         let xib = bundle.loadNibNamed(nibName, owner: self, options: nil)
         return xib[0] as! UIView
@@ -59,7 +59,7 @@ public class NibDesignable: UIView {
 
         - returns: Name of a single view nib file.
     */
-    public func nibName() -> String {
-        return self.classForCoder.description().componentsSeparatedByString(".").last!
+    open func nibName() -> String {
+        return self.classForCoder.description().components(separatedBy: ".").last!
     }
 }

@@ -12,7 +12,7 @@ class FlightLogViewModel {
     var groupButtonTitle = MutableProperty("")
     var deleteAllButtonTitle = MutableProperty("")
 
-    private let flightBookDataStore: FlightBookDataStore
+    fileprivate let flightBookDataStore: FlightBookDataStore
     var records =  MutableProperty([FlightBookRecord]())
 
     init() {

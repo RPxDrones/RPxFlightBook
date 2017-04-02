@@ -9,7 +9,7 @@ import Rex
 import ReactiveCocoa
 
 @IBDesignable
-public class LabelEditor: NibDesignable, UITextFieldDelegate {
+open class LabelEditor: NibDesignable, UITextFieldDelegate {
     @IBOutlet weak var textInput: UITextField!
     @IBOutlet weak var label: UILabel!
     @IBOutlet weak var minWidthConstraint: NSLayoutConstraint!
@@ -36,13 +36,13 @@ public class LabelEditor: NibDesignable, UITextFieldDelegate {
         }
     }
 
-    public override var viewForFirstBaselineLayout: UIView {
+    open override var forFirstBaselineLayout: UIView {
         get {
             return self.label
         }
     }
 
-    public override var viewForLastBaselineLayout: UIView {
+    open override var forLastBaselineLayout: UIView {
         get {
             return self.label
         }
@@ -73,18 +73,18 @@ public class LabelEditor: NibDesignable, UITextFieldDelegate {
     }
 
 
-    @IBAction func textFieldDidChange(textField: UITextField) {
+    @IBAction func textFieldDidChange(_ textField: UITextField) {
         self.text = textField.text ?? ""
 
         self.layoutIfNeeded()
     }
 
-    public func textFieldShouldReturn(textField: UITextField) -> Bool {
+    open func textFieldShouldReturn(_ textField: UITextField) -> Bool {
         self.textInput.resignFirstResponder()
         return false
     }
 
-    public func textFieldDidEndEditing(textField: UITextField) {
+    open func textFieldDidEndEditing(_ textField: UITextField) {
         finishEditing()
     }
 

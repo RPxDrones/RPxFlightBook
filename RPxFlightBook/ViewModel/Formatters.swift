@@ -3,59 +3,59 @@ import Foundation
 class Formatters {
     static var sharedInstance = Formatters()
 
-    lazy var dateTimeFormatter : NSDateFormatter = {
-        var formatter = NSDateFormatter()
+    lazy var dateTimeFormatter : DateFormatter = {
+        var formatter = DateFormatter()
         formatter.dateFormat = "MMM dd, YYYY HH:mm"
         return formatter
     }()
 
-    lazy var shortDateTimeFormatter : NSDateFormatter = {
-        var formatter = NSDateFormatter()
+    lazy var shortDateTimeFormatter : DateFormatter = {
+        var formatter = DateFormatter()
         formatter.dateFormat = "MMM dd, HH:mm"
         return formatter
     }()
 
-    lazy var durationTimeFormatter : NSDateFormatter = {
-        var formatter = NSDateFormatter()
+    lazy var durationTimeFormatter : DateFormatter = {
+        var formatter = DateFormatter()
         formatter.calendar = self.calendar
         formatter.dateFormat = "HH:mm:ss.SS"
         return formatter
     }()
 
-    lazy var durationShortTimeFormatter : NSDateFormatter = {
-        var formatter = NSDateFormatter()
+    lazy var durationShortTimeFormatter : DateFormatter = {
+        var formatter = DateFormatter()
         formatter.calendar = self.calendar
         formatter.dateFormat = "mm:ss.SS"
         return formatter
     }()
 
-    lazy var calendar : NSCalendar = {
-        let calendar = NSCalendar.autoupdatingCurrentCalendar().copy() as! NSCalendar
-        calendar.timeZone = NSTimeZone(forSecondsFromGMT:0)
+    lazy var calendar : Calendar = {
+        let calendar = (Calendar.autoupdatingCurrent as NSCalendar).copy() as! Calendar
+        calendar.timeZone = TimeZone(secondsFromGMT:0)
         return calendar
     }()
 
     lazy var currentYear : Int = {
-        return self.calendar.component(.Year, fromDate: NSDate())
+        return (self.calendar as NSCalendar).component(.year, from: Date())
     }()
 
-    func formatDateTime(dateTime: NSDate) -> String {
-        let year = self.calendar.component(.Year, fromDate: dateTime)
+    func formatDateTime(_ dateTime: Date) -> String {
+        let year = (self.calendar as NSCalendar).component(.year, from: dateTime)
         let formatter = (year == self.currentYear) ? self.shortDateTimeFormatter : self.dateTimeFormatter
-        return formatter.stringFromDate(dateTime)
+        return formatter.string(from: dateTime)
     }
 
-    func formatDurationTime(duration: NSDate) -> String {
-        let hours = self.calendar.component(.Hour, fromDate: duration)
+    func formatDurationTime(_ duration: Date) -> String {
+        let hours = (self.calendar as NSCalendar).component(.hour, from: duration)
         let formatter = hours > 0 ? self.durationTimeFormatter : self.durationShortTimeFormatter
-        return formatter.stringFromDate(duration)
+        return formatter.string(from: duration)
     }
 
-    func formatDuration(numberDuration: NSNumber?) -> String {
+    func formatDuration(_ numberDuration: NSNumber?) -> String {
         return self.formatDuration(numberDuration?.doubleValue)
     }
 
-    func formatDuration(timeInterval: NSTimeInterval) -> String {
-        return self.formatDurationTime(NSDate(timeIntervalSinceReferenceDate:timeInterval))
+    func formatDuration(_ timeInterval: TimeInterval) -> String {
+        return self.formatDurationTime(Date(timeIntervalSinceReferenceDate:timeInterval))
     }
 }

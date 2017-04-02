@@ -6,11 +6,11 @@
 import UIKit
 
 extension UIView {
-    @nonobjc static let defaultAnimationDuration: NSTimeInterval = 0.25
-    @nonobjc static let fadeAnimationDuration: NSTimeInterval = 0.2
+    @nonobjc static let defaultAnimationDuration: TimeInterval = 0.25
+    @nonobjc static let fadeAnimationDuration: TimeInterval = 0.2
 
-    class func rpx_animateWithDefaultDuration(animations: Void -> Void) {
-        UIView.animateWithDuration(UIView.defaultAnimationDuration, animations: animations)
+    class func rpx_animateWithDefaultDuration(_ animations: (Void) -> Void) {
+        UIView.animate(withDuration: UIView.defaultAnimationDuration, animations: animations)
     }
 
     func rpx_animateLayoutWithDefaultDuration() {
@@ -19,9 +19,9 @@ extension UIView {
         })
     }
 
-    func rpx_fadeIn(completion: (() -> Void)! = nil) {
-        self.hidden = false
-        UIView.animateWithDuration(UIView.fadeAnimationDuration, animations: {
+    func rpx_fadeIn(_ completion: (() -> Void)! = nil) {
+        self.isHidden = false
+        UIView.animate(withDuration: UIView.fadeAnimationDuration, animations: {
             self.alpha = 1.0
         }, completion: {
             _ in
@@ -31,12 +31,12 @@ extension UIView {
         })
     }
 
-    func rpx_fadeOut(completion: (() -> Void)! = nil) {
-        UIView.animateWithDuration(UIView.fadeAnimationDuration, animations: {
+    func rpx_fadeOut(_ completion: (() -> Void)! = nil) {
+        UIView.animate(withDuration: UIView.fadeAnimationDuration, animations: {
             self.alpha = 0.0
         }, completion: {
             _ in
-            self.hidden = true
+            self.isHidden = true
             if let completionBlock = completion {
                 completionBlock()
             }

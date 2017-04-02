@@ -16,7 +16,7 @@ import Result
 class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
     var entries = MutableProperty([T]())
 
-    override func fetch(id id: String) -> SignalProducer<EntityType, NoError> {
+    override func fetch(id: String) -> SignalProducer<EntityType, NoError> {
         return SignalProducer {
             observer, _ in
 
@@ -30,7 +30,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         }
     }
 
-    override func fetch(offset offset: UInt, count: UInt) -> SignalProducer<[EntityType], NoError> {
+    override func fetch(offset: UInt, count: UInt) -> SignalProducer<[EntityType], NoError> {
         return SignalProducer {
             observer, _ in
 
@@ -46,7 +46,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         }
     }
 
-    override func isOutdated(id id: String) -> SignalProducer<Bool, NoError> {
+    override func isOutdated(id: String) -> SignalProducer<Bool, NoError> {
         return SignalProducer {
             observer, _ in
 
@@ -55,7 +55,8 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         }
     }
 
-    override func save(var entry record: EntityType) -> SignalProducer<EntityType, NoError> {
+    override func save(entry record: EntityType) -> SignalProducer<EntityType, NoError> {
+        var record = record
         return SignalProducer {
             observer, _ in
 
@@ -69,7 +70,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         }
     }
 
-    override func delete(id id: String) -> SignalProducer<Bool, NoError> {
+    override func delete(id: String) -> SignalProducer<Bool, NoError> {
         return SignalProducer {
             observer, _ in
 

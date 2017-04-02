@@ -26,7 +26,7 @@ class QuickSelectionCollectionViewDataSource: NSObject, UICollectionViewDataSour
         })
     }
 
-    func collectionView(_ collectionView: UICollectionView!, didSelectItemAtIndexPath indexPath: NSIndexPath!) {
+    func collectionView(_ collectionView: UICollectionView!, didSelectItemAtIndexPath indexPath: IndexPath!) {
         print("selected item \(indexPath)")
 
         if indexPath.row == self.presenter.items.value.count {
@@ -40,16 +40,16 @@ class QuickSelectionCollectionViewDataSource: NSObject, UICollectionViewDataSour
         return self.presenter.items.value.count + 1
     }
 
-    func collectionView(_ collectionView: UICollectionView!, cellForItemAtIndexPath indexPath: NSIndexPath!) -> UICollectionViewCell {
+    func collectionView(_ collectionView: UICollectionView!, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
         if indexPath.row < self.presenter.items.value.count {
-            let cell = collectionView.dequeueReusableCellWithReuseIdentifier("QuickSelectCell", forIndexPath: indexPath) as! QuickSelectionCollectionViewCell
+            let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "QuickSelectCell", for: indexPath) as! QuickSelectionCollectionViewCell
 
             let item = self.presenter.items.value[indexPath.row];
             cell.image.image = item.image
             cell.title.text = item.name
             return cell
         } else {
-            return collectionView.dequeueReusableCellWithReuseIdentifier("QuickSelectAddNewCell", forIndexPath: indexPath)
+            return collectionView.dequeueReusableCell(withReuseIdentifier: "QuickSelectAddNewCell", for: indexPath)
         }
     }
 

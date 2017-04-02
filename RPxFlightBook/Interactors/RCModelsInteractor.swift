@@ -7,7 +7,7 @@ import Foundation
 
 class RCModelsInteractor {
 
-    func newModel(name: String) -> RCModel {
+    func newModel(_ name: String) -> RCModel {
         return RCModel(name: name , image: nil)
     }
 }

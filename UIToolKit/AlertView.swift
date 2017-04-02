@@ -5,19 +5,19 @@
 
 import UIKit
 
-public class AlertView {
+open class AlertView {
 
     public init() {
 
     }
 
-    public func show() {
+    open func show() {
         AlertWindow.sharedInstance.present(self)
     }
 
     internal let controller: UIAlertController = {
-        let controller = UIAlertController(title: "Title", message: "Message", preferredStyle: .Alert)
-        controller.addAction(UIAlertAction(title: "OK", style: .Default, handler: nil))
+        let controller = UIAlertController(title: "Title", message: "Message", preferredStyle: .alert)
+        controller.addAction(UIAlertAction(title: "OK", style: .default, handler: nil))
         return controller
     }()
 }

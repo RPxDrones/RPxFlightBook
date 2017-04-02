@@ -10,24 +10,24 @@ import Result
 protocol EntityDataStoreProtocol {
     associatedtype EntityType
 
-    func fetch(id id: String) -> SignalProducer<EntityType, NoError>
-    func fetch(offset offset: UInt, count: UInt) -> SignalProducer<[EntityType], NoError>
+    func fetch(id: String) -> SignalProducer<EntityType, NoError>
+    func fetch(offset: UInt, count: UInt) -> SignalProducer<[EntityType], NoError>
 
-    func isOutdated(id id: String) -> SignalProducer<Bool, NoError>
-    func isOutdated(entry entry: EntityType) -> SignalProducer<Bool, NoError>
+    func isOutdated(id: String) -> SignalProducer<Bool, NoError>
+    func isOutdated(entry: EntityType) -> SignalProducer<Bool, NoError>
 
-    func save(entry entry: EntityType) -> SignalProducer<EntityType, NoError>
+    func save(entry: EntityType) -> SignalProducer<EntityType, NoError>
 
-    func delete(entry entry: EntityType) -> SignalProducer<Bool, NoError>
-    func delete(id id: String) -> SignalProducer<Bool, NoError>
+    func delete(entry: EntityType) -> SignalProducer<Bool, NoError>
+    func delete(id: String) -> SignalProducer<Bool, NoError>
 }
 
 extension EntityDataStoreProtocol where EntityType: Entity {
-    func isOutdated(entry entry: EntityType) -> SignalProducer<Bool, NoError> {
+    func isOutdated(entry: EntityType) -> SignalProducer<Bool, NoError> {
         return self.isOutdated(id: entry.id)
     }
 
-    func delete(entry entry: EntityType) -> SignalProducer<Bool, NoError> {
+    func delete(entry: EntityType) -> SignalProducer<Bool, NoError> {
         return self.delete(id: entry.id)
     }
 }
@@ -37,31 +37,31 @@ extension EntityDataStoreProtocol where EntityType: Entity {
 class EntityDataStore<T:Entity>: EntityDataStoreProtocol {
     typealias EntityType = T
 
-    func fetch(id id: String) -> SignalProducer<EntityType, NoError> {
+    func fetch(id: String) -> SignalProducer<EntityType, NoError> {
         notImplemented()
     }
 
-    func fetch(offset offset: UInt, count: UInt) -> SignalProducer<[EntityType], NoError> {
+    func fetch(offset: UInt, count: UInt) -> SignalProducer<[EntityType], NoError> {
         notImplemented()
     }
 
-    func isOutdated(id id: String) -> SignalProducer<Bool, NoError> {
+    func isOutdated(id: String) -> SignalProducer<Bool, NoError> {
         notImplemented()
     }
 
-    func isOutdated(entry entry: EntityType) -> SignalProducer<Bool, NoError> {
+    func isOutdated(entry: EntityType) -> SignalProducer<Bool, NoError> {
         notImplemented()
     }
 
-    func save(entry entry: EntityType) -> SignalProducer<EntityType, NoError> {
+    func save(entry: EntityType) -> SignalProducer<EntityType, NoError> {
         notImplemented()
     }
 
-    func delete(entry entry: EntityType) -> SignalProducer<Bool, NoError> {
+    func delete(entry: EntityType) -> SignalProducer<Bool, NoError> {
         notImplemented()
     }
 
-    func delete(id id: String) -> SignalProducer<Bool, NoError> {
+    func delete(id: String) -> SignalProducer<Bool, NoError> {
         notImplemented()
     }
 }

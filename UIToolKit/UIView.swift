@@ -21,11 +21,11 @@ extension UIView {
         return associatedProperty(self, key: &hiddenAnimated, initial: { $0.hidden }, setter: { $0.rex_setVisibleAnimated(!$1) })
     }
 
-    private func rex_setVisibleAnimated(visible : Bool) {
-        UIView.animateWithDuration(0.3) {
+    fileprivate func rex_setVisibleAnimated(_ visible : Bool) {
+        UIView.animate(withDuration: 0.3, animations: {
             self.alpha = visible ? 1.0 : 0.0
-            self.hidden = !visible;
-        }
+            self.isHidden = !visible;
+        }) 
     }
 }
 

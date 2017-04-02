@@ -8,22 +8,22 @@ import UIKit
 internal class AlertWindow: UIWindow {
     static let sharedInstance = AlertWindow()
 
-    private convenience init() {
-        self.init(frame: UIScreen.mainScreen().bounds)
+    fileprivate convenience init() {
+        self.init(frame: UIScreen.main.bounds)
     }
 
-    private override init(frame: CGRect) {
+    fileprivate override init(frame: CGRect) {
         super.init(frame: frame)
 
         self.windowLevel = UIWindowLevelStatusBar
 
-        self.autoresizingMask = [.FlexibleWidth, .FlexibleHeight]
-        self.userInteractionEnabled = true
+        self.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+        self.isUserInteractionEnabled = true
         self.autoresizesSubviews = true
-        self.opaque = false
+        self.isOpaque = false
 
         self.rootViewController = GlassViewController()
-        self.hidden = false
+        self.isHidden = false
     }
 
     required init?(coder aDecoder: NSCoder) {
@@ -32,14 +32,14 @@ internal class AlertWindow: UIWindow {
         self.windowLevel = UIWindowLevelStatusBar;
     }
 
-    internal func present(alertView: AlertView) {
-        self.rootViewController!.presentViewController(alertView.controller,
+    internal func present(_ alertView: AlertView) {
+        self.rootViewController!.present(alertView.controller,
                 animated: true,
                 completion: nil)
     }
 
-    override internal func hitTest(point: CGPoint, withEvent event: UIEvent?) -> UIView? {
-        var result = super.hitTest(point, withEvent: event)
+    override internal func hitTest(_ point: CGPoint, with event: UIEvent?) -> UIView? {
+        var result = super.hitTest(point, with: event)
         if result == self {
             result = nil
         }

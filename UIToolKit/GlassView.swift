@@ -7,8 +7,8 @@ import UIKit
 
 class GlassView: UIView {
 
-    override internal func hitTest(point: CGPoint, withEvent event: UIEvent?) -> UIView? {
-        var result = super.hitTest(point, withEvent: event)
+    override internal func hitTest(_ point: CGPoint, with event: UIEvent?) -> UIView? {
+        var result = super.hitTest(point, with: event)
         if result == self {
             result = nil
         }

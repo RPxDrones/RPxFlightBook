@@ -22,14 +22,14 @@ class FlightTrackerViewController: UIViewController {
     @IBOutlet weak var batteryQuickSelection: UIView!
     @IBOutlet weak var quickSelectionSeparator: UIView!
 
-    private var viewModel = FlightTrackerViewModel()
+    fileprivate var viewModel = FlightTrackerViewModel()
 
     override func viewDidLoad() {
         super.viewDidLoad()
 
-        self.modelQuickSelection.hidden = true
-        self.batteryQuickSelection.hidden = true
-        self.quickSelectionSeparator.hidden = true
+        self.modelQuickSelection.isHidden = true
+        self.batteryQuickSelection.isHidden = true
+        self.quickSelectionSeparator.isHidden = true
 
         self.timeLabel.rex_text <~ self.viewModel.currentTime
         self.pauseTimerButton.rex_title <~ self.viewModel.pauseResumeTitle
@@ -47,38 +47,38 @@ class FlightTrackerViewController: UIViewController {
 
     }
 
-    func handleTap(sender: UITapGestureRecognizer) {
-        if sender.state == .Ended {
+    func handleTap(_ sender: UITapGestureRecognizer) {
+        if sender.state == .ended {
             self.view.endEditing(true)
         }
     }
 
-    @IBAction private func selectModel() {
-        UIView.animateWithDuration(0.2) {
-            if !self.batteryQuickSelection.hidden {
-                self.batteryQuickSelection.hidden = true
+    @IBAction fileprivate func selectModel() {
+        UIView.animate(withDuration: 0.2, animations: {
+            if !self.batteryQuickSelection.isHidden {
+                self.batteryQuickSelection.isHidden = true
             }
 
-            self.modelQuickSelection.hidden = !self.modelQuickSelection.hidden
+            self.modelQuickSelection.isHidden = !self.modelQuickSelection.isHidden
 
-            self.quickSelectionSeparator.hidden = self.modelQuickSelection.hidden
-        }
+            self.quickSelectionSeparator.isHidden = self.modelQuickSelection.isHidden
+        }) 
     }
 
-    @IBAction private func selectBattery() {
-        UIView.animateWithDuration(0.2) {
-            if !self.modelQuickSelection.hidden {
-                self.modelQuickSelection.hidden = true
+    @IBAction fileprivate func selectBattery() {
+        UIView.animate(withDuration: 0.2, animations: {
+            if !self.modelQuickSelection.isHidden {
+                self.modelQuickSelection.isHidden = true
             }
 
-            self.batteryQuickSelection.hidden = !self.batteryQuickSelection.hidden
+            self.batteryQuickSelection.isHidden = !self.batteryQuickSelection.isHidden
 
-            self.quickSelectionSeparator.hidden = self.batteryQuickSelection.hidden
-        }
+            self.quickSelectionSeparator.isHidden = self.batteryQuickSelection.isHidden
+        }) 
     }
 
-    override func preferredStatusBarStyle() -> UIStatusBarStyle {
-        return .LightContent;
+    override var preferredStatusBarStyle : UIStatusBarStyle {
+        return .lightContent;
     }
 }
 

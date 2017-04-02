@@ -20,13 +20,13 @@ class NewThingTableViewController: UITableViewController,
 
     @IBOutlet weak var saveButton: UIBarButtonItem!
 
-    public var saved = false
-    public var name = ""
-    public var detailedDescription = ""
-    public var selectedImage: UIImage? {
+    open var saved = false
+    open var name = ""
+    open var detailedDescription = ""
+    open var selectedImage: UIImage? {
         didSet {
             if let image = self.selectedImage {
-                self.imageButton.setBackgroundImage(image, forState: .Normal)
+                self.imageButton.setBackgroundImage(image, for: UIControlState())
             }
         }
     }
@@ -38,15 +38,15 @@ class NewThingTableViewController: UITableViewController,
         self.descriptionText.textContainer.lineFragmentPadding = 7.0
     }
 
-    override func preferredStatusBarStyle() -> UIStatusBarStyle {
-        return .LightContent;
+    override var preferredStatusBarStyle : UIStatusBarStyle {
+        return .lightContent;
     }
 
-    override func tableView(tableView: UITableView, heightForRowAtIndexPath indexPath: NSIndexPath) -> CGFloat {
+    override func tableView(_ tableView: UITableView, heightForRowAt indexPath: IndexPath) -> CGFloat {
         return UITableViewAutomaticDimension
     }
 
-    override func tableView(tableView: UITableView, estimatedHeightForRowAtIndexPath indexPath: NSIndexPath) -> CGFloat {
+    override func tableView(_ tableView: UITableView, estimatedHeightForRowAt indexPath: IndexPath) -> CGFloat {
         return 44.0
     }
 
@@ -90,15 +90,15 @@ class NewThingTableViewController: UITableViewController,
     }
 
 
-    private func selectFromPhotoLibrary() {
+    fileprivate func selectFromPhotoLibrary() {
         let imagePicker = UIImagePickerController()
         imagePicker.delegate = self
         imagePicker.allowsEditing = false
-        imagePicker.sourceType = .PhotoLibrary
-        presentViewController(imagePicker, animated: true, completion: nil)
+        imagePicker.sourceType = .photoLibrary
+        present(imagePicker, animated: true, completion: nil)
     }
 
-    private func takePhoto() {
+    fileprivate func takePhoto() {
         let imagePickerController = ImagePickerController()
         imagePickerController.delegate = self
         imagePickerController.imageLimit = 1
@@ -106,31 +106,31 @@ class NewThingTableViewController: UITableViewController,
         presentViewController(imagePickerController, animated: true, completion: nil)
     }
 
-    func wrapperDidPress(imagePicker: ImagePickerController, images: [UIImage]) {
+    func wrapperDidPress(_ imagePicker: ImagePickerController, images: [UIImage]) {
         self.selectedImage = images.first
         imagePicker.dismissViewControllerAnimated(true, completion: nil)
     }
 
-    func doneButtonDidPress(imagePicker: ImagePickerController, images: [UIImage]) {
+    func doneButtonDidPress(_ imagePicker: ImagePickerController, images: [UIImage]) {
         self.selectedImage = images.first
         imagePicker.dismissViewControllerAnimated(true, completion: nil)
     }
 
-    func cancelButtonDidPress(imagePicker: ImagePickerController) {
+    func cancelButtonDidPress(_ imagePicker: ImagePickerController) {
         imagePicker.dismissViewControllerAnimated(true, completion: nil)
     }
 
-    private func imagePickerController(_ picker: UIImagePickerController!, didFinishPickingMediaWithInfo info: [String:AnyObject]) {
+    fileprivate func imagePickerController(_ picker: UIImagePickerController!, didFinishPickingMediaWithInfo info: [String:AnyObject]) {
         self.selectedImage = (info[UIImagePickerControllerEditedImage] ?? info[UIImagePickerControllerOriginalImage]) as! UIImage?
 
-        picker.dismissViewControllerAnimated(true, completion: nil)
+        picker.dismiss(animated: true, completion: nil)
     }
 
-    private func imagePickerControllerDidCancel(_ picker: UIImagePickerController!) {
-        picker.dismissViewControllerAnimated(true, completion: nil)
+    fileprivate func imagePickerControllerDidCancel(_ picker: UIImagePickerController!) {
+        picker.dismiss(animated: true, completion: nil)
     }
 
-    @IBAction private func save() {
+    @IBAction fileprivate func save() {
         self.name = self.nameText.text ?? ""
         self.detailedDescription = self.descriptionText.text ?? ""
         self.saved = true
@@ -139,6 +139,6 @@ class NewThingTableViewController: UITableViewController,
     }
 
     @IBAction func dismiss() {
-        self.dismissViewControllerAnimated(true, completion: nil)
+        self.dismiss(animated: true, completion: nil)
     }
 }

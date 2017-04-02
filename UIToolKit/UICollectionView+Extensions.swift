@@ -10,6 +10,6 @@ extension UICollectionView {
     public func register(nibWithCellNamed name: String) {
         let nib = UINib(nibName: name, bundle: nil)
 
-        self.registerNib(nib, forCellWithReuseIdentifier: name)
+        self.register(nib, forCellWithReuseIdentifier: name)
     }
 }

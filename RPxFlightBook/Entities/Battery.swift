@@ -18,7 +18,7 @@ class Battery: Entity, Hashable {
     var image: ImageEntity?
 
     var capacity: Int
-    var purchaseDate: NSDate?
+    var purchaseDate: Date?
 
     var hashValue: Int {
         return (self.image?.hashValue ?? 0) ^

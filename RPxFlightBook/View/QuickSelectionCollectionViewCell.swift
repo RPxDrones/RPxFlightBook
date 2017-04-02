@@ -9,16 +9,16 @@ class QuickSelectionCollectionViewCell: UICollectionViewCell {
     @IBOutlet weak var image: UIImageView!
     @IBOutlet weak var title: UILabel!
 
-    override var highlighted: Bool {
+    override var isHighlighted: Bool {
         didSet {
-            if self.highlighted {
-                UIView.animateWithDuration(0.05) {
+            if self.isHighlighted {
+                UIView.animate(withDuration: 0.05, animations: {
                     self.contentView.alpha = 0.2
-                }
+                }) 
             } else {
-                UIView.animateWithDuration(0.25) {
+                UIView.animate(withDuration: 0.25, animations: {
                     self.contentView.alpha = 1
-                }
+                }) 
             }
         }
     }

@@ -9,15 +9,15 @@ import ReactiveCocoa
 import Rex
 
 internal struct Stopwatch {
-    private(set) internal var startTime = MutableProperty<NSDate?>(nil)
-    private(set) internal var timeElapsed = MutableProperty<NSTimeInterval>(0)
-    private(set) internal var running = MutableProperty(false)
+    fileprivate(set) internal var startTime = MutableProperty<Date?>(nil)
+    fileprivate(set) internal var timeElapsed = MutableProperty<TimeInterval>(0)
+    fileprivate(set) internal var running = MutableProperty(false)
 
-    private var timer: NSTimer? = nil
-    private var lastUpdate: NSDate? = nil
+    fileprivate var timer: Timer? = nil
+    fileprivate var lastUpdate: Date? = nil
 
     init () {}
-    init (startTime: NSDate, timeElapsed: NSTimeInterval) {
+    init (startTime: Date, timeElapsed: TimeInterval) {
         self.startTime.value = startTime
         self.timeElapsed.value = timeElapsed
     }
@@ -31,17 +31,17 @@ internal struct Stopwatch {
     }
 
     mutating func start() {
-        self.startTime.value = NSDate();
+        self.startTime.value = Date();
         self.lastUpdate = self.startTime.value;
         self.running.value = true;
-        self.timer = NSTimer.bk_scheduleTimerWithTimeInterval(0.061, repeats:true ) { timer in
+        self.timer = Timer.bk_scheduleTimerWithTimeInterval(0.061, repeats:true ) { timer in
             self.updateTimer();
         };
     }
 
     mutating func updateTimer() {
         if let lastUpdate = self.lastUpdate {
-            let currentDate = NSDate();
+            let currentDate = Date();
             self.timeElapsed.value += currentDate.timeIntervalSinceDate(lastUpdate);
             self.lastUpdate = currentDate;
         }
@@ -59,7 +59,7 @@ internal struct Stopwatch {
     mutating func reset() {
         self.timeElapsed.value = 0;
         if (self.running.value) {
-            self.startTime.value = NSDate();
+            self.startTime.value = Date();
         } else {
             self.startTime.value = nil;
         }

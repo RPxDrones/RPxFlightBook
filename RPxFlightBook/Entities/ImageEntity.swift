@@ -16,13 +16,13 @@ struct ImageEntity: Entity, Hashable {
 
     var format: ImageFormat
     var name: String?
-    private var data: NSData?
+    fileprivate var data: Data?
 
     init(named: String) {
         format = .png
         name = named
     }
-    init(data: NSData?, format: ImageFormat = .png) {
+    init(data: Data?, format: ImageFormat = .png) {
         self.data = data
         self.format = format
     }

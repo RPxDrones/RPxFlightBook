@@ -15,8 +15,8 @@ class FlightBookRecord: Entity, Hashable {
     }
 
     var id = ""
-    var duration: NSTimeInterval
-    var startTime: NSDate
+    var duration: TimeInterval
+    var startTime: Date
     var battery: Battery
     var model: RCModel
 
