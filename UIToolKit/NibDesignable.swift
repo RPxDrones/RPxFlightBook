@@ -51,7 +51,7 @@ open class NibDesignable: UIView {
         bundle = Bundle(for: self.classForCoder)
         let nibName = self.nibName()
         let xib = bundle.loadNibNamed(nibName, owner: self, options: nil)
-        return xib[0] as! UIView
+        return xib![0] as! UIView
     }
 
     /**

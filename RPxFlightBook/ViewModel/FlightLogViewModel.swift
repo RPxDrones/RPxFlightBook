@@ -1,6 +1,6 @@
 import Foundation
+import ReactiveSwift
 import ReactiveCocoa
-import Rex
 
 class FlightLogViewModel {
 
@@ -18,12 +18,12 @@ class FlightLogViewModel {
     init() {
         self.flightBookDataStore = GlobalDataStore.flightBook!
 
-        self.flightBookDataStore.fetch(offset: 0, count: 10).startWithNext {
+        self.flightBookDataStore.fetch(offset: 0, count: 10).startWithResult {
             records in
-            self.records.value = records
+            self.records.value = records.value!
 
             var newEntries = [FlightLogEntryViewModel]()
-            for record in records {
+            for record in records.value! {
                 newEntries += [FlightLogEntryViewModel(record: record)]
             }
             self.logEntries.value = newEntries
@@ -42,7 +42,7 @@ class FlightLogViewModel {
             _ in
             return SignalProducer.empty
             .on(event: { print($0) })
-            .delay(2.0, onScheduler: ReactiveCocoa.QueueScheduler.mainQueueScheduler)
+            .delay(2.0, on: QueueScheduler.main)
             .on(event: { print($0) })
         }
 

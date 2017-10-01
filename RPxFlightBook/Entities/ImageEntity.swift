@@ -3,7 +3,7 @@
 // Copyright (c) 2016 RPxCopter Team. All rights reserved.
 //
 
-import Foundation
+import UIKit
 
 enum ImageFormat {
     case png

@@ -4,31 +4,29 @@
 //
 
 import UIKit
-import Rex
+import ReactiveCocoa
+import ReactiveSwift
 import ReactiveCocoa
 
-extension UIView {
+extension Reactive where Base: UIView {
     /// Wraps and negates view's `hidden` value in a bindable property.
-    public var rex_visible: MutableProperty<Bool> {
-        return associatedProperty(self, key: &visible, initial: { !$0.hidden }, setter: { $0.hidden = !$1 })
+    public var isVisible: BindingTarget<Bool> {
+        return makeBindingTarget { $0.isHidden = !$1 }
     }
-
-    public var rex_visibleAnimated: MutableProperty<Bool> {
-        return associatedProperty(self, key: &visibleAnimated, initial: { !$0.hidden }, setter: { $0.rex_setVisibleAnimated($1) })
+    
+    public var isHiddenAnimated: BindingTarget<Bool> {
+        return makeBindingTarget { self.setVisibleAnimated(view: $0, visible: !$1) }
     }
-
-    public var rex_hiddenAnimated: MutableProperty<Bool> {
-        return associatedProperty(self, key: &hiddenAnimated, initial: { $0.hidden }, setter: { $0.rex_setVisibleAnimated(!$1) })
+    
+    public var isVisibleAnimated: BindingTarget<Bool> {
+        return makeBindingTarget { self.setVisibleAnimated(view: $0, visible: $1) }
     }
-
-    fileprivate func rex_setVisibleAnimated(_ visible : Bool) {
+    
+    fileprivate func setVisibleAnimated(view: UIView, visible : Bool) {
         UIView.animate(withDuration: 0.3, animations: {
-            self.alpha = visible ? 1.0 : 0.0
-            self.isHidden = !visible;
-        }) 
+            view.alpha = visible ? 1.0 : 0.0
+            view.isHidden = !visible;
+        })
     }
 }
 
-private var hiddenAnimated: UInt8 = 0
-private var visibleAnimated: UInt8 = 0
-private var visible: UInt8 = 0

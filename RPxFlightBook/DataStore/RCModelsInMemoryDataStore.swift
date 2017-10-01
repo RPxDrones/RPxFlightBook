@@ -4,7 +4,7 @@
 //
 
 import Foundation
-import ReactiveCocoa
+import ReactiveSwift
 
 class RCModelsInMemoryDataStore: InMemoryDataStore<RCModel> {
 

@@ -16,17 +16,17 @@ class QuickSelectionCollectionViewDataSource: NSObject, UICollectionViewDataSour
         self.collectionView.register(nibWithCellNamed: "QuickSelectCell")
         self.collectionView.register(nibWithCellNamed: "QuickSelectAddNewCell")
 
-        presenter.items.producer.startWithNext({
+        presenter.items.producer.startWithResult {
             newItems in
             self.collectionView.reloadData()
-            let newItem = NSIndexPath(forItem: newItems.count - 1, inSection: 0)
-            self.collectionView.scrollToItemAtIndexPath(newItem,
-                    atScrollPosition: [.CenteredHorizontally],
+            let newItem = IndexPath(item: newItems.value!.count - 1, section: 0)
+            self.collectionView.scrollToItem(at: newItem,
+                    at: [.centeredHorizontally],
                     animated: false)
-        })
+        }
     }
 
-    func collectionView(_ collectionView: UICollectionView!, didSelectItemAtIndexPath indexPath: IndexPath!) {
+    func collectionView(_ collectionView: UICollectionView, didSelectItemAtIndexPath indexPath: IndexPath) {
         print("selected item \(indexPath)")
 
         if indexPath.row == self.presenter.items.value.count {
@@ -36,11 +36,11 @@ class QuickSelectionCollectionViewDataSource: NSObject, UICollectionViewDataSour
         }
     }
 
-    func collectionView(_ collectionView: UICollectionView!, numberOfItemsInSection section: Int) -> Int {
+    func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int {
         return self.presenter.items.value.count + 1
     }
 
-    func collectionView(_ collectionView: UICollectionView!, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
+    func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
         if indexPath.row < self.presenter.items.value.count {
             let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "QuickSelectCell", for: indexPath) as! QuickSelectionCollectionViewCell
 

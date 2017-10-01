@@ -4,7 +4,7 @@
 //
 
 import Foundation
-import ReactiveCocoa
+import ReactiveSwift
 
 class ImagesInMemoryDataStore: InMemoryDataStore<ImageEntity> {
 

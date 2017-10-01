@@ -4,7 +4,7 @@
 //
 
 import Foundation
-import ReactiveCocoa
+import ReactiveSwift
 import Result
 
 //protocol InMemoryDataStore: EntityDataStore {
@@ -20,8 +20,8 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         return SignalProducer {
             observer, _ in
 
-            if let index = UInt(id) where index < UInt(self.entries.value.count) {
-                observer.sendNext(self.entries.value[Int(index)])
+            if let index = UInt(id), index < UInt(self.entries.value.count) {
+                observer.send(value: self.entries.value[Int(index)])
             } else {
 //                observer.sendFailed(NSError())
             }
@@ -37,7 +37,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
             let intOffset = Int(offset)
             if intOffset < self.entries.value.count {
                 let lastIndex = min(intOffset + Int(count), self.entries.value.count)
-                observer.sendNext(Array(self.entries.value[intOffset ..< lastIndex]))
+                observer.send(value: Array(self.entries.value[intOffset ..< lastIndex]))
             } else {
 //                observer.sendFailed(NSError())
             }
@@ -50,7 +50,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         return SignalProducer {
             observer, _ in
 
-            observer.sendNext(false)
+            observer.send(value: false)
             observer.sendCompleted()
         }
     }
@@ -65,7 +65,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
             record.id = newRecords.count.description
             self.entries.value = newRecords
 
-            observer.sendNext(record)
+            observer.send(value: record)
             observer.sendCompleted()
         }
     }
@@ -74,12 +74,11 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         return SignalProducer {
             observer, _ in
 
-            if let index = Int(id)
-            where index < self.entries.value.count {
-                self.entries.value.removeAtIndex(index)
-                observer.sendNext(true)
+            if let index = Int(id), index < self.entries.value.count {
+                self.entries.value.remove(at: index)
+                observer.send(value: true)
             } else {
-                observer.sendNext(false)
+                observer.send(value: false)
             }
 
             observer.sendCompleted()
@@ -87,7 +86,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
     }
 
     func assignIds() {
-        for var (index, entity) in self.entries.value.enumerate() {
+        for var (index, entity) in self.entries.value.enumerated() {
             entity.id = index.description
         }
     }

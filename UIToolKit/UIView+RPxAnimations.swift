@@ -9,7 +9,7 @@ extension UIView {
     @nonobjc static let defaultAnimationDuration: TimeInterval = 0.25
     @nonobjc static let fadeAnimationDuration: TimeInterval = 0.2
 
-    class func rpx_animateWithDefaultDuration(_ animations: (Void) -> Void) {
+    class func rpx_animateWithDefaultDuration(_ animations: @escaping () -> Void) {
         UIView.animate(withDuration: UIView.defaultAnimationDuration, animations: animations)
     }
 

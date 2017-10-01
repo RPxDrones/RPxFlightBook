@@ -5,12 +5,10 @@
 
 import Foundation
 
-import ImagePickerSheetController
-import ImagePicker
 import Photos
 
 class NewThingTableViewController: UITableViewController,
-        ImagePickerDelegate,
+//        ImagePickerDelegate,
         UIImagePickerControllerDelegate,
         UINavigationControllerDelegate {
     @IBOutlet weak var imageButton: UIButton!
@@ -50,6 +48,7 @@ class NewThingTableViewController: UITableViewController,
         return 44.0
     }
 
+#if ImagePickerController
     @IBAction func selectPhoto() {
         let controller = ImagePickerSheetController(mediaType: .Image)
         controller.maximumSelection = 1
@@ -129,6 +128,7 @@ class NewThingTableViewController: UITableViewController,
     fileprivate func imagePickerControllerDidCancel(_ picker: UIImagePickerController!) {
         picker.dismiss(animated: true, completion: nil)
     }
+#endif
 
     @IBAction fileprivate func save() {
         self.name = self.nameText.text ?? ""

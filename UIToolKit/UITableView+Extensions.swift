@@ -3,7 +3,7 @@
 // Copyright (c) 2016 RPxCopter Team. All rights reserved.
 //
 
-import Foundation
+import UIKit
 
 extension UITableView {
     @IBInspectable var addFakeFooter: Bool {

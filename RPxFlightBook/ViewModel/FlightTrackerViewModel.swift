@@ -1,8 +1,8 @@
 import Foundation
 
-import ReactiveCocoa
+import ReactiveSwift
 import Result
-import Rex
+import ReactiveCocoa
 
 class FlightTrackerViewModel {
     var stopwatch = Stopwatch()

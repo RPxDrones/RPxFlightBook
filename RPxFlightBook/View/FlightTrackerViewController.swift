@@ -4,8 +4,8 @@
 //
 
 import UIKit
+import ReactiveSwift
 import ReactiveCocoa
-import Rex
 import UIToolKit
 
 class FlightTrackerViewController: UIViewController {
@@ -31,17 +31,17 @@ class FlightTrackerViewController: UIViewController {
         self.batteryQuickSelection.isHidden = true
         self.quickSelectionSeparator.isHidden = true
 
-        self.timeLabel.rex_text <~ self.viewModel.currentTime
-        self.pauseTimerButton.rex_title <~ self.viewModel.pauseResumeTitle
-        self.startSaveButton.rex_title <~ self.viewModel.startStopTitle
+        self.timeLabel.reactive.text <~ self.viewModel.currentTime
+        self.pauseTimerButton.reactive.title <~ self.viewModel.pauseResumeTitle
+        self.startSaveButton.reactive.title <~ self.viewModel.startStopTitle
 
-        self.topControlsArea.rex_visibleAnimated <~ self.viewModel.hasDataToSave
+        self.topControlsArea.reactive.isVisibleAnimated <~ self.viewModel.hasDataToSave
 
-        self.startSaveButton.rex_pressed.value = CocoaAction(self.viewModel.startOrSaveAction, input: Void())
-        self.pauseTimerButton.rex_pressed.value = CocoaAction(self.viewModel.pauseOrResumeAction, input: Void())
-        self.resetTimerButton.rex_pressed.value = CocoaAction(self.viewModel.resetAction, input: Void())
+        self.startSaveButton.reactive.pressed = CocoaAction(self.viewModel.startOrSaveAction, input: Void())
+        self.pauseTimerButton.reactive.pressed = CocoaAction(self.viewModel.pauseOrResumeAction, input: Void())
+        self.resetTimerButton.reactive.pressed = CocoaAction(self.viewModel.resetAction, input: Void())
 
-        let endEditingTap = UITapGestureRecognizer(target: self, action: "handleTap:")
+        let endEditingTap = UITapGestureRecognizer(target: self, action: #selector(handleTap))
         endEditingTap.cancelsTouchesInView = false
         self.view.addGestureRecognizer(endEditingTap)
 

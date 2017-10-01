@@ -6,6 +6,4 @@
 #ifndef RPxFlightBook_Bridging_Header_h
 #define RPxFlightBook_Bridging_Header_h
 
-#import <Lookback/Lookback.h>
-
 #endif /* RPxFlightBook_Bridging_Header_h */

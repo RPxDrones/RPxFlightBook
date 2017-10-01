@@ -14,9 +14,9 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "7C01FE141D7AA6FF00EC3BFD"
-               BuildableName = "RPxFlightBook-watch.app"
-               BlueprintName = "RPxFlightBook-watch"
+               BlueprintIdentifier = "7C35ABC61BB681CF007F136A"
+               BuildableName = "RPxFlightBook.app"
+               BlueprintName = "RPxFlightBook"
                ReferencedContainer = "container:RPxFlightBook.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -80,6 +80,15 @@
       debugServiceExtension = "internal"
       allowLocationSimulation = "YES"
       launchAutomaticallySubstyle = "32">
+      <BuildableProductRunnable>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "7C35ABC61BB681CF007F136A"
+            BuildableName = "RPxFlightBook.app"
+            BlueprintName = "RPxFlightBook"
+            ReferencedContainer = "container:RPxFlightBook.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
       <RemoteRunnable
          runnableDebuggingMode = "2"
          BundleIdentifier = "com.apple.carousel"

@@ -4,9 +4,8 @@
 //
 
 import Foundation
-import BlocksKit
+import ReactiveSwift
 import ReactiveCocoa
-import Rex
 
 internal struct Stopwatch {
     fileprivate(set) internal var startTime = MutableProperty<Date?>(nil)
@@ -34,15 +33,16 @@ internal struct Stopwatch {
         self.startTime.value = Date();
         self.lastUpdate = self.startTime.value;
         self.running.value = true;
-        self.timer = Timer.bk_scheduleTimerWithTimeInterval(0.061, repeats:true ) { timer in
-            self.updateTimer();
+        
+        self.timer = Timer.scheduledTimer(withTimeInterval: 0.061, repeats: true) { timer in
+//            self.updateTimer()
         };
     }
 
     mutating func updateTimer() {
         if let lastUpdate = self.lastUpdate {
             let currentDate = Date();
-            self.timeElapsed.value += currentDate.timeIntervalSinceDate(lastUpdate);
+            self.timeElapsed.value += currentDate.timeIntervalSince(lastUpdate);
             self.lastUpdate = currentDate;
         }
     }

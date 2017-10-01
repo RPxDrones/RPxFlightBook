@@ -5,7 +5,7 @@
 
 import Foundation
 
-@noreturn public func notImplemented(_ file: StaticString = #file, line: UInt = #line){
+public func notImplemented(_ file: StaticString = #file, line: UInt = #line) -> Never {
     fatalError("Not implemented", file:file, line:line)
 }
 

@@ -5,7 +5,7 @@
 
 import Foundation
 
-import ReactiveCocoa
+import ReactiveSwift
 import Result
 
 

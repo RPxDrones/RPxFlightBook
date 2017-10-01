@@ -1,23 +1,4 @@
 PODS:
-  - BlocksKit (2.2.5):
-    - BlocksKit/All (= 2.2.5)
-  - BlocksKit/All (2.2.5):
-    - BlocksKit/Core
-    - BlocksKit/DynamicDelegate
-    - BlocksKit/MessageUI
-    - BlocksKit/QuickLook
-    - BlocksKit/UIKit
-  - BlocksKit/Core (2.2.5)
-  - BlocksKit/DynamicDelegate (2.2.5)
-  - BlocksKit/MessageUI (2.2.5):
-    - BlocksKit/Core
-    - BlocksKit/DynamicDelegate
-  - BlocksKit/QuickLook (2.2.5):
-    - BlocksKit/Core
-    - BlocksKit/DynamicDelegate
-  - BlocksKit/UIKit (2.2.5):
-    - BlocksKit/Core
-    - BlocksKit/DynamicDelegate
   - CocoaLumberjack/Default (3.1.0)
   - CocoaLumberjack/Swift (3.1.0):
     - CocoaLumberjack/Default
@@ -43,23 +24,18 @@ PODS:
   - GoogleToolboxForMac/Defines (2.1.1)
   - GoogleToolboxForMac/NSData+zlib (2.1.1):
     - GoogleToolboxForMac/Defines (= 2.1.1)
-  - ImagePicker (2.1.0)
-  - ImagePickerSheetController (0.9.3)
-  - Masonry (1.0.2)
-  - mopub-ios-sdk (4.13.0):
-    - mopub-ios-sdk/MoPubSDK (= 4.13.0)
-  - mopub-ios-sdk/MoPubSDK (4.13.0)
   - OCMock (3.4)
   - pop (1.0.9)
   - RDHCollectionViewGridLayout (1.2.5)
-  - ReactiveCocoa (5.0.1):
-    - ReactiveSwift (~> 1.1)
-  - ReactiveSwift (1.1.1):
+  - ReactiveCocoa (6.0.2):
+    - ReactiveSwift (~> 2.0)
+  - ReactiveSwift (2.0.1):
     - Result (~> 3.2)
-  - Result (3.2.1)
+  - Result (3.2.4)
   - SDWebImage (4.0.0):
     - SDWebImage/Core (= 4.0.0)
   - SDWebImage/Core (4.0.0)
+  - SnapKit (4.0.0)
   - StylingKit/Freestyle (0.4.2)
   - StylingKit/Main (0.4.2):
     - StylingKit/Freestyle
@@ -77,7 +53,6 @@ PODS:
   - VTAcknowledgementsViewController (1.2.1)
 
 DEPENDENCIES:
-  - BlocksKit (from `https://github.com/anton-matosov/BlocksKit.git`, branch `next`)
   - CocoaLumberjack/Swift
   - COSTouchVisualizer
   - Crashlytics
@@ -86,15 +61,13 @@ DEPENDENCIES:
   - FBDigitalFont (~> 0.0.4)
   - Firebase
   - Google-Mobile-Ads-SDK (~> 7.0)
-  - ImagePicker
-  - ImagePickerSheetController
-  - Masonry
-  - mopub-ios-sdk
   - OCMock
   - pop
   - RDHCollectionViewGridLayout
-  - ReactiveCocoa (~> 5)
+  - ReactiveCocoa (~> 6.0)
+  - ReactiveSwift (~> 2.0)
   - SDWebImage
+  - SnapKit
   - StylingKit/Main (from `./LibPods/StylingKit`)
   - StylingKitThemes (from `./LibPods/StylingKitThemes`)
   - TLIndexPathTools
@@ -104,21 +77,12 @@ DEPENDENCIES:
   - VTAcknowledgementsViewController
 
 EXTERNAL SOURCES:
-  BlocksKit:
-    :branch: next
-    :git: https://github.com/anton-matosov/BlocksKit.git
   StylingKit:
-    :path: "./LibPods/StylingKit"
+    :path: ./LibPods/StylingKit
   StylingKitThemes:
-    :path: "./LibPods/StylingKitThemes"
-
-CHECKOUT OPTIONS:
-  BlocksKit:
-    :commit: 024bfdafd7d379a3cb432b2a738adca9f23f19ff
-    :git: https://github.com/anton-matosov/BlocksKit.git
+    :path: ./LibPods/StylingKitThemes
 
 SPEC CHECKSUMS:
-  BlocksKit: 0c4933333a6e730c5af41128d0abb08e36a199a8
   CocoaLumberjack: 8311463ddf9ee86a06ef92a071dd656c89244500
   COSTouchVisualizer: a398089327a6c02897823614d7447ccc97198997
   Crashlytics: 79e236942ca1e7fc641df1feb9a275360a78ab6a
@@ -131,17 +95,14 @@ SPEC CHECKSUMS:
   FirebaseInstanceID: 2d0518b1378fe9d685ef40cbdd63d2fdc1125339
   Google-Mobile-Ads-SDK: d1bcdbd8347a105a687345b8511701172a5074e9
   GoogleToolboxForMac: 8e329f1b599f2512c6b10676d45736bcc2cbbeb0
-  ImagePicker: c0dd40026df3039ddd4b6f61433a96224d56d63b
-  ImagePickerSheetController: 4789b06940e299431455c61be77fda440883c36c
-  Masonry: 7c429b56da9d4ee0bbb3ed77a5ea710d6a5df39e
-  mopub-ios-sdk: ec6549145c29ea0b11d16e5db634a4d440ed11ed
   OCMock: 35ae71d6a8fcc1b59434d561d1520b9dd4f15765
   pop: f667631a5108a2e60d9e8797c9b32ddaf2080bce
   RDHCollectionViewGridLayout: 4b4229212ed8c136aa70101d92ecd43742ca62b6
-  ReactiveCocoa: f577006aa6c7b0b08020109ebaae3b77ada00adc
-  ReactiveSwift: 2489549e3231a6ff68ec99f3d320bb264f10ba0a
-  Result: 2453a22e5c5b11c0c3a478736e82cd02f763b781
+  ReactiveCocoa: 9dcbd8275374f35a6e5fcce01a93b860a7b92c44
+  ReactiveSwift: 60a29ff35988a964fd2bb759755cb6594de523fc
+  Result: d2d07204ce72856f1fd9130bbe42c35a7b0fea10
   SDWebImage: 76a6348bdc74eb5a55dd08a091ef298e56b55e41
+  SnapKit: a42d492c16e80209130a3379f73596c3454b7694
   StylingKit: cb4f82b8a34c5ccd83ffdba7d7fbc926d64f3ead
   StylingKitThemes: aa44797406ab67bd8a765265731d37363d40554a
   TLIndexPathTools: 956bf0686bcd5e7dc8e2c408d28e7a312ec268a1
@@ -150,6 +111,6 @@ SPEC CHECKSUMS:
   UITextView+Placeholder: 77680995fcdd07c3f52ec92fe1150874a2ac89ff
   VTAcknowledgementsViewController: e1de80f2c0ce31cc7e1c6f1c8aaeec2770371f09
 
-PODFILE CHECKSUM: b10ba0851a751eb898fff8d0074b181ce9f70d8d
+PODFILE CHECKSUM: 933f54eaba582a8bdf8b7e88b79799c2c706cfe0
 
-COCOAPODS: 1.2.0
+COCOAPODS: 1.4.0.beta.1

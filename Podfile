@@ -1,22 +1,25 @@
-
-ios_version = '9.0'
-
 inhibit_all_warnings!
 use_frameworks!
 
-def toolkit_common
-  pod 'Masonry'
-  pod 'CocoaLumberjack/Swift'
-  pod 'BlocksKit', :git => "https://github.com/anton-matosov/BlocksKit.git", :branch => 'next'
+def ios_platform_config
+  platform :ios, '11.0'
+end
 
-  pod 'ReactiveCocoa', "~> 5"
-  # pod 'Rex'
+def toolkit_common
+  pod 'SnapKit'
+  pod 'CocoaLumberjack/Swift'
+  # pod 'BlocksKit', :git => "https://github.com/anton-matosov/BlocksKit.git", :branch => 'next'
+
+  pod 'ReactiveCocoa', "~> 6.0"
+  pod 'ReactiveSwift', "~> 2.0"
 
   pod 'StylingKit/Main', :path => "./LibPods/StylingKit"
   pod 'StylingKitThemes', :path => "./LibPods/StylingKitThemes"
 end
 
 target 'RPxFlightBook' do
+  ios_platform_config
+
   toolkit_common
 
   pod 'UITextView+Placeholder'
@@ -42,23 +45,24 @@ target 'RPxFlightBook' do
 
   pod 'Fabric'
   pod 'Crashlytics'
-  pod 'mopub-ios-sdk'
+  # pod 'mopub-ios-sdk'
 
   pod 'VTAcknowledgementsViewController'
 
   pod 'TPKeyboardAvoiding'
 
-  pod 'ImagePicker'
-  pod "ImagePickerSheetController"
+  # pod 'ImagePicker'
+  # pod "ImagePickerSheetController"
 end
 
 target 'UIToolKit' do
-  platform :ios, ios_version
+  ios_platform_config
+  
   toolkit_common
 end
 
 target 'UtilsKit' do
-  platform :ios, ios_version
+  ios_platform_config
 end
 
 def common_test
@@ -67,23 +71,23 @@ def common_test
 end
 
 target 'UIToolKitTests' do
-  platform :ios, ios_version
+  ios_platform_config
   toolkit_common
   common_test
 end
 
 target 'UtilsKitTests' do
-  platform :ios, ios_version
+  ios_platform_config
   common_test
 end
 
 target 'RPxFlightBookTests' do
-  platform :ios, ios_version
+  ios_platform_config
   common_test
 end
 
 target 'RPxFlightBookUITests' do
-  platform :ios, ios_version
+  ios_platform_config
   common_test
 end
 

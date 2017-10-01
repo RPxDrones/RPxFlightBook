@@ -21,15 +21,15 @@ class FlightBookCell: UICollectionViewCell {
 
 
     @IBAction func favoriteTapped(_ sender: AnyObject) {
-        self.favorite.selected = !self.favorite.selected
+        self.favorite.isSelected = !self.favorite.isSelected
     }
 
     @available(iOS 8.0, *)
-    override func preferredLayoutAttributesFittingAttributes(_ layoutAttributes: UICollectionViewLayoutAttributes) -> UICollectionViewLayoutAttributes {
-        let attributes = super.preferredLayoutAttributesFittingAttributes(layoutAttributes)
+    override func preferredLayoutAttributesFitting(_ layoutAttributes: UICollectionViewLayoutAttributes) -> UICollectionViewLayoutAttributes {
+        let attributes = super.preferredLayoutAttributesFitting(layoutAttributes)
 
         let fittingSize = CGSize(width: layoutAttributes.size.width, height: 10000)
-        attributes.size = self.contentView.systemLayoutSizeFittingSize(fittingSize,
+        attributes.size = self.contentView.systemLayoutSizeFitting(fittingSize,
                 withHorizontalFittingPriority: UILayoutPriorityRequired,
                 verticalFittingPriority: UILayoutPriorityFittingSizeLevel);
 

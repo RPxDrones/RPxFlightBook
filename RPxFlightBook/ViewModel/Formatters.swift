@@ -30,8 +30,8 @@ class Formatters {
     }()
 
     lazy var calendar : Calendar = {
-        let calendar = (Calendar.autoupdatingCurrent as NSCalendar).copy() as! Calendar
-        calendar.timeZone = TimeZone(secondsFromGMT:0)
+        var calendar = (Calendar.autoupdatingCurrent as NSCalendar).copy() as! Calendar
+        calendar.timeZone = TimeZone(secondsFromGMT:0)!
         return calendar
     }()
 
@@ -51,8 +51,8 @@ class Formatters {
         return formatter.string(from: duration)
     }
 
-    func formatDuration(_ numberDuration: NSNumber?) -> String {
-        return self.formatDuration(numberDuration?.doubleValue)
+    func formatDuration(_ numberDuration: NSNumber) -> String {
+        return self.formatDuration(numberDuration.doubleValue)
     }
 
     func formatDuration(_ timeInterval: TimeInterval) -> String {

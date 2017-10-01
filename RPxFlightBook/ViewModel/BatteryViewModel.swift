@@ -1,4 +1,4 @@
-import ReactiveCocoa
+import ReactiveSwift
 
 class BatteryViewModel {
     var canStart = MutableProperty(false)

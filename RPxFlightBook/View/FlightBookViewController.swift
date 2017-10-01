@@ -4,13 +4,13 @@
 //
 
 import UIKit
+import ReactiveSwift
 import ReactiveCocoa
-import Rex
 import UIToolKit
 import UtilsKit
 
 
-postfix func --> <P: PropertyType>(property: P) -> P.Value {
+postfix func --> <P: PropertyProtocol>(property: P) -> P.Value {
     return property.value
 }
 
@@ -25,7 +25,7 @@ class FlightBookViewController: UICollectionViewController {
         self.flowLayout.itemSize.width = self.view.frame.width;
         self.flowLayout.estimatedItemSize = self.flowLayout.itemSize
 
-        self.flightBook.records.producer.skip(1).startWithNext {
+        self.flightBook.records.producer.skip(first:1).startWithResult {
             _ in
             self.collectionView?.reloadData()
         }

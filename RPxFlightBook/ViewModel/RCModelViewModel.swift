@@ -1,5 +1,5 @@
 
-import ReactiveCocoa
+import ReactiveSwift
 
 class RCModelViewModel {
     var canStart = MutableProperty(false)

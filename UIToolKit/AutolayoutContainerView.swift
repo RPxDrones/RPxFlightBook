@@ -4,16 +4,15 @@
 //
 
 import UIKit
-import Masonry
+import SnapKit
 
 open class AutolayoutContainerView: UIView {
 
     open override func addSubview(_ subview: UIView) {
         super.addSubview(subview)
 
-        subview.mas_makeConstraints {
-            make in
-            make.edges.equalTo()(self)
+        subview.snp.makeConstraints { make in
+            make.edges.equalTo(self)
         }
     }
 }

@@ -4,7 +4,7 @@
 //
 
 import Foundation
-import ReactiveCocoa
+import ReactiveSwift
 
 protocol QuickSelectionItem {
     var image: UIImage? { get }

@@ -4,8 +4,7 @@
 //
 
 import UIKit
-import BlocksKit
-import Rex
+import ReactiveSwift
 import ReactiveCocoa
 
 @IBDesignable
@@ -58,17 +57,19 @@ open class LabelEditor: NibDesignable, UITextFieldDelegate {
         self.textInput.delegate = self
         self.textInput.font = self.label.font
 
-        let tapGesture = UITapGestureRecognizer.bk_recognizerWithHandler {
+        let tapGesture = UITapGestureRecognizer()
+        tapGesture.numberOfTapsRequired = 1
+        tapGesture.numberOfTouchesRequired = 1
+        
+        tapGesture.reactive.stateChanged.observeValues {
             _ in
-
+            
             self.label.rpx_fadeOut()
             self.textInput.rpx_fadeIn() {
                 self.textInput.becomeFirstResponder()
             }
         }
-
-        tapGesture.numberOfTapsRequired = 1
-        tapGesture.numberOfTouchesRequired = 1
+        
         self.label.addGestureRecognizer(tapGesture)
     }
 

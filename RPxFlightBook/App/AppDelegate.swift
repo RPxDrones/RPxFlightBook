@@ -4,10 +4,9 @@
 //
 
 import UIKit
-import MagicalRecord
+//import MagicalRecord
 import Fabric
 import Crashlytics
-import mopub_ios_sdk
 import StylingKit
 import Firebase
 
@@ -20,18 +19,18 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
 #if DEBUG
-        Fabric.with([MoPub.self])
+        Fabric.with([])
 #else
-        Fabric.with([Crashlytics.self, MoPub.self]) // start crash tracking at first instance
+        Fabric.with([Crashlytics.self]) // start crash tracking at first instance
 #endif
         self.setupStyling()
 
         print("Home director: {}", NSHomeDirectory())
-        MagicalRecord.setupCoreDataStackWithAutoMigratingSqliteStoreNamed("RPxFlightBookModel")
+//        MagicalRecord.setupCoreDataStackWithAutoMigratingSqliteStoreNamed("RPxFlightBookModel")
 
-        Lookback.setupWithAppToken("G9bxjqRtxzebdAMtB")
-        Lookback.sharedLookback().shakeToRecord = true
-        Lookback.sharedLookback().feedbackBubbleVisible = false
+//        Lookback.setupWithAppToken("G9bxjqRtxzebdAMtB")
+//        Lookback.sharedLookback().shakeToRecord = true
+//        Lookback.sharedLookback().feedbackBubbleVisible = false
 
         FIRApp.configure()
 
@@ -45,7 +44,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     }
 
     fileprivate func setupStyling() {
-        StylingKit.sharedKit().startStyling();
+        StylingKit.shared().startStyling();
     }
 
     fileprivate func setupInjections() {
