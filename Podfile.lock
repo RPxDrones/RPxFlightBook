@@ -26,6 +26,7 @@ PODS:
   - GoogleToolboxForMac/Defines (2.1.1)
   - GoogleToolboxForMac/NSData+zlib (2.1.1):
     - GoogleToolboxForMac/Defines (= 2.1.1)
+  - ImagePicker (2.1.1)
   - nanopb (0.3.8):
     - nanopb/decode (= 0.3.8)
     - nanopb/encode (= 0.3.8)
@@ -69,6 +70,7 @@ DEPENDENCIES:
   - FBDigitalFont (~> 0.0.4)
   - Firebase
   - Google-Mobile-Ads-SDK (~> 7.0)
+  - ImagePicker
   - OCMock
   - pop
   - RDHCollectionViewGridLayout
@@ -104,6 +106,7 @@ SPEC CHECKSUMS:
   FirebaseInstanceID: a4fc702b5a026f7322964376047f1a3f1f7cc6ff
   Google-Mobile-Ads-SDK: ed8004a7265b424568dc84f3d2bbe3ea3fff958f
   GoogleToolboxForMac: 8e329f1b599f2512c6b10676d45736bcc2cbbeb0
+  ImagePicker: fe4c699abb56ff03994fa98d8b02e3883ee118be
   nanopb: 5601e6bca2dbf1ed831b519092ec110f66982ca3
   OCMock: 35ae71d6a8fcc1b59434d561d1520b9dd4f15765
   pop: 82ca6b068ce9278fd350fd9dd09482a0ce9492e6
@@ -122,6 +125,6 @@ SPEC CHECKSUMS:
   UITextView+Placeholder: 77680995fcdd07c3f52ec92fe1150874a2ac89ff
   VTAcknowledgementsViewController: 0bc8149be64f0d5b7f398e146353af8fde04b313
 
-PODFILE CHECKSUM: 43c88cfdf782cf7f7b014e164d06fff00f3aaa07
+PODFILE CHECKSUM: f9a59f1fe70ee41f87803bf631b6039fbb53d485
 
 COCOAPODS: 1.4.0.beta.1

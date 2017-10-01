@@ -52,7 +52,7 @@ target 'RPxFlightBook' do
 
   pod 'TPKeyboardAvoiding'
 
-  # pod 'ImagePicker'
+  pod 'ImagePicker'
   # pod "ImagePickerSheetController"
 end
 
