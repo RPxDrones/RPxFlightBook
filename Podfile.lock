@@ -1,41 +1,48 @@
 PODS:
-  - CocoaLumberjack/Default (3.1.0)
-  - CocoaLumberjack/Swift (3.1.0):
+  - CocoaLumberjack/Default (3.2.1)
+  - CocoaLumberjack/Swift (3.2.1):
     - CocoaLumberjack/Default
   - COSTouchVisualizer (1.0.6)
-  - Crashlytics (3.8.4):
+  - Crashlytics (3.8.6):
     - Fabric (~> 1.6.3)
-  - Expecta (1.0.5)
-  - Fabric (1.6.11)
+  - Expecta (1.0.6)
+  - Fabric (1.6.13)
   - FBDigitalFont (0.0.4)
-  - Firebase (3.15.0):
-    - Firebase/Core (= 3.15.0)
-  - Firebase/Core (3.15.0):
-    - FirebaseAnalytics (= 3.7.0)
-    - FirebaseCore (= 3.5.2)
-  - FirebaseAnalytics (3.7.0):
-    - FirebaseCore (~> 3.5)
-    - FirebaseInstanceID (~> 1.0)
+  - Firebase (4.2.0):
+    - Firebase/Core (= 4.2.0)
+  - Firebase/Core (4.2.0):
+    - FirebaseAnalytics (= 4.0.3)
+    - FirebaseCore (= 4.0.7)
+  - FirebaseAnalytics (4.0.3):
+    - FirebaseCore (~> 4.0)
+    - FirebaseInstanceID (~> 2.0)
     - GoogleToolboxForMac/NSData+zlib (~> 2.1)
-  - FirebaseCore (3.5.2):
+    - nanopb (~> 0.3)
+  - FirebaseCore (4.0.7):
     - GoogleToolboxForMac/NSData+zlib (~> 2.1)
-  - FirebaseInstanceID (1.0.9)
-  - Google-Mobile-Ads-SDK (7.19.0)
+    - nanopb (~> 0.3)
+  - FirebaseInstanceID (2.0.3)
+  - Google-Mobile-Ads-SDK (7.24.1)
   - GoogleToolboxForMac/Defines (2.1.1)
   - GoogleToolboxForMac/NSData+zlib (2.1.1):
     - GoogleToolboxForMac/Defines (= 2.1.1)
+  - nanopb (0.3.8):
+    - nanopb/decode (= 0.3.8)
+    - nanopb/encode (= 0.3.8)
+  - nanopb/decode (0.3.8)
+  - nanopb/encode (0.3.8)
   - OCMock (3.4)
-  - pop (1.0.9)
+  - pop (1.0.10)
   - RDHCollectionViewGridLayout (1.2.5)
   - ReactiveCocoa (6.0.2):
     - ReactiveSwift (~> 2.0)
   - ReactiveSwift (2.0.1):
     - Result (~> 3.2)
   - Result (3.2.4)
-  - SDWebImage (4.0.0):
-    - SDWebImage/Core (= 4.0.0)
-  - SDWebImage/Core (4.0.0)
-  - SnapKit (4.0.0)
+  - SDWebImage (4.1.0):
+    - SDWebImage/Core (= 4.1.0)
+  - SDWebImage/Core (4.1.0)
+  - SnapKit (3.2.0)
   - StylingKit/Freestyle (0.4.2)
   - StylingKit/Main (0.4.2):
     - StylingKit/Freestyle
@@ -48,9 +55,9 @@ PODS:
   - StylingKitThemes/Core/Scripts (0.1.3)
   - TLIndexPathTools (0.4.4)
   - TPKeyboardAvoiding (1.3.1)
-  - Tweaks (2.0.0)
+  - Tweaks (2.2.0)
   - UITextView+Placeholder (1.2.0)
-  - VTAcknowledgementsViewController (1.2.1)
+  - VTAcknowledgementsViewController (1.3)
 
 DEPENDENCIES:
   - CocoaLumberjack/Swift
@@ -67,7 +74,7 @@ DEPENDENCIES:
   - ReactiveCocoa (~> 6.0)
   - ReactiveSwift (~> 2.0)
   - SDWebImage
-  - SnapKit
+  - SnapKit (~> 3.0)
   - StylingKit/Main (from `./LibPods/StylingKit`)
   - StylingKitThemes (from `./LibPods/StylingKitThemes`)
   - TLIndexPathTools
@@ -83,34 +90,35 @@ EXTERNAL SOURCES:
     :path: ./LibPods/StylingKitThemes
 
 SPEC CHECKSUMS:
-  CocoaLumberjack: 8311463ddf9ee86a06ef92a071dd656c89244500
+  CocoaLumberjack: 2800c03334042fe80589423c8d80e582dcaec482
   COSTouchVisualizer: a398089327a6c02897823614d7447ccc97198997
-  Crashlytics: 79e236942ca1e7fc641df1feb9a275360a78ab6a
-  Expecta: e1c022fcd33910b6be89c291d2775b3fe27a89fe
-  Fabric: 5911403591946b8228ab1c51d98f1d7137e863c6
+  Crashlytics: 95d05f4e4c19a771250c4bd9ce344d996de32bbf
+  Expecta: 3b6bd90a64b9a1dcb0b70aa0e10a7f8f631667d5
+  Fabric: 2fb5676bc811af011a04513451f463dac6803206
   FBDigitalFont: 20a6c7d54b1302aa77facca9cd6be2bc4e3342d4
-  Firebase: 2b1cdfba1cda8589f32904a697cc753322bff9d8
-  FirebaseAnalytics: 0d1b7d81d5021155be37702a94ba1ec16d45365d
-  FirebaseCore: a024587e43778508700af8c6b1209f7c4516ba02
-  FirebaseInstanceID: 2d0518b1378fe9d685ef40cbdd63d2fdc1125339
-  Google-Mobile-Ads-SDK: d1bcdbd8347a105a687345b8511701172a5074e9
+  Firebase: 9548cae14d69718add12d75a5b312893f7ef89c7
+  FirebaseAnalytics: 76f754d37ca5b04f36856729b6af3ca0152d1069
+  FirebaseCore: 9a6cc1e3eaf75905390f9220596ad4fd8f92faee
+  FirebaseInstanceID: a4fc702b5a026f7322964376047f1a3f1f7cc6ff
+  Google-Mobile-Ads-SDK: ed8004a7265b424568dc84f3d2bbe3ea3fff958f
   GoogleToolboxForMac: 8e329f1b599f2512c6b10676d45736bcc2cbbeb0
+  nanopb: 5601e6bca2dbf1ed831b519092ec110f66982ca3
   OCMock: 35ae71d6a8fcc1b59434d561d1520b9dd4f15765
-  pop: f667631a5108a2e60d9e8797c9b32ddaf2080bce
+  pop: 82ca6b068ce9278fd350fd9dd09482a0ce9492e6
   RDHCollectionViewGridLayout: 4b4229212ed8c136aa70101d92ecd43742ca62b6
   ReactiveCocoa: 9dcbd8275374f35a6e5fcce01a93b860a7b92c44
   ReactiveSwift: 60a29ff35988a964fd2bb759755cb6594de523fc
   Result: d2d07204ce72856f1fd9130bbe42c35a7b0fea10
-  SDWebImage: 76a6348bdc74eb5a55dd08a091ef298e56b55e41
-  SnapKit: a42d492c16e80209130a3379f73596c3454b7694
+  SDWebImage: 0e435c14e402a6730315a0fb79f95e68654d55a4
+  SnapKit: 1ca44df72cfa543218d177cb8aab029d10d86ea7
   StylingKit: cb4f82b8a34c5ccd83ffdba7d7fbc926d64f3ead
   StylingKitThemes: aa44797406ab67bd8a765265731d37363d40554a
   TLIndexPathTools: 956bf0686bcd5e7dc8e2c408d28e7a312ec268a1
   TPKeyboardAvoiding: 0d6af20e95e2850f4c621841225b59ec7d8dd852
-  Tweaks: 524fa47636cce3bf3a4d9156e980f10ae9480e81
+  Tweaks: 0c41be06d41b82a11f515c27711b65d343aa4af6
   UITextView+Placeholder: 77680995fcdd07c3f52ec92fe1150874a2ac89ff
-  VTAcknowledgementsViewController: e1de80f2c0ce31cc7e1c6f1c8aaeec2770371f09
+  VTAcknowledgementsViewController: 0bc8149be64f0d5b7f398e146353af8fde04b313
 
-PODFILE CHECKSUM: 933f54eaba582a8bdf8b7e88b79799c2c706cfe0
+PODFILE CHECKSUM: 27cd87be2f2a1bb8625c1adbf64508b4642971c9
 
 COCOAPODS: 1.4.0.beta.1

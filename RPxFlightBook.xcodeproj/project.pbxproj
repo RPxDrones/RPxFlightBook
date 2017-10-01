@@ -19,7 +19,6 @@
 		7C01FE2F1D7AA6FF00EC3BFD /* GlanceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C01FE2E1D7AA6FF00EC3BFD /* GlanceController.swift */; };
 		7C01FE311D7AA6FF00EC3BFD /* ComplicationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C01FE301D7AA6FF00EC3BFD /* ComplicationController.swift */; };
 		7C01FE331D7AA6FF00EC3BFD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C01FE321D7AA6FF00EC3BFD /* Assets.xcassets */; };
-		7C01FE371D7AA6FF00EC3BFD /* RPxFlightBook-watch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 7C01FE151D7AA6FF00EC3BFD /* RPxFlightBook-watch.app */; };
 		7C35ABD41BB681CF007F136A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C35ABD31BB681CF007F136A /* Assets.xcassets */; };
 		7C35ABE21BB681CF007F136A /* RPxFlightBookTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C35ABE11BB681CF007F136A /* RPxFlightBookTests.swift */; };
 		7C47896F1D6591D100AE1C32 /* QuickSelectAddNewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 7C47896D1D6591D100AE1C32 /* QuickSelectAddNewCell.xib */; };
@@ -191,7 +190,6 @@
 			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
 			dstSubfolderSpec = 16;
 			files = (
-				7C01FE371D7AA6FF00EC3BFD /* RPxFlightBook-watch.app in Embed Watch Content */,
 			);
 			name = "Embed Watch Content";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -1443,6 +1441,7 @@
 				"${BUILT_PRODUCTS_DIR}/Tweaks/Tweaks.framework",
 				"${BUILT_PRODUCTS_DIR}/UITextView+Placeholder/UITextView_Placeholder.framework",
 				"${BUILT_PRODUCTS_DIR}/VTAcknowledgementsViewController/VTAcknowledgementsViewController.framework",
+				"${BUILT_PRODUCTS_DIR}/nanopb/nanopb.framework",
 				"${BUILT_PRODUCTS_DIR}/pop/pop.framework",
 			);
 			name = "[CP] Embed Pods Frameworks";
@@ -1464,6 +1463,7 @@
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Tweaks.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/UITextView_Placeholder.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/VTAcknowledgementsViewController.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/nanopb.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/pop.framework",
 			);
 			runOnlyForDeploymentPostprocessing = 0;

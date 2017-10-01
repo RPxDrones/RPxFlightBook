@@ -6,7 +6,7 @@ def ios_platform_config
 end
 
 def toolkit_common
-  pod 'SnapKit'
+  pod 'SnapKit', "~> 3.0"
   pod 'CocoaLumberjack/Swift'
   # pod 'BlocksKit', :git => "https://github.com/anton-matosov/BlocksKit.git", :branch => 'next'
 
