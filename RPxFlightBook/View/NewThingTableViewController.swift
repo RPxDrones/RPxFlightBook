@@ -5,6 +5,7 @@
 
 import Foundation
 import ImagePicker
+import ImagePickerSheetController
 import Photos
 
 class NewThingTableViewController: UITableViewController,
@@ -48,9 +49,8 @@ class NewThingTableViewController: UITableViewController,
         return 44.0
     }
 
-#if ImagePickerController
     @IBAction func selectPhoto() {
-        let controller = ImagePickerSheetController(mediaType: .Image)
+        let controller = ImagePickerSheetController(mediaType: .image)
         controller.maximumSelection = 1
 
         controller.addAction(ImagePickerAction(title: NSLocalizedString("Photo Library", comment: "Action Title"),
@@ -60,13 +60,13 @@ class NewThingTableViewController: UITableViewController,
         }, secondaryHandler: {
             _ in
 
-            if let asset = controller.selectedImageAssets.first {
+            if let asset = controller.selectedAssets.first {
                 let option = PHImageRequestOptions()
-                option.synchronous = true
+                option.isSynchronous = true
 
-                PHImageManager.defaultManager().requestImageForAsset(asset,
+                PHImageManager.default().requestImage(for: asset,
                         targetSize: CGSize(width: 300.0, height: 300.0),
-                        contentMode: .AspectFill,
+                        contentMode: .aspectFill,
                         options: option) {
                     (selectedImage, info) -> Void in
 
@@ -81,14 +81,12 @@ class NewThingTableViewController: UITableViewController,
         }, secondaryHandler: {
             _ in
         }))
-        controller.addAction(ImagePickerAction(title: NSLocalizedString("Cancel", comment: "Action Title"), style: .Cancel, handler: {
+        controller.addAction(ImagePickerAction(title: NSLocalizedString("Cancel", comment: "Action Title"), style: .cancel, handler: {
             _ in
         }))
 
-        presentViewController(controller, animated: true, completion: nil)
+        present(controller, animated: true, completion: nil)
     }
-#endif
-
 
     fileprivate func selectFromPhotoLibrary() {
         let imagePicker = UIImagePickerController()

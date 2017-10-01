@@ -53,7 +53,7 @@ target 'RPxFlightBook' do
   pod 'TPKeyboardAvoiding'
 
   pod 'ImagePicker'
-  # pod "ImagePickerSheetController"
+  pod "ImagePickerSheetController", :git => "git@github.com:lbrndnr/ImagePickerSheetController.git", :branch => "swift3"
 end
 
 target 'UIToolKit' do

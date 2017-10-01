@@ -27,6 +27,7 @@ PODS:
   - GoogleToolboxForMac/NSData+zlib (2.1.1):
     - GoogleToolboxForMac/Defines (= 2.1.1)
   - ImagePicker (2.1.1)
+  - ImagePickerSheetController (0.9.3)
   - nanopb (0.3.8):
     - nanopb/decode (= 0.3.8)
     - nanopb/encode (= 0.3.8)
@@ -71,6 +72,7 @@ DEPENDENCIES:
   - Firebase
   - Google-Mobile-Ads-SDK (~> 7.0)
   - ImagePicker
+  - ImagePickerSheetController (from `git@github.com:lbrndnr/ImagePickerSheetController.git`, branch `swift3`)
   - OCMock
   - pop
   - RDHCollectionViewGridLayout
@@ -88,10 +90,18 @@ DEPENDENCIES:
   - VTAcknowledgementsViewController
 
 EXTERNAL SOURCES:
+  ImagePickerSheetController:
+    :branch: swift3
+    :git: git@github.com:lbrndnr/ImagePickerSheetController.git
   StylingKit:
     :path: ./LibPods/StylingKit
   StylingKitThemes:
     :path: ./LibPods/StylingKitThemes
+
+CHECKOUT OPTIONS:
+  ImagePickerSheetController:
+    :commit: e9b6c2ca937135335e9b5252a7792c94ce1497d4
+    :git: git@github.com:lbrndnr/ImagePickerSheetController.git
 
 SPEC CHECKSUMS:
   CocoaLumberjack: 2800c03334042fe80589423c8d80e582dcaec482
@@ -107,6 +117,7 @@ SPEC CHECKSUMS:
   Google-Mobile-Ads-SDK: ed8004a7265b424568dc84f3d2bbe3ea3fff958f
   GoogleToolboxForMac: 8e329f1b599f2512c6b10676d45736bcc2cbbeb0
   ImagePicker: fe4c699abb56ff03994fa98d8b02e3883ee118be
+  ImagePickerSheetController: 4789b06940e299431455c61be77fda440883c36c
   nanopb: 5601e6bca2dbf1ed831b519092ec110f66982ca3
   OCMock: 35ae71d6a8fcc1b59434d561d1520b9dd4f15765
   pop: 82ca6b068ce9278fd350fd9dd09482a0ce9492e6
@@ -125,6 +136,6 @@ SPEC CHECKSUMS:
   UITextView+Placeholder: 77680995fcdd07c3f52ec92fe1150874a2ac89ff
   VTAcknowledgementsViewController: 0bc8149be64f0d5b7f398e146353af8fde04b313
 
-PODFILE CHECKSUM: f9a59f1fe70ee41f87803bf631b6039fbb53d485
+PODFILE CHECKSUM: d862a8bcc357bbc4b96aa03acf01f9c8ccacbade
 
 COCOAPODS: 1.4.0.beta.1
