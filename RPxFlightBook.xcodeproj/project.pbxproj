@@ -1325,7 +1325,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "$SRCROOT/scripts/relink_appiconset";
+			shellScript = $SRCROOT/scripts/relink_appiconset;
 			showEnvVarsInLog = 0;
 		};
 		7C5DB9871BC1D19E00FF394F /* Compile default.css */ = {
@@ -1761,7 +1761,7 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				INFOPLIST_FILE = "RPxFlightBook-watch Extension/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxFlightBook.watchkitapp.watchkitextension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rpxcopter.RPxFlightBook.watchkitapp.watchkitextension;
 				PRODUCT_NAME = "${TARGET_NAME}";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
@@ -1779,7 +1779,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				INFOPLIST_FILE = "RPxFlightBook-watch Extension/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
-				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxFlightBook.watchkitapp.watchkitextension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rpxcopter.RPxFlightBook.watchkitapp.watchkitextension;
 				PRODUCT_NAME = "${TARGET_NAME}";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
@@ -1798,7 +1798,7 @@
 				EMBEDDED_CONTENT_CONTAINS_SWIFT = YES;
 				IBSC_MODULE = RPxFlightBook_watch_Extension;
 				INFOPLIST_FILE = "RPxFlightBook-watch/Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxFlightBook.watchkitapp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rpxcopter.RPxFlightBook.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
@@ -1817,7 +1817,7 @@
 				EMBEDDED_CONTENT_CONTAINS_SWIFT = YES;
 				IBSC_MODULE = RPxFlightBook_watch_Extension;
 				INFOPLIST_FILE = "RPxFlightBook-watch/Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = org.rpxcopter.RPxFlightBook.watchkitapp;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rpxcopter.RPxFlightBook.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
