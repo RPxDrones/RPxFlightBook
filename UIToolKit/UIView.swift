@@ -4,7 +4,7 @@
 //
 
 import UIKit
-import ReactiveCocoa
+
 import ReactiveSwift
 import ReactiveCocoa
 

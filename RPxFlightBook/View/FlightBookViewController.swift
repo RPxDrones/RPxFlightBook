@@ -9,11 +9,6 @@ import ReactiveCocoa
 import UIToolKit
 import UtilsKit
 
-
-postfix func --> <P: PropertyProtocol>(property: P) -> P.Value {
-    return property.value
-}
-
 class FlightBookViewController: UICollectionViewController {
 
     fileprivate lazy var flightBook = FlightLogViewModel()
@@ -40,7 +35,7 @@ class FlightBookViewController: UICollectionViewController {
     }
 
     override func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int {
-        return self.flightBook.records-->.count
+        return self.flightBook.records.value.count
     }
 
     override func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {

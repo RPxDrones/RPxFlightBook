@@ -9,4 +9,3 @@ public func notImplemented(_ file: StaticString = #file, line: UInt = #line) -> 
     fatalError("Not implemented", file:file, line:line)
 }
 
-postfix operator --> {}
