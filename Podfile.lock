@@ -53,6 +53,7 @@ PODS:
     - StylingKitThemes/Core/Scripts
   - StylingKitThemes/Core/Icons (0.1.3)
   - StylingKitThemes/Core/Scripts (0.1.3)
+  - SwiftyTimer (2.0.0)
   - TLIndexPathTools (0.4.4)
   - TPKeyboardAvoiding (1.3.1)
   - Tweaks (2.2.0)
@@ -77,6 +78,7 @@ DEPENDENCIES:
   - SnapKit (~> 3.0)
   - StylingKit/Main (from `./LibPods/StylingKit`)
   - StylingKitThemes (from `./LibPods/StylingKitThemes`)
+  - SwiftyTimer (~> 2.0)
   - TLIndexPathTools
   - TPKeyboardAvoiding
   - Tweaks
@@ -113,12 +115,13 @@ SPEC CHECKSUMS:
   SnapKit: 1ca44df72cfa543218d177cb8aab029d10d86ea7
   StylingKit: c7be8dbff3fd1ef3190cd86302412fbd852e2e66
   StylingKitThemes: aa44797406ab67bd8a765265731d37363d40554a
+  SwiftyTimer: 2efd74b060d69ad4f1496baf5bbedbe132125fcf
   TLIndexPathTools: 956bf0686bcd5e7dc8e2c408d28e7a312ec268a1
   TPKeyboardAvoiding: 0d6af20e95e2850f4c621841225b59ec7d8dd852
   Tweaks: 0c41be06d41b82a11f515c27711b65d343aa4af6
   UITextView+Placeholder: 77680995fcdd07c3f52ec92fe1150874a2ac89ff
   VTAcknowledgementsViewController: 0bc8149be64f0d5b7f398e146353af8fde04b313
 
-PODFILE CHECKSUM: 27cd87be2f2a1bb8625c1adbf64508b4642971c9
+PODFILE CHECKSUM: 43c88cfdf782cf7f7b014e164d06fff00f3aaa07
 
 COCOAPODS: 1.4.0.beta.1

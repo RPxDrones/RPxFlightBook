@@ -12,6 +12,7 @@ def toolkit_common
 
   pod 'ReactiveCocoa', "~> 6.0"
   pod 'ReactiveSwift', "~> 2.0"
+  pod 'SwiftyTimer', "~> 2.0"
 
   pod 'StylingKit/Main', :path => "./LibPods/StylingKit"
   pod 'StylingKitThemes', :path => "./LibPods/StylingKitThemes"
