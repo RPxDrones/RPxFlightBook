@@ -7,7 +7,7 @@ import Foundation
 import ReactiveSwift
 import ReactiveCocoa
 
-internal struct Stopwatch {
+internal class Stopwatch {
     fileprivate(set) internal var startTime = MutableProperty<Date?>(nil)
     fileprivate(set) internal var timeElapsed = MutableProperty<TimeInterval>(0)
     fileprivate(set) internal var running = MutableProperty(false)
@@ -21,7 +21,7 @@ internal struct Stopwatch {
         self.timeElapsed.value = timeElapsed
     }
 
-    mutating func startOrPause() {
+    func startOrPause() {
         if (self.running.value) {
             self.pause();
         } else {
@@ -29,17 +29,17 @@ internal struct Stopwatch {
         }
     }
 
-    mutating func start() {
+    func start() {
         self.startTime.value = Date();
         self.lastUpdate = self.startTime.value;
         self.running.value = true;
         
         self.timer = Timer.scheduledTimer(withTimeInterval: 0.061, repeats: true) { timer in
-//            self.updateTimer()
+            self.updateTimer()
         };
     }
 
-    mutating func updateTimer() {
+    func updateTimer() {
         if let lastUpdate = self.lastUpdate {
             let currentDate = Date();
             self.timeElapsed.value += currentDate.timeIntervalSince(lastUpdate);
@@ -47,7 +47,7 @@ internal struct Stopwatch {
         }
     }
 
-    mutating func pause() {
+    func pause() {
         if let timer = self.timer {
             timer.invalidate()
             self.timer = nil
@@ -56,7 +56,7 @@ internal struct Stopwatch {
         self.running.value = false
     }
 
-    mutating func reset() {
+    func reset() {
         self.timeElapsed.value = 0;
         if (self.running.value) {
             self.startTime.value = Date();
@@ -66,3 +66,4 @@ internal struct Stopwatch {
     }
 
 }
+
