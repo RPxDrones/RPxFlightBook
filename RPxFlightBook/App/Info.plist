@@ -49,6 +49,10 @@
 			</dict>
 		</array>
 	</dict>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Choose photo of RC Model and Battery</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Take photo of RC Model and Battery</string>
 	<key>LSApplicationCategoryType</key>
 	<string></string>
 	<key>LSRequiresIPhoneOS</key>

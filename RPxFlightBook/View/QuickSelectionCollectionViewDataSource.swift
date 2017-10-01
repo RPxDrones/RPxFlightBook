@@ -5,16 +5,28 @@
 
 import UIKit
 
-class QuickSelectionCollectionViewDataSource: NSObject, UICollectionViewDataSource {
+class QuickSelectionCollectionViewDataSource: NSObject, UICollectionViewDataSource, UICollectionViewDelegate {
 
-    weak var presenter: QuickSelectionPresenter!
+//    weak var presenter: QuickSelectionPresenter!
+    var presenter = QuickSelectionPresenter()
     @IBOutlet weak var collectionView: UICollectionView!
+    @IBOutlet weak var owner: UIViewController?
 
-    override init() {
-        super.init()
+    override func awakeFromNib() {
+        super.awakeFromNib()
 
+        DispatchQueue.main.async {
+            self.doInit()
+        }
+    }
+    
+    func doInit() {
         self.collectionView.register(nibWithCellNamed: "QuickSelectCell")
         self.collectionView.register(nibWithCellNamed: "QuickSelectAddNewCell")
+
+        self.collectionView.delegate = self
+        self.collectionView.dataSource = self
+
 
         presenter.items.producer.startWithResult {
             newItems in
@@ -26,11 +38,12 @@ class QuickSelectionCollectionViewDataSource: NSObject, UICollectionViewDataSour
         }
     }
 
-    func collectionView(_ collectionView: UICollectionView, didSelectItemAtIndexPath indexPath: IndexPath) {
+    func collectionView(_ collectionView: UICollectionView, didSelectItemAt indexPath: IndexPath) {
         print("selected item \(indexPath)")
 
         if indexPath.row == self.presenter.items.value.count {
-            self.presenter.addNewItem()
+//            self.presenter.addNewItem()
+            self.owner?.performSegue(withIdentifier: "NewModel", sender: self)
         } else {
             presenter.selectedItem(atIndex: indexPath.row)
         }
