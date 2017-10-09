@@ -13,11 +13,13 @@ import Result
 //    func assignIds()
 //}
 
-class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
-    typealias Base = EntityDataStore<T>
+class InMemoryDataStore<T:Entity>: EntityDataStoreProtocol {
+    typealias EntityType = T
+    typealias EntitiesCollection = EntityAnyCollection
+
     var entries = MutableProperty([T]())
 
-    override func fetch(id: String) -> SingleEntityProducer {
+    func fetch(id: String) -> SingleEntityProducer {
         return SignalProducer {
             observer, _ in
 
@@ -31,14 +33,14 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         }
     }
 
-    override func fetch(matching condition: String, offset: UInt, count: UInt) -> MultiEntityProducer {
+    func fetch(matching condition: String, offset: UInt, count: UInt) -> MultiEntityProducer {
         return SignalProducer {
             observer, _ in
 
             let intOffset = Int(offset)
             if intOffset < self.entries.value.count {
                 let lastIndex = min(intOffset + Int(count), self.entries.value.count)
-                observer.send(value: Base.EntityAnyCollection(self.entries.value[intOffset ..< lastIndex]))
+                observer.send(value: EntitiesCollection(self.entries.value[intOffset ..< lastIndex]))
             } else {
 //                observer.sendFailed(NSError())
             }
@@ -47,7 +49,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         }
     }
 
-    override func isOutdated(id: String) -> BoolProducer {
+    func isOutdated(id: String) -> BoolProducer {
         return SignalProducer {
             observer, _ in
 
@@ -56,7 +58,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         }
     }
 
-    override func save(entry record: EntityType) -> SingleEntityProducer {
+    func save(entry record: EntityType) -> SingleEntityProducer {
         var record = record
         return SignalProducer {
             observer, _ in
@@ -71,7 +73,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         }
     }
 
-    override func delete(id: String) -> BoolProducer {
+    func delete(id: String) -> BoolProducer {
         return SignalProducer {
             observer, _ in
 
@@ -83,6 +85,15 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
             }
 
             observer.sendCompleted()
+        }
+    }
+
+    func deleteAll() -> BoolProducer {
+        return SignalProducer {
+            observer, _ in
+            self.entries.value = [T]()
+
+            observer.send(value: true)
         }
     }
 

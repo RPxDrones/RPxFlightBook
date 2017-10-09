@@ -8,4 +8,4 @@ import Foundation
 typealias FlightBookDataStore = AnyDataStore<FlightBookRecord>
 typealias RCModelsDataStore = AnyDataStore<RCModel>
 typealias BatteriesDataStore = AnyDataStore<Battery>
-typealias ImagesDataStore = EntityDataStore<ImageEntity>
+typealias ImagesDataStore = AnyDataStore<ImageEntity>
