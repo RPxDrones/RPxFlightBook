@@ -7,7 +7,7 @@ import Foundation
 import ReactiveSwift
 import Result
 
-protocol EntityDataStoreProtocol {
+public protocol EntityDataStoreProtocol {
     associatedtype EntityType
 
     typealias ErrorType = NoError
@@ -32,19 +32,19 @@ protocol EntityDataStoreProtocol {
     func deleteAll() -> BoolProducer
 }
 
-extension EntityDataStoreProtocol where EntityType: Entity {
-    func isOutdated(entry: EntityType) -> BoolProducer {
+public extension EntityDataStoreProtocol where EntityType: Entity {
+    public func isOutdated(entry: EntityType) -> BoolProducer {
         return self.isOutdated(id: entry.id)
     }
 
-    func delete(entry: EntityType) -> BoolProducer {
+    public func delete(entry: EntityType) -> BoolProducer {
         return self.delete(id: entry.id)
     }
 }
 
 
 public struct AnyDataStore<T>: EntityDataStoreProtocol {
-    typealias EntityType = T
+    public typealias EntityType = T
 
     private let _fetch_id: (String) -> SingleEntityProducer
     private let _fetch_range: (String, UInt, UInt) -> MultiEntityProducer
@@ -58,7 +58,7 @@ public struct AnyDataStore<T>: EntityDataStoreProtocol {
     private let _delete_id: (String) -> BoolProducer
     private let _deleteAll: () -> BoolProducer
 
-    init<DS:EntityDataStoreProtocol>(_ base: DS) where DS.EntityType == EntityType {
+    public init<DS:EntityDataStoreProtocol>(_ base: DS) where DS.EntityType == EntityType {
         _fetch_id = base.fetch
         _fetch_range = base.fetch
         _isOutdated_id = base.isOutdated
@@ -84,35 +84,35 @@ public struct AnyDataStore<T>: EntityDataStoreProtocol {
         _deleteAll = other._deleteAll
     }
 
-    func fetch(id: String) -> SingleEntityProducer {
+    public func fetch(id: String) -> SingleEntityProducer {
         return _fetch_id(id)
     }
 
-    func fetch(matching condition: String, offset: UInt, count: UInt) -> MultiEntityProducer {
+    public func fetch(matching condition: String, offset: UInt, count: UInt) -> MultiEntityProducer {
         return _fetch_range(condition, offset, count)
     }
 
-    func isOutdated(id: String) -> BoolProducer {
+    public func isOutdated(id: String) -> BoolProducer {
         return _isOutdated_id(id)
     }
 
-    func isOutdated(entry: EntityType) -> BoolProducer {
+    public func isOutdated(entry: EntityType) -> BoolProducer {
         return _isOutdated_entity(entry)
     }
 
-    func save(entry: EntityType) -> SingleEntityProducer {
+    public func save(entry: EntityType) -> SingleEntityProducer {
         return _save(entry)
     }
 
-    func delete(entry: EntityType) -> BoolProducer {
+    public func delete(entry: EntityType) -> BoolProducer {
         return _delete(entry)
     }
 
-    func delete(id: String) -> BoolProducer {
+    public func delete(id: String) -> BoolProducer {
         return _delete_id(id)
     }
 
-    func deleteAll() -> BoolProducer {
+    public func deleteAll() -> BoolProducer {
         return _deleteAll()
     }
 }

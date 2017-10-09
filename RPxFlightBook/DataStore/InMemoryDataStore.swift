@@ -13,13 +13,13 @@ import Result
 //    func assignIds()
 //}
 
-class InMemoryDataStore<T:Entity>: EntityDataStoreProtocol {
-    typealias EntityType = T
+public class InMemoryDataStore<T:Entity>: EntityDataStoreProtocol {
+    public typealias EntityType = T
     typealias EntitiesCollection = EntityAnyCollection
 
     var entries = MutableProperty([T]())
 
-    func fetch(id: String) -> SingleEntityProducer {
+    public func fetch(id: String) -> SingleEntityProducer {
         return SignalProducer {
             observer, _ in
 
@@ -33,7 +33,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStoreProtocol {
         }
     }
 
-    func fetch(matching condition: String, offset: UInt, count: UInt) -> MultiEntityProducer {
+    public func fetch(matching condition: String, offset: UInt, count: UInt) -> MultiEntityProducer {
         return SignalProducer {
             observer, _ in
 
@@ -49,7 +49,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStoreProtocol {
         }
     }
 
-    func isOutdated(id: String) -> BoolProducer {
+    public func isOutdated(id: String) -> BoolProducer {
         return SignalProducer {
             observer, _ in
 
@@ -58,7 +58,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStoreProtocol {
         }
     }
 
-    func save(entry record: EntityType) -> SingleEntityProducer {
+    public func save(entry record: EntityType) -> SingleEntityProducer {
         var record = record
         return SignalProducer {
             observer, _ in
@@ -73,7 +73,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStoreProtocol {
         }
     }
 
-    func delete(id: String) -> BoolProducer {
+    public func delete(id: String) -> BoolProducer {
         return SignalProducer {
             observer, _ in
 
@@ -88,7 +88,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStoreProtocol {
         }
     }
 
-    func deleteAll() -> BoolProducer {
+    public func deleteAll() -> BoolProducer {
         return SignalProducer {
             observer, _ in
             self.entries.value = [T]()
@@ -97,7 +97,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStoreProtocol {
         }
     }
 
-    func assignIds() {
+    public func assignIds() {
         for var (index, entity) in self.entries.value.enumerated() {
             entity.id = index.description
         }

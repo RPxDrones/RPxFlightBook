@@ -5,6 +5,6 @@
 
 import Foundation
 
-protocol Entity {
+public protocol Entity {
     var id: String { get set }
 }
