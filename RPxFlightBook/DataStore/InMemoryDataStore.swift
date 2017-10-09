@@ -14,9 +14,10 @@ import Result
 //}
 
 class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
+    typealias Base = EntityDataStore<T>
     var entries = MutableProperty([T]())
 
-    override func fetch(id: String) -> SignalProducer<EntityType, NoError> {
+    override func fetch(id: String) -> SingleEntityProducer {
         return SignalProducer {
             observer, _ in
 
@@ -30,14 +31,14 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         }
     }
 
-    override func fetch(offset: UInt, count: UInt) -> SignalProducer<[EntityType], NoError> {
+    override func fetch(matching condition: String, offset: UInt, count: UInt) -> MultiEntityProducer {
         return SignalProducer {
             observer, _ in
 
             let intOffset = Int(offset)
             if intOffset < self.entries.value.count {
                 let lastIndex = min(intOffset + Int(count), self.entries.value.count)
-                observer.send(value: Array(self.entries.value[intOffset ..< lastIndex]))
+                observer.send(value: Base.EntityAnyCollection(self.entries.value[intOffset ..< lastIndex]))
             } else {
 //                observer.sendFailed(NSError())
             }
@@ -46,7 +47,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         }
     }
 
-    override func isOutdated(id: String) -> SignalProducer<Bool, NoError> {
+    override func isOutdated(id: String) -> BoolProducer {
         return SignalProducer {
             observer, _ in
 
@@ -55,7 +56,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         }
     }
 
-    override func save(entry record: EntityType) -> SignalProducer<EntityType, NoError> {
+    override func save(entry record: EntityType) -> SingleEntityProducer {
         var record = record
         return SignalProducer {
             observer, _ in
@@ -70,7 +71,7 @@ class InMemoryDataStore<T:Entity>: EntityDataStore<T> {
         }
     }
 
-    override func delete(id: String) -> SignalProducer<Bool, NoError> {
+    override func delete(id: String) -> BoolProducer {
         return SignalProducer {
             observer, _ in
 

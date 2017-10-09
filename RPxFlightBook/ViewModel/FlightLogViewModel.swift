@@ -13,14 +13,17 @@ class FlightLogViewModel {
     var deleteAllButtonTitle = MutableProperty("")
 
     fileprivate let flightBookDataStore: FlightBookDataStore
-    var records =  MutableProperty([FlightBookRecord]())
+
+    typealias Record = FlightBookDataStore.EntityType
+    typealias Records = FlightBookDataStore.EntityAnyCollection
+    var records = MutableProperty<Records?>(nil)
 
     init() {
         self.flightBookDataStore = GlobalDataStore.flightBook!
 
-        self.flightBookDataStore.fetch(offset: 0, count: 10).startWithResult {
+        self.flightBookDataStore.fetch(matching: "", offset: 0, count: 10).startWithResult {
             records in
-            self.records.value = records.value!
+            self.records.value = records.value
 
             var newEntries = [FlightLogEntryViewModel]()
             for record in records.value! {
