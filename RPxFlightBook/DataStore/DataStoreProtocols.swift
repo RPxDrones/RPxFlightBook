@@ -5,7 +5,7 @@
 
 import Foundation
 
-typealias FlightBookDataStore = EntityDataStore<FlightBookRecord>
-typealias RCModelsDataStore = EntityDataStore<RCModel>
-typealias BatteriesDataStore = EntityDataStore<Battery>
+typealias FlightBookDataStore = AnyDataStore<FlightBookRecord>
+typealias RCModelsDataStore = AnyDataStore<RCModel>
+typealias BatteriesDataStore = AnyDataStore<Battery>
 typealias ImagesDataStore = EntityDataStore<ImageEntity>

@@ -69,6 +69,21 @@ public struct AnyDataStore<T>: EntityDataStoreProtocol {
         _deleteAll = base.deleteAll
     }
 
+    /// Creates an `AnyDataStore` having the same underlying entity as `other`.
+    ///
+    /// - Complexity: O(1)
+    public init(_ other: AnyDataStore<AnyDataStore.EntityType>)
+    {
+        _fetch_id = other._fetch_id
+        _fetch_range = other._fetch_range
+        _isOutdated_id = other._isOutdated_id
+        _isOutdated_entity = other._isOutdated_entity
+        _save = other._save
+        _delete = other._delete
+        _delete_id = other._delete_id
+        _deleteAll = other._deleteAll
+    }
+
     func fetch(id: String) -> SingleEntityProducer {
         return _fetch_id(id)
     }
