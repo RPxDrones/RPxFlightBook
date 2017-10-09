@@ -99,7 +99,6 @@ post_install do |installer|
     original_version = `#{plist_buddy} -c "Print CFBundleShortVersionString" "#{plist}"`.strip
     changed_version = original_version[/(\d+\.){1,2}(\d+)?/]
     unless original_version == changed_version
-      puts "Fix version of Pod \"#{target}\": #{original_version} => #{changed_version}"
       `#{plist_buddy} -c "Set CFBundleShortVersionString #{changed_version}" "#{plist}"`
     end
   end
